@@ -5,36 +5,22 @@
  "games": [
   {
    "game": "ORL@WAS",
-   "lock_time": "2026-11-28T17:00:00-05:00",
-   "total": 219.0,
-   "home_spread": 6.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-11-28T22:10:00Z",
-   "home_implied": 106.5,
-   "away_implied": 112.5
+   "lock_time": "2026-11-28T17:00:00-05:00"
   },
   {
    "game": "BKN@CHA",
-   "lock_time": "2026-11-28T18:00:00-05:00",
-   "total": 212.5,
-   "home_spread": -7.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-11-28T23:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 102.75
+   "lock_time": "2026-11-28T18:00:00-05:00"
   },
   {
    "game": "IND@CHI",
    "lock_time": "2026-11-28T20:00:00-05:00",
-   "total": 231.5,
-   "home_spread": 1.5,
+   "total": 230.5,
+   "home_spread": 2.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-11-29T01:10:00Z",
-   "home_implied": 115.0,
-   "away_implied": 116.5
+   "home_implied": 114.25,
+   "away_implied": 116.25
   },
   {
    "game": "OKC@MIL",
@@ -50,13 +36,13 @@
   {
    "game": "PHI@HOU",
    "lock_time": "2026-11-28T20:30:00-05:00",
-   "total": 220.0,
+   "total": 221.0,
    "home_spread": -13.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-11-29T01:40:00Z",
-   "home_implied": 116.75,
-   "away_implied": 103.25
+   "home_implied": 117.25,
+   "away_implied": 103.75
   }
  ]
 }
