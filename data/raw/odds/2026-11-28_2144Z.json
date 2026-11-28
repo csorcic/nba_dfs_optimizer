@@ -1,0 +1,47 @@
+{
+ "BKN@CHA": {
+  "total": 212.5,
+  "home_spread": -7.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-11-28T23:10:00Z",
+  "home_implied": 109.75,
+  "away_implied": 102.75
+ },
+ "IND@CHI": {
+  "total": 231.5,
+  "home_spread": 1.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-11-29T01:10:00Z",
+  "home_implied": 115.0,
+  "away_implied": 116.5
+ },
+ "OKC@MIL": {
+  "total": 222.5,
+  "home_spread": 13.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-11-29T01:10:00Z",
+  "home_implied": 104.75,
+  "away_implied": 117.75
+ },
+ "ORL@WAS": {
+  "total": 219.0,
+  "home_spread": 6.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-11-28T22:10:00Z",
+  "home_implied": 106.5,
+  "away_implied": 112.5
+ },
+ "PHI@HOU": {
+  "total": 220.0,
+  "home_spread": -13.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-11-29T01:40:00Z",
+  "home_implied": 116.75,
+  "away_implied": 103.25
+ }
+}
