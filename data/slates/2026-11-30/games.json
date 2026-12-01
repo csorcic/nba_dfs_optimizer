@@ -5,69 +5,27 @@
  "games": [
   {
    "game": "DEN@DET",
-   "lock_time": "2026-11-30T19:00:00-05:00",
-   "total": 219.0,
-   "home_spread": -2.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T00:10:00Z",
-   "home_implied": 110.5,
-   "away_implied": 108.5
+   "lock_time": "2026-11-30T19:00:00-05:00"
   },
   {
    "game": "WAS@CHA",
-   "lock_time": "2026-11-30T19:00:00-05:00",
-   "total": 213.5,
-   "home_spread": -3.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T00:10:00Z",
-   "home_implied": 108.5,
-   "away_implied": 105.0
+   "lock_time": "2026-11-30T19:00:00-05:00"
   },
   {
    "game": "LAL@HOU",
-   "lock_time": "2026-11-30T19:30:00-05:00",
-   "total": 221.5,
-   "home_spread": -6.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T00:40:00Z",
-   "home_implied": 113.75,
-   "away_implied": 107.75
+   "lock_time": "2026-11-30T19:30:00-05:00"
   },
   {
    "game": "OKC@BKN",
-   "lock_time": "2026-11-30T19:30:00-05:00",
-   "total": 225.5,
-   "home_spread": 9.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T00:40:00Z",
-   "home_implied": 108.25,
-   "away_implied": 117.25
+   "lock_time": "2026-11-30T19:30:00-05:00"
   },
   {
    "game": "BOS@DAL",
-   "lock_time": "2026-11-30T20:00:00-05:00",
-   "total": 219.0,
-   "home_spread": 2.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T01:10:00Z",
-   "home_implied": 108.25,
-   "away_implied": 110.75
+   "lock_time": "2026-11-30T20:00:00-05:00"
   },
   {
    "game": "SAS@MIL",
-   "lock_time": "2026-11-30T20:00:00-05:00",
-   "total": 228.0,
-   "home_spread": 8.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-01T01:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 118.25
+   "lock_time": "2026-11-30T20:00:00-05:00"
   }
  ]
 }
