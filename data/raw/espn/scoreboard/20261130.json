@@ -1,0 +1,86 @@
+[
+{
+"event_id": "401910061",
+"start": "2026-12-01T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CHA",
+"away": "WAS",
+"home_score": 115,
+"away_score": 103,
+"odds": null
+},
+{
+"event_id": "401910062",
+"start": "2026-12-01T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DET",
+"away": "DEN",
+"home_score": 112,
+"away_score": 99,
+"odds": null
+},
+{
+"event_id": "401910063",
+"start": "2026-12-01T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "BKN",
+"away": "OKC",
+"home_score": 101,
+"away_score": 109,
+"odds": null
+},
+{
+"event_id": "401910064",
+"start": "2026-12-01T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "HOU",
+"away": "LAL",
+"home_score": 110,
+"away_score": 105,
+"odds": null
+},
+{
+"event_id": "401910065",
+"start": "2026-12-01T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DAL",
+"away": "BOS",
+"home_score": 101,
+"away_score": 125,
+"odds": null
+},
+{
+"event_id": "401910066",
+"start": "2026-12-01T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "MIL",
+"away": "SAS",
+"home_score": 132,
+"away_score": 125,
+"odds": null
+},
+{
+"event_id": "401910067",
+"start": "2026-12-01T03:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "SAC",
+"away": "NOP",
+"home_score": 105,
+"away_score": 113,
+"odds": null
+}
+]
