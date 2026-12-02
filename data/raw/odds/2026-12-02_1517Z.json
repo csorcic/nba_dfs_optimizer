@@ -1,0 +1,83 @@
+{
+ "BKN@OKC": {
+  "total": 222.0,
+  "home_spread": -12.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 117.0,
+  "away_implied": 105.0
+ },
+ "CHA@BOS": {
+  "total": 207.0,
+  "home_spread": -12.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T00:40:00Z",
+  "home_implied": 109.75,
+  "away_implied": 97.25
+ },
+ "DEN@PHI": {
+  "total": 227.5,
+  "home_spread": 6.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T00:10:00Z",
+  "home_implied": 110.5,
+  "away_implied": 117.0
+ },
+ "IND@ATL": {
+  "total": 226.5,
+  "home_spread": -6.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 116.25,
+  "away_implied": 110.25
+ },
+ "LAL@NOP": {
+  "total": 229.5,
+  "home_spread": 9.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 110.25,
+  "away_implied": 119.25
+ },
+ "MEM@DET": {
+  "total": 216.5,
+  "home_spread": -7.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T00:10:00Z",
+  "home_implied": 112.0,
+  "away_implied": 104.5
+ },
+ "NYK@MIL": {
+  "total": 220.5,
+  "home_spread": 7.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 106.5,
+  "away_implied": 114.0
+ },
+ "ORL@DAL": {
+  "total": 218.5,
+  "home_spread": -1.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 110.0,
+  "away_implied": 108.5
+ },
+ "TOR@SAS": {
+  "total": 215.0,
+  "home_spread": -13.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-03T01:10:00Z",
+  "home_implied": 114.25,
+  "away_implied": 100.75
+ }
+}

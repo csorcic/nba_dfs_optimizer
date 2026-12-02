@@ -6,13 +6,13 @@
   {
    "game": "DEN@PHI",
    "lock_time": "2026-12-02T19:00:00-05:00",
-   "total": 226.5,
+   "total": 227.5,
    "home_spread": 6.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T00:10:00Z",
-   "home_implied": 110.0,
-   "away_implied": 116.5
+   "home_implied": 110.5,
+   "away_implied": 117.0
   },
   {
    "game": "MEM@DET",
@@ -28,35 +28,35 @@
   {
    "game": "CHA@BOS",
    "lock_time": "2026-12-02T19:30:00-05:00",
-   "total": 206.5,
-   "home_spread": -12.0,
+   "total": 207.0,
+   "home_spread": -12.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T00:40:00Z",
-   "home_implied": 109.25,
+   "home_implied": 109.75,
    "away_implied": 97.25
   },
   {
    "game": "BKN@OKC",
    "lock_time": "2026-12-02T20:00:00-05:00",
-   "total": 221.5,
+   "total": 222.0,
    "home_spread": -12.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T01:10:00Z",
-   "home_implied": 116.75,
-   "away_implied": 104.75
+   "home_implied": 117.0,
+   "away_implied": 105.0
   },
   {
    "game": "IND@ATL",
    "lock_time": "2026-12-02T20:00:00-05:00",
-   "total": 228.5,
-   "home_spread": -6.5,
+   "total": 226.5,
+   "home_spread": -6.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T01:10:00Z",
-   "home_implied": 117.5,
-   "away_implied": 111.0
+   "home_implied": 116.25,
+   "away_implied": 110.25
   },
   {
    "game": "LAL@NOP",
@@ -83,24 +83,24 @@
   {
    "game": "ORL@DAL",
    "lock_time": "2026-12-02T20:00:00-05:00",
-   "total": 218.0,
+   "total": 218.5,
    "home_spread": -1.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T01:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 108.25
+   "home_implied": 110.0,
+   "away_implied": 108.5
   },
   {
    "game": "TOR@SAS",
    "lock_time": "2026-12-02T20:00:00-05:00",
-   "total": 216.0,
+   "total": 215.0,
    "home_spread": -13.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-03T01:10:00Z",
-   "home_implied": 114.75,
-   "away_implied": 101.25
+   "home_implied": 114.25,
+   "away_implied": 100.75
   }
  ]
 }
