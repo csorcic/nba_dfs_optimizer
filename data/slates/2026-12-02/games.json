@@ -1,0 +1,106 @@
+{
+ "slate_date": "2026-12-02",
+ "draft_group_id": "157582",
+ "salary_file": "DKSalaries_NBA_2026-12-02_157582.csv",
+ "games": [
+  {
+   "game": "DEN@PHI",
+   "lock_time": "2026-12-02T19:00:00-05:00",
+   "total": 226.5,
+   "home_spread": 6.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T00:10:00Z",
+   "home_implied": 110.0,
+   "away_implied": 116.5
+  },
+  {
+   "game": "MEM@DET",
+   "lock_time": "2026-12-02T19:00:00-05:00",
+   "total": 216.5,
+   "home_spread": -7.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T00:10:00Z",
+   "home_implied": 112.0,
+   "away_implied": 104.5
+  },
+  {
+   "game": "CHA@BOS",
+   "lock_time": "2026-12-02T19:30:00-05:00",
+   "total": 206.5,
+   "home_spread": -12.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T00:40:00Z",
+   "home_implied": 109.25,
+   "away_implied": 97.25
+  },
+  {
+   "game": "BKN@OKC",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 221.5,
+   "home_spread": -12.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 116.75,
+   "away_implied": 104.75
+  },
+  {
+   "game": "IND@ATL",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 228.5,
+   "home_spread": -6.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 117.5,
+   "away_implied": 111.0
+  },
+  {
+   "game": "LAL@NOP",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 229.5,
+   "home_spread": 9.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 110.25,
+   "away_implied": 119.25
+  },
+  {
+   "game": "NYK@MIL",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 220.5,
+   "home_spread": 7.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 106.5,
+   "away_implied": 114.0
+  },
+  {
+   "game": "ORL@DAL",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 218.0,
+   "home_spread": -1.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 109.75,
+   "away_implied": 108.25
+  },
+  {
+   "game": "TOR@SAS",
+   "lock_time": "2026-12-02T20:00:00-05:00",
+   "total": 216.0,
+   "home_spread": -13.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-03T01:10:00Z",
+   "home_implied": 114.75,
+   "away_implied": 101.25
+  }
+ ]
+}
