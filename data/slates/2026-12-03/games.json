@@ -17,13 +17,13 @@
   {
    "game": "CLE@CHI",
    "lock_time": "2026-12-03T20:00:00-05:00",
-   "total": 237.0,
+   "total": 235.5,
    "home_spread": 4.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-04T01:10:00Z",
-   "home_implied": 116.5,
-   "away_implied": 120.5
+   "home_implied": 115.75,
+   "away_implied": 119.75
   },
   {
    "game": "UTA@POR",
