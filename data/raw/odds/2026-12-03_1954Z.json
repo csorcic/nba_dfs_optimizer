@@ -1,0 +1,29 @@
+{
+ "CLE@CHI": {
+  "total": 237.0,
+  "home_spread": 4.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-04T01:10:00Z",
+  "home_implied": 116.5,
+  "away_implied": 120.5
+ },
+ "UTA@POR": {
+  "total": 225.5,
+  "home_spread": -10.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-04T03:10:00Z",
+  "home_implied": 118.0,
+  "away_implied": 107.5
+ },
+ "WAS@MIA": {
+  "total": 231.0,
+  "home_spread": -10.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-04T00:40:00Z",
+  "home_implied": 120.75,
+  "away_implied": 110.25
+ }
+}
