@@ -1,0 +1,38 @@
+[
+{
+"event_id": "401910086",
+"start": "2026-12-04T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "MIA",
+"away": "WAS",
+"home_score": 125,
+"away_score": 121,
+"odds": null
+},
+{
+"event_id": "401910087",
+"start": "2026-12-04T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CHI",
+"away": "CLE",
+"home_score": 104,
+"away_score": 116,
+"odds": null
+},
+{
+"event_id": "401910089",
+"start": "2026-12-04T03:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "POR",
+"away": "UTA",
+"home_score": 118,
+"away_score": 109,
+"odds": null
+}
+]

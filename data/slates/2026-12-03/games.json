@@ -5,36 +5,15 @@
  "games": [
   {
    "game": "WAS@MIA",
-   "lock_time": "2026-12-03T19:30:00-05:00",
-   "total": 231.0,
-   "home_spread": -10.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-04T00:40:00Z",
-   "home_implied": 120.75,
-   "away_implied": 110.25
+   "lock_time": "2026-12-03T19:30:00-05:00"
   },
   {
    "game": "CLE@CHI",
-   "lock_time": "2026-12-03T20:00:00-05:00",
-   "total": 235.5,
-   "home_spread": 4.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-04T01:10:00Z",
-   "home_implied": 115.75,
-   "away_implied": 119.75
+   "lock_time": "2026-12-03T20:00:00-05:00"
   },
   {
    "game": "UTA@POR",
-   "lock_time": "2026-12-03T22:00:00-05:00",
-   "total": 225.5,
-   "home_spread": -10.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-04T03:10:00Z",
-   "home_implied": 118.0,
-   "away_implied": 107.5
+   "lock_time": "2026-12-03T22:00:00-05:00"
   }
  ]
 }

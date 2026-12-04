@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-03T21:23:21+00:00",
- "slates": 20,
+ "generatedAt": "2026-12-04T10:58:00+00:00",
+ "slates": 21,
  "minSlates": 20,
  "tooEarly": false,
  "dates": [
@@ -23,7 +23,8 @@
   "2026-11-29",
   "2026-11-30",
   "2026-12-01",
-  "2026-12-02"
+  "2026-12-02",
+  "2026-12-03"
  ],
  "skippedRebuilt": [
   "2026-11-07",
@@ -32,8 +33,8 @@
  ],
  "highlights": [
   "3 slate(s) skipped because their projections were rebuilt after the fact (2026-11-07, 2026-11-09, 2026-11-10); lessons use pre-lock projections only.",
-  "Ceilings: 12.3% of players beat their ceiling (target 10%); 84.2% landed inside floor\u2013ceiling (target 80%).",
-  "Smash rate is 14.0% overall; highest for minutes bump 4 min+ (20.0%, 45 players).",
+  "Ceilings: 12.1% of players beat their ceiling (target 10%); 84.3% landed inside floor\u2013ceiling (target 80%).",
+  "Smash rate is 14.1% overall; highest for minutes bump 4 min+ (20.0%, 45 players).",
   "Ownership estimate misses real %Drafted by 3.97 points on average (bias +0.0) over 3 slate(s)."
  ],
  "recommendations": [
@@ -46,57 +47,57 @@
   }
  ],
  "calibration": {
-  "players": 2366,
-  "overCeilingPct": 12.3,
-  "insideRangePct": 84.2,
+  "players": 2428,
+  "overCeilingPct": 12.1,
+  "insideRangePct": 84.3,
   "targetOverPct": 10,
   "targetInsidePct": 80,
   "byTier": [
    {
     "tier": "under $4K",
-    "players": 845,
-    "overCeilingPct": 16.7,
-    "insideRangePct": 80.1
+    "players": 866,
+    "overCeilingPct": 16.5,
+    "insideRangePct": 80.4
    },
    {
     "tier": "$4-6K",
-    "players": 883,
-    "overCeilingPct": 10.6,
-    "insideRangePct": 85.4
+    "players": 905,
+    "overCeilingPct": 10.5,
+    "insideRangePct": 85.5
    },
    {
     "tier": "$6-8K",
-    "players": 445,
-    "overCeilingPct": 8.8,
-    "insideRangePct": 87.9
+    "players": 458,
+    "overCeilingPct": 8.7,
+    "insideRangePct": 87.8
    },
    {
     "tier": "$8K+",
-    "players": 193,
-    "overCeilingPct": 8.8,
-    "insideRangePct": 87.6
+    "players": 199,
+    "overCeilingPct": 8.5,
+    "insideRangePct": 87.9
    }
   ],
-  "widthMultiplier": 1.092,
+  "widthMultiplier": 1.089,
   "sdScaleNow": 1.15,
-  "sdScaleSuggested": 1.26,
+  "sdScaleSuggested": 1.25,
   "heldOut": {
-   "slates": 20,
-   "overCeilingPctNow": 12.3,
+   "slates": 21,
+   "overCeilingPctNow": 12.1,
    "overCeilingPctSuggested": 10.0
   }
  },
  "smash": {
-  "players": 3039,
-  "baselinePct": 14.0,
+  "players": 3120,
+  "baselinePct": 14.1,
   "groups": [
    {
     "feature": "Minutes bump",
     "rows": [
      {
       "bucket": "under 1 min",
-      "players": 2524,
-      "smashPct": 13.3,
+      "players": 2605,
+      "smashPct": 13.4,
       "lift": 0.95,
       "smallSample": false
      },
@@ -104,14 +105,14 @@
       "bucket": "1-4 min",
       "players": 470,
       "smashPct": 17.2,
-      "lift": 1.23,
+      "lift": 1.22,
       "smallSample": false
      },
      {
       "bucket": "4 min+",
       "players": 45,
       "smashPct": 20.0,
-      "lift": 1.43,
+      "lift": 1.42,
       "smallSample": false
      }
     ]
@@ -121,23 +122,23 @@
     "rows": [
      {
       "bucket": "under 110",
-      "players": 1023,
-      "smashPct": 12.1,
-      "lift": 0.87,
+      "players": 1037,
+      "smashPct": 12.2,
+      "lift": 0.86,
       "smallSample": false
      },
      {
       "bucket": "110-116",
-      "players": 1213,
+      "players": 1241,
       "smashPct": 14.9,
-      "lift": 1.07,
+      "lift": 1.06,
       "smallSample": false
      },
      {
       "bucket": "116-122",
-      "players": 720,
-      "smashPct": 15.0,
-      "lift": 1.07,
+      "players": 759,
+      "smashPct": 15.3,
+      "lift": 1.09,
       "smallSample": false
      },
      {
@@ -154,30 +155,30 @@
     "rows": [
      {
       "bucket": "under $4K",
-      "players": 1437,
-      "smashPct": 8.2,
+      "players": 1475,
+      "smashPct": 8.3,
       "lift": 0.59,
       "smallSample": false
      },
      {
       "bucket": "$4-6K",
-      "players": 929,
+      "players": 953,
       "smashPct": 19.4,
-      "lift": 1.39,
+      "lift": 1.38,
       "smallSample": false
      },
      {
       "bucket": "$6-8K",
-      "players": 462,
-      "smashPct": 19.5,
-      "lift": 1.39,
+      "players": 475,
+      "smashPct": 19.8,
+      "lift": 1.41,
       "smallSample": false
      },
      {
       "bucket": "$8K+",
-      "players": 211,
+      "players": 217,
       "smashPct": 17.5,
-      "lift": 1.25,
+      "lift": 1.24,
       "smallSample": false
      }
     ]
@@ -187,37 +188,37 @@
     "rows": [
      {
       "bucket": "C",
-      "players": 568,
-      "smashPct": 12.3,
-      "lift": 0.88,
+      "players": 586,
+      "smashPct": 12.5,
+      "lift": 0.89,
       "smallSample": false
      },
      {
       "bucket": "PF",
-      "players": 514,
+      "players": 529,
       "smashPct": 14.0,
-      "lift": 1.0,
-      "smallSample": false
-     },
-     {
-      "bucket": "PG",
-      "players": 834,
-      "smashPct": 13.9,
       "lift": 0.99,
       "smallSample": false
      },
      {
+      "bucket": "PG",
+      "players": 855,
+      "smashPct": 14.2,
+      "lift": 1.01,
+      "smallSample": false
+     },
+     {
       "bucket": "SF",
-      "players": 585,
-      "smashPct": 12.1,
+      "players": 598,
+      "smashPct": 12.2,
       "lift": 0.87,
       "smallSample": false
      },
      {
       "bucket": "SG",
-      "players": 538,
+      "players": 552,
       "smashPct": 17.8,
-      "lift": 1.28,
+      "lift": 1.26,
       "smallSample": false
      }
     ]
@@ -226,15 +227,15 @@
  },
  "composition": {
   "optimal": {
-   "lineups": 20,
-   "avgSalary": 49440,
-   "avgStars": 0.85,
-   "avgValues": 1.85,
-   "avgMaxFromOneGame": 3.3,
-   "pctStack3Plus": 65.0,
-   "pctFromHighestTotal": 31.6,
-   "avgTeamCount": 5.95,
-   "avgOwnSum": 110.3
+   "lineups": 21,
+   "avgSalary": 49452,
+   "avgStars": 0.81,
+   "avgValues": 1.81,
+   "avgMaxFromOneGame": 3.38,
+   "pctStack3Plus": 66.7,
+   "pctFromHighestTotal": 30.0,
+   "avgTeamCount": 5.86,
+   "avgOwnSum": 111.0
   },
   "winning": {
    "lineups": 3,
@@ -322,27 +323,27 @@
    "rows": [
     [
      "under $4K",
-     845,
-     "16.7%",
-     "80.1%"
+     866,
+     "16.5%",
+     "80.4%"
     ],
     [
      "$4-6K",
-     883,
-     "10.6%",
-     "85.4%"
+     905,
+     "10.5%",
+     "85.5%"
     ],
     [
      "$6-8K",
-     445,
-     "8.8%",
-     "87.9%"
+     458,
+     "8.7%",
+     "87.8%"
     ],
     [
      "$8K+",
-     193,
-     "8.8%",
-     "87.6%"
+     199,
+     "8.5%",
+     "87.9%"
     ]
    ],
    "note": "Targets: about 10% over ceiling, 80% inside floor\u2013ceiling."
@@ -358,24 +359,24 @@
    "rows": [
     [
      "under 1 min",
-     2524,
-     "13.3%",
+     2605,
+     "13.4%",
      "0.95x"
     ],
     [
      "1-4 min",
      470,
      "17.2%",
-     "1.23x"
+     "1.22x"
     ],
     [
      "4 min+",
      45,
      "20.0%",
-     "1.43x"
+     "1.42x"
     ]
    ],
-   "note": "Average smash rate 14.0%. * = small sample."
+   "note": "Average smash rate 14.1%. * = small sample."
   },
   {
    "title": "Smash rate by team implied total",
@@ -388,21 +389,21 @@
    "rows": [
     [
      "under 110",
-     1023,
-     "12.1%",
-     "0.87x"
+     1037,
+     "12.2%",
+     "0.86x"
     ],
     [
      "110-116",
-     1213,
+     1241,
      "14.9%",
-     "1.07x"
+     "1.06x"
     ],
     [
      "116-122",
-     720,
-     "15.0%",
-     "1.07x"
+     759,
+     "15.3%",
+     "1.09x"
     ],
     [
      "122+",
@@ -411,7 +412,7 @@
      "1.03x"
     ]
    ],
-   "note": "Average smash rate 14.0%. * = small sample."
+   "note": "Average smash rate 14.1%. * = small sample."
   },
   {
    "title": "Smash rate by salary",
@@ -424,30 +425,30 @@
    "rows": [
     [
      "under $4K",
-     1437,
-     "8.2%",
+     1475,
+     "8.3%",
      "0.59x"
     ],
     [
      "$4-6K",
-     929,
+     953,
      "19.4%",
-     "1.39x"
+     "1.38x"
     ],
     [
      "$6-8K",
-     462,
-     "19.5%",
-     "1.39x"
+     475,
+     "19.8%",
+     "1.41x"
     ],
     [
      "$8K+",
-     211,
+     217,
      "17.5%",
-     "1.25x"
+     "1.24x"
     ]
    ],
-   "note": "Average smash rate 14.0%. * = small sample."
+   "note": "Average smash rate 14.1%. * = small sample."
   },
   {
    "title": "Smash rate by position",
@@ -460,36 +461,36 @@
    "rows": [
     [
      "C",
-     568,
-     "12.3%",
-     "0.88x"
+     586,
+     "12.5%",
+     "0.89x"
     ],
     [
      "PF",
-     514,
+     529,
      "14.0%",
-     "1.0x"
-    ],
-    [
-     "PG",
-     834,
-     "13.9%",
      "0.99x"
     ],
     [
+     "PG",
+     855,
+     "14.2%",
+     "1.01x"
+    ],
+    [
      "SF",
-     585,
-     "12.1%",
+     598,
+     "12.2%",
      "0.87x"
     ],
     [
      "SG",
-     538,
+     552,
      "17.8%",
-     "1.28x"
+     "1.26x"
     ]
    ],
-   "note": "Average smash rate 14.0%. * = small sample."
+   "note": "Average smash rate 14.1%. * = small sample."
   },
   {
    "title": "Lineup make-up",
@@ -504,11 +505,11 @@
    "rows": [
     [
      "Best possible",
-     20,
-     0.85,
-     1.85,
-     "65.0%",
-     "31.6%"
+     21,
+     0.81,
+     1.81,
+     "66.7%",
+     "30.0%"
     ],
     [
      "Contest winners",
