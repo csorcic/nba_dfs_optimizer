@@ -1,0 +1,20 @@
+{
+ "PHI@ATL": {
+  "total": 226.5,
+  "home_spread": 1.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-05T00:10:00Z",
+  "home_implied": 112.75,
+  "away_implied": 113.75
+ },
+ "SAS@DAL": {
+  "total": 224.5,
+  "home_spread": 8.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-05T02:40:00Z",
+  "home_implied": 108.0,
+  "away_implied": 116.5
+ }
+}
