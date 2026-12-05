@@ -1,0 +1,20 @@
+{
+ "BOS@DET": {
+  "total": 206.5,
+  "home_spread": 5.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-06T00:40:00Z",
+  "home_implied": 100.5,
+  "away_implied": 106.0
+ },
+ "MEM@POR": {
+  "total": 223.5,
+  "home_spread": -4.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-06T03:10:00Z",
+  "home_implied": 113.75,
+  "away_implied": 109.75
+ }
+}
