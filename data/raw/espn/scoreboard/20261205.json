@@ -1,0 +1,26 @@
+[
+{
+"event_id": "401909452",
+"start": "2026-12-06T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DET",
+"away": "BOS",
+"home_score": 103,
+"away_score": 117,
+"odds": null
+},
+{
+"event_id": "401909453",
+"start": "2026-12-06T03:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "POR",
+"away": "MEM",
+"home_score": 88,
+"away_score": 102,
+"odds": null
+}
+]

@@ -1,0 +1,632 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-06T21:52:22+00:00",
+ "gameDate": "2026-12-05",
+ "fileDate": "2026-12-05",
+ "draftGroupId": "156305",
+ "salaryFile": "DKSalaries_NBA_2026-12-05_156305.csv",
+ "projections": {
+  "source": "prelock",
+  "snapshotAt": "2026-12-06T00:29:34+00:00",
+  "note": "Pre-lock projections from the last pipeline run before the first game locked."
+ },
+ "games": [
+  {
+   "game": "BOS@DET",
+   "lock": "2026-12-05T19:30:00-05:00",
+   "total": 205.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "MEM@POR",
+   "lock": "2026-12-05T22:00:00-05:00",
+   "total": 222.5,
+   "totalSource": "pre-lock",
+   "homeSpread": -3.5,
+   "final": true
+  }
+ ],
+ "accuracy": {
+  "players": 54,
+  "mae": 6.5,
+  "bias": 0.22,
+  "overCeilingPct": 9.3,
+  "insideRangePct": 85.2,
+  "lateScratches": 0,
+  "playedButProjectedOut": 0
+ },
+ "lateScratches": [],
+ "noResult": [
+  {
+   "id": "45214894",
+   "name": "Ugonna Onyenso",
+   "team": "DET",
+   "salary": 3000,
+   "status": "",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45214896",
+   "name": "Richie Saunders",
+   "team": "MEM",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  }
+ ],
+ "optimal": {
+  "actual": 329.0,
+  "ourProj": 218.56,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45214733",
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "game": "MEM@POR",
+    "salary": 5300,
+    "proj": 26.3,
+    "ceiling": 39.67,
+    "own": 34.7,
+    "actual": 42.25,
+    "valueRank": 6,
+    "projRank": 11,
+    "missType": "close call"
+   },
+   {
+    "slot": "SG",
+    "id": "45214719",
+    "name": "Derrick White",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 5800,
+    "proj": 26.13,
+    "ceiling": 39.57,
+    "own": 20.5,
+    "actual": 38.5,
+    "valueRank": 13,
+    "projRank": 12,
+    "missType": "close call"
+   },
+   {
+    "slot": "SF",
+    "id": "45214672",
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 9900,
+    "proj": 43.21,
+    "ceiling": 61.59,
+    "own": 62.1,
+    "actual": 50.0,
+    "valueRank": 17,
+    "projRank": 2,
+    "missType": "close call"
+   },
+   {
+    "slot": "PF",
+    "id": "45214679",
+    "name": "Deni Avdija",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 9200,
+    "proj": 47.22,
+    "ceiling": 66.65,
+    "own": 75.0,
+    "actual": 44.75,
+    "valueRank": 2,
+    "projRank": 1,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "C",
+    "id": "45214794",
+    "name": "Isaiah Stewart",
+    "team": "MEM",
+    "game": "MEM@POR",
+    "salary": 3900,
+    "proj": 16.68,
+    "ceiling": 27.95,
+    "own": 11.1,
+    "actual": 30.75,
+    "valueRank": 20,
+    "projRank": 26,
+    "missType": "close call"
+   },
+   {
+    "slot": "G",
+    "id": "45214748",
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 4900,
+    "proj": 23.31,
+    "ceiling": 37.68,
+    "own": 19.7,
+    "actual": 33.25,
+    "valueRank": 8,
+    "projRank": 16,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "F",
+    "id": "45214695",
+    "name": "Ausar Thompson",
+    "team": "DET",
+    "game": "BOS@DET",
+    "salary": 7200,
+    "proj": 28.32,
+    "ceiling": 44.65,
+    "own": 13.2,
+    "actual": 58.75,
+    "valueRank": 25,
+    "projRank": 8,
+    "missType": "projection miss"
+   },
+   {
+    "slot": "UTIL",
+    "id": "45214806",
+    "name": "Jordan Walsh",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 3600,
+    "proj": 7.39,
+    "ceiling": 16.13,
+    "own": 1.0,
+    "actual": 30.75,
+    "valueRank": 41,
+    "projRank": 40,
+    "missType": "projection miss"
+   }
+  ],
+  "composition": {
+   "salary": 49800,
+   "stars": 2,
+   "values": 2,
+   "maxFromOneGame": 5,
+   "maxGame": "BOS@DET",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "BOS",
+    "DET",
+    "MEM",
+    "POR"
+   ],
+   "teamCount": 4,
+   "games": 2,
+   "ownSum": 237.3,
+   "proj": 218.6,
+   "actual": 329.0
+  }
+ },
+ "ours": {
+  "actual": 232.75,
+  "proj": 250.19,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45214715",
+    "name": "Ja Morant",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 6000,
+    "proj": 35.97,
+    "ceiling": 54.49,
+    "own": 75.0,
+    "actual": 35.25,
+    "valueRank": 1,
+    "projRank": 4
+   },
+   {
+    "slot": "SG",
+    "id": "45214737",
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 5200,
+    "proj": 26.67,
+    "ceiling": 42.87,
+    "own": 55.7,
+    "actual": 23.25,
+    "valueRank": 3,
+    "projRank": 10
+   },
+   {
+    "slot": "SF",
+    "id": "45214691",
+    "name": "Paul George",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 7400,
+    "proj": 30.18,
+    "ceiling": 48.79,
+    "own": 21.5,
+    "actual": 33.0,
+    "valueRank": 23,
+    "projRank": 7
+   },
+   {
+    "slot": "PF",
+    "id": "45214679",
+    "name": "Deni Avdija",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 9200,
+    "proj": 47.22,
+    "ceiling": 66.65,
+    "own": 75.0,
+    "actual": 44.75,
+    "valueRank": 2,
+    "projRank": 1
+   },
+   {
+    "slot": "C",
+    "id": "45214689",
+    "name": "Donovan Clingan",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 7600,
+    "proj": 38.76,
+    "ceiling": 57.51,
+    "own": 75.0,
+    "actual": 27.5,
+    "valueRank": 4,
+    "projRank": 3
+   },
+   {
+    "slot": "G",
+    "id": "45214748",
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "game": "BOS@DET",
+    "salary": 4900,
+    "proj": 23.31,
+    "ceiling": 37.68,
+    "own": 19.7,
+    "actual": 33.25,
+    "valueRank": 8,
+    "projRank": 16
+   },
+   {
+    "slot": "F",
+    "id": "45214728",
+    "name": "Toumani Camara",
+    "team": "POR",
+    "game": "MEM@POR",
+    "salary": 5500,
+    "proj": 27.26,
+    "ceiling": 42.93,
+    "own": 51.2,
+    "actual": 16.5,
+    "valueRank": 7,
+    "projRank": 9
+   },
+   {
+    "slot": "UTIL",
+    "id": "45214776",
+    "name": "Zach Edey",
+    "team": "MEM",
+    "game": "MEM@POR",
+    "salary": 4100,
+    "proj": 20.82,
+    "ceiling": 38.7,
+    "own": 25.9,
+    "actual": 19.25,
+    "valueRank": 5,
+    "projRank": 18
+   }
+  ],
+  "composition": {
+   "salary": 49900,
+   "stars": 1,
+   "values": 1,
+   "maxFromOneGame": 6,
+   "maxGame": "MEM@POR",
+   "maxGameIsHighestTotal": true,
+   "teams": [
+    "BOS",
+    "MEM",
+    "POR"
+   ],
+   "teamCount": 3,
+   "games": 2,
+   "ownSum": 399.0,
+   "proj": 250.2,
+   "actual": 232.8
+  }
+ },
+ "standing": {
+  "ourActual": 232.75,
+  "optimalActual": 329.0,
+  "pctOfOptimal": 70.7,
+  "optimalOurProj": 218.56,
+  "ourProj": 250.19,
+  "projGap": 31.63,
+  "overlap": 2
+ },
+ "topN": {
+  "count": 50,
+  "minUnique": 1,
+  "scores": [
+   329,
+   325.75,
+   323.5,
+   322.75,
+   322.25,
+   321.5,
+   320.75,
+   320.75,
+   320.5,
+   320.25,
+   320.25,
+   319.75,
+   319.5,
+   319.25,
+   319,
+   318.25,
+   317.75,
+   317.75,
+   317.75,
+   317.5,
+   317.5,
+   317.5,
+   317.5,
+   317.25,
+   317.25,
+   317.25,
+   317,
+   317,
+   316.75,
+   316.75,
+   316.5,
+   316.5,
+   316.5,
+   316.5,
+   316.25,
+   316,
+   315.5,
+   315.5,
+   315.25,
+   315.25,
+   315.25,
+   315.25,
+   315,
+   315,
+   315,
+   314.75,
+   314.75,
+   314.5,
+   314.5,
+   314.5
+  ],
+  "composition": {
+   "lineups": 50,
+   "avgSalary": 48730.0,
+   "avgStars": 1.34,
+   "avgValues": 2.02,
+   "avgMaxFromOneGame": 4.84,
+   "avgTeamCount": 3.78,
+   "avgOwnSum": 218.29,
+   "avgActual": 317.87,
+   "maxFromOneGameCounts": {
+    "4": 15,
+    "5": 28,
+    "6": 7
+   },
+   "starsCounts": {
+    "1": 33,
+    "2": 17
+   },
+   "pctMaxGameIsHighestTotal": 32.0,
+   "teamUsage": {
+    "BOS": 50,
+    "DET": 50,
+    "MEM": 50,
+    "POR": 39
+   }
+  },
+  "playerCounts": [
+   {
+    "id": "45214695",
+    "name": "Ausar Thompson",
+    "count": 50
+   },
+   {
+    "id": "45214794",
+    "name": "Isaiah Stewart",
+    "count": 49
+   },
+   {
+    "id": "45214733",
+    "name": "Cam Spencer",
+    "count": 48
+   },
+   {
+    "id": "45214672",
+    "name": "Jayson Tatum",
+    "count": 43
+   },
+   {
+    "id": "45214719",
+    "name": "Derrick White",
+    "count": 38
+   },
+   {
+    "id": "45214806",
+    "name": "Jordan Walsh",
+    "count": 34
+   },
+   {
+    "id": "45214709",
+    "name": "Daniss Jenkins",
+    "count": 25
+   },
+   {
+    "id": "45214679",
+    "name": "Deni Avdija",
+    "count": 24
+   },
+   {
+    "id": "45214748",
+    "name": "Payton Pritchard",
+    "count": 22
+   },
+   {
+    "id": "45214715",
+    "name": "Ja Morant",
+    "count": 20
+   },
+   {
+    "id": "45214770",
+    "name": "Kris Murray",
+    "count": 15
+   },
+   {
+    "id": "45214723",
+    "name": "Isaiah Joe",
+    "count": 13
+   },
+   {
+    "id": "45214691",
+    "name": "Paul George",
+    "count": 11
+   },
+   {
+    "id": "45214776",
+    "name": "Zach Edey",
+    "count": 2
+   },
+   {
+    "id": "45214741",
+    "name": "Neemias Queta",
+    "count": 1
+   }
+  ]
+ },
+ "smash": [
+  {
+   "id": "45214695",
+   "name": "Ausar Thompson",
+   "team": "DET",
+   "pos": "PF",
+   "salary": 7200,
+   "actual": 58.75,
+   "multiple": 8.16,
+   "minutesBump": 0.0,
+   "teamImplied": 100.4,
+   "spread": 5.2,
+   "proj": 28.32,
+   "ceiling": 44.65,
+   "own": 13.2,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214733",
+   "name": "Cam Spencer",
+   "team": "MEM",
+   "pos": "PG/SG",
+   "salary": 5300,
+   "actual": 42.25,
+   "multiple": 7.97,
+   "minutesBump": 0.0,
+   "teamImplied": 109.5,
+   "spread": 4.0,
+   "proj": 26.3,
+   "ceiling": 39.67,
+   "own": 34.7,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214719",
+   "name": "Derrick White",
+   "team": "BOS",
+   "pos": "PG/SG",
+   "salary": 5800,
+   "actual": 38.5,
+   "multiple": 6.64,
+   "minutesBump": 0.0,
+   "teamImplied": 105.6,
+   "spread": -5.2,
+   "proj": 26.13,
+   "ceiling": 39.57,
+   "own": 20.5,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214748",
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "pos": "PG/SG",
+   "salary": 4900,
+   "actual": 33.25,
+   "multiple": 6.79,
+   "minutesBump": 0.0,
+   "teamImplied": 105.6,
+   "spread": -5.2,
+   "proj": 23.31,
+   "ceiling": 37.68,
+   "own": 19.7,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214794",
+   "name": "Isaiah Stewart",
+   "team": "MEM",
+   "pos": "PF/C",
+   "salary": 3900,
+   "actual": 30.75,
+   "multiple": 7.88,
+   "minutesBump": 0.0,
+   "teamImplied": 109.5,
+   "spread": 4.0,
+   "proj": 16.68,
+   "ceiling": 27.95,
+   "own": 11.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214806",
+   "name": "Jordan Walsh",
+   "team": "BOS",
+   "pos": "SG/SF",
+   "salary": 3600,
+   "actual": 30.75,
+   "multiple": 8.54,
+   "minutesBump": 0.0,
+   "teamImplied": 105.6,
+   "spread": -5.2,
+   "proj": 7.39,
+   "ceiling": 16.13,
+   "own": 1.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45214770",
+   "name": "Kris Murray",
+   "team": "MEM",
+   "pos": "PF",
+   "salary": 4200,
+   "actual": 27.75,
+   "multiple": 6.61,
+   "minutesBump": 0.0,
+   "teamImplied": 109.5,
+   "spread": 4.0,
+   "proj": 13.34,
+   "ceiling": 26.65,
+   "own": 4.2,
+   "projectedToPlay": true
+  }
+ ],
+ "settings": {
+  "hindsight_top_n": 50,
+  "hindsight_min_unique": 1,
+  "smash_multiplier": 6,
+  "star_salary": 9000,
+  "value_salary": 4500,
+  "projection_miss_margin": 5,
+  "settings_miss_value_rank": 20
+ },
+ "solver": "highs"
+}

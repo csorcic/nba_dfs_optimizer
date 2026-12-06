@@ -1,0 +1,38 @@
+{
+ "LAC@MIN": {
+  "total": 217.5,
+  "home_spread": -7.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-07T00:10:00Z",
+  "home_implied": 112.5,
+  "away_implied": 105.0
+ },
+ "LAL@OKC": {
+  "total": 223.0,
+  "home_spread": -1.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-07T00:10:00Z",
+  "home_implied": 112.25,
+  "away_implied": 110.75
+ },
+ "ORL@CLE": {
+  "total": 221.5,
+  "home_spread": -1.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-06T23:10:00Z",
+  "home_implied": 111.25,
+  "away_implied": 110.25
+ },
+ "WAS@NYK": {
+  "total": 216.5,
+  "home_spread": -9.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-06T23:10:00Z",
+  "home_implied": 112.75,
+  "away_implied": 103.75
+ }
+}
