@@ -6,24 +6,24 @@
   {
    "game": "BOS@DET",
    "lock_time": "2026-12-05T19:30:00-05:00",
-   "total": 206.5,
-   "home_spread": 5.5,
+   "total": 206.0,
+   "home_spread": 5.25,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-06T00:40:00Z",
-   "home_implied": 100.5,
-   "away_implied": 106.0
+   "home_implied": 100.38,
+   "away_implied": 105.62
   },
   {
    "game": "MEM@POR",
    "lock_time": "2026-12-05T22:00:00-05:00",
-   "total": 223.5,
+   "total": 223.0,
    "home_spread": -4.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-06T03:10:00Z",
-   "home_implied": 113.75,
-   "away_implied": 109.75
+   "home_implied": 113.5,
+   "away_implied": 109.5
   }
  ]
 }
