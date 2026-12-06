@@ -1,0 +1,11 @@
+{
+ "MEM@POR": {
+  "total": 222.5,
+  "home_spread": -3.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-06T03:10:00Z",
+  "home_implied": 113.0,
+  "away_implied": 109.5
+ }
+}
