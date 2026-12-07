@@ -1,0 +1,38 @@
+{
+ "BKN@CHI": {
+  "total": 228.5,
+  "home_spread": -3.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-08T01:10:00Z",
+  "home_implied": 115.75,
+  "away_implied": 112.75
+ },
+ "CHA@TOR": {
+  "total": 208.0,
+  "home_spread": -6.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-08T00:40:00Z",
+  "home_implied": 107.25,
+  "away_implied": 100.75
+ },
+ "GSW@NOP": {
+  "total": 235.0,
+  "home_spread": 3.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-08T01:10:00Z",
+  "home_implied": 115.75,
+  "away_implied": 119.25
+ },
+ "MIA@IND": {
+  "total": 235.5,
+  "home_spread": -2.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-08T00:10:00Z",
+  "home_implied": 119.0,
+  "away_implied": 116.5
+ }
+}
