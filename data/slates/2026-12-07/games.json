@@ -1,51 +1,29 @@
 {
  "slate_date": "2026-12-07",
- "draft_group_id": "157907",
- "salary_file": "DKSalaries_NBA_2026-12-07_157907.csv",
+ "draft_group_id": "157921",
+ "salary_file": "DKSalaries_NBA_2026-12-07_157921.csv",
  "games": [
   {
-   "game": "MIA@IND",
-   "lock_time": "2026-12-07T19:00:00-05:00",
-   "total": 235.5,
-   "home_spread": -2.5,
+   "game": "BOS@ATL",
+   "lock_time": "2026-12-08T19:00:00-05:00",
+   "total": 216.5,
+   "home_spread": 5.0,
    "source": "odds_api",
    "books": 9,
-   "commence_time": "2026-12-08T00:10:00Z",
-   "home_implied": 119.0,
-   "away_implied": 116.5
+   "commence_time": "2026-12-09T00:10:00Z",
+   "home_implied": 105.75,
+   "away_implied": 110.75
   },
   {
-   "game": "CHA@TOR",
-   "lock_time": "2026-12-07T19:30:00-05:00",
-   "total": 208.0,
-   "home_spread": -6.5,
+   "game": "SAS@MEM",
+   "lock_time": "2026-12-08T21:30:00-05:00",
+   "total": 219.5,
+   "home_spread": 8.5,
    "source": "odds_api",
    "books": 9,
-   "commence_time": "2026-12-08T00:40:00Z",
-   "home_implied": 107.25,
-   "away_implied": 100.75
-  },
-  {
-   "game": "BKN@CHI",
-   "lock_time": "2026-12-07T20:00:00-05:00",
-   "total": 228.5,
-   "home_spread": -3.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-08T01:10:00Z",
-   "home_implied": 115.75,
-   "away_implied": 112.75
-  },
-  {
-   "game": "GSW@NOP",
-   "lock_time": "2026-12-07T20:00:00-05:00",
-   "total": 235.0,
-   "home_spread": 3.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-08T01:10:00Z",
-   "home_implied": 115.75,
-   "away_implied": 119.25
+   "commence_time": "2026-12-09T02:40:00Z",
+   "home_implied": 105.5,
+   "away_implied": 114.0
   }
  ]
 }
