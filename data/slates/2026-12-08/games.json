@@ -1,0 +1,39 @@
+{
+ "slate_date": "2026-12-08",
+ "draft_group_id": "158092",
+ "salary_file": "DKSalaries_NBA_2026-12-08_158092.csv",
+ "games": [
+  {
+   "game": "CHI@ORL",
+   "lock_time": "2026-12-10T19:00:00-05:00"
+  },
+  {
+   "game": "DET@PHI",
+   "lock_time": "2026-12-10T19:00:00-05:00"
+  },
+  {
+   "game": "IND@WAS",
+   "lock_time": "2026-12-10T19:00:00-05:00"
+  },
+  {
+   "game": "NYK@CHA",
+   "lock_time": "2026-12-10T19:00:00-05:00"
+  },
+  {
+   "game": "CLE@MIA",
+   "lock_time": "2026-12-10T19:30:00-05:00"
+  },
+  {
+   "game": "NOP@BKN",
+   "lock_time": "2026-12-10T19:30:00-05:00"
+  },
+  {
+   "game": "POR@DAL",
+   "lock_time": "2026-12-10T20:00:00-05:00"
+  },
+  {
+   "game": "TOR@MIL",
+   "lock_time": "2026-12-10T20:00:00-05:00"
+  }
+ ]
+}
