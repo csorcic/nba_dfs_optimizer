@@ -13,11 +13,25 @@
   },
   {
    "game": "IND@WAS",
-   "lock_time": "2026-12-10T19:00:00-05:00"
+   "lock_time": "2026-12-10T19:00:00-05:00",
+   "total": 231.5,
+   "home_spread": 4.5,
+   "source": "odds_api",
+   "books": 1,
+   "commence_time": "2026-12-11T00:10:00Z",
+   "home_implied": 113.5,
+   "away_implied": 118.0
   },
   {
    "game": "NYK@CHA",
-   "lock_time": "2026-12-10T19:00:00-05:00"
+   "lock_time": "2026-12-10T19:00:00-05:00",
+   "total": 206.5,
+   "home_spread": 5.5,
+   "source": "odds_api",
+   "books": 3,
+   "commence_time": "2026-12-11T00:10:00Z",
+   "home_implied": 100.5,
+   "away_implied": 106.0
   },
   {
    "game": "CLE@MIA",

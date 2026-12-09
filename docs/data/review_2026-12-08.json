@@ -1,0 +1,650 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-09T06:31:15+00:00",
+ "gameDate": "2026-12-08",
+ "fileDate": "2026-12-07",
+ "draftGroupId": "157921",
+ "salaryFile": "DKSalaries_NBA_2026-12-07_157921.csv",
+ "projections": {
+  "source": "prelock",
+  "snapshotAt": "2026-12-08T07:27:09+00:00",
+  "note": "Pre-lock projections from the last pipeline run before the first game locked."
+ },
+ "games": [
+  {
+   "game": "BOS@ATL",
+   "lock": "2026-12-08T19:00:00-05:00",
+   "total": 216.5,
+   "totalSource": "pre-lock",
+   "homeSpread": 5.0,
+   "final": true
+  },
+  {
+   "game": "SAS@MEM",
+   "lock": "2026-12-08T21:30:00-05:00",
+   "total": 219.5,
+   "totalSource": "pre-lock",
+   "homeSpread": 8.5,
+   "final": true
+  }
+ ],
+ "accuracy": {
+  "players": 54,
+  "mae": 5.35,
+  "bias": -0.37,
+  "overCeilingPct": 9.3,
+  "insideRangePct": 87.0,
+  "lateScratches": 4,
+  "playedButProjectedOut": 0
+ },
+ "lateScratches": [
+  {
+   "id": "45250194",
+   "name": "Ty Jerome",
+   "team": "MEM",
+   "salary": 7700,
+   "proj": 26.33,
+   "status": "Q"
+  },
+  {
+   "id": "45250287",
+   "name": "Jerami Grant",
+   "team": "MEM",
+   "salary": 3900,
+   "proj": 14.99,
+   "status": "Q"
+  },
+  {
+   "id": "45250313",
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "salary": 3500,
+   "proj": 11.39,
+   "status": ""
+  },
+  {
+   "id": "45250336",
+   "name": "Luka Garza",
+   "team": "BOS",
+   "salary": 3100,
+   "proj": 10.28,
+   "status": ""
+  }
+ ],
+ "noResult": [
+  {
+   "id": "45250394",
+   "name": "Rafael Castro",
+   "team": "ATL",
+   "salary": 3000,
+   "status": "",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45250400",
+   "name": "Henri Veesaar",
+   "team": "ATL",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45250402",
+   "name": "Richie Saunders",
+   "team": "MEM",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45250407",
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  }
+ ],
+ "optimal": {
+  "actual": 311.5,
+  "ourProj": 222.11,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45250215",
+    "name": "Nickeil Alexander-Walker",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 6600,
+    "proj": 30.82,
+    "ceiling": 46.14,
+    "own": 28.5,
+    "actual": 35.0,
+    "valueRank": 8,
+    "projRank": 8,
+    "missType": "close call"
+   },
+   {
+    "slot": "SG",
+    "id": "45250239",
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "game": "BOS@ATL",
+    "salary": 5000,
+    "proj": 26.06,
+    "ceiling": 40.53,
+    "own": 37.2,
+    "actual": 32.0,
+    "valueRank": 2,
+    "projRank": 13,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "SF",
+    "id": "45250181",
+    "name": "Jayson Tatum",
+    "team": "BOS",
+    "game": "BOS@ATL",
+    "salary": 10000,
+    "proj": 45.8,
+    "ceiling": 64.35,
+    "own": 75.0,
+    "actual": 57.0,
+    "valueRank": 11,
+    "projRank": 2,
+    "missType": "close call"
+   },
+   {
+    "slot": "PF",
+    "id": "45250228",
+    "name": "Devin Vassell",
+    "team": "SAS",
+    "game": "SAS@MEM",
+    "salary": 5500,
+    "proj": 23.6,
+    "ceiling": 36.71,
+    "own": 21.8,
+    "actual": 39.25,
+    "valueRank": 15,
+    "projRank": 16,
+    "missType": "close call"
+   },
+   {
+    "slot": "C",
+    "id": "45250219",
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 6300,
+    "proj": 30.92,
+    "ceiling": 46.55,
+    "own": 34.3,
+    "actual": 50.5,
+    "valueRank": 6,
+    "projRank": 7,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "G",
+    "id": "45250231",
+    "name": "Cam Spencer",
+    "team": "MEM",
+    "game": "SAS@MEM",
+    "salary": 5600,
+    "proj": 22.24,
+    "ceiling": 35.47,
+    "own": 9.2,
+    "actual": 35.5,
+    "valueRank": 20,
+    "projRank": 18,
+    "missType": "close call"
+   },
+   {
+    "slot": "F",
+    "id": "45250205",
+    "name": "Dyson Daniels",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 7100,
+    "proj": 35.02,
+    "ceiling": 50.67,
+    "own": 46.7,
+    "actual": 33.0,
+    "valueRank": 5,
+    "projRank": 5,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "UTIL",
+    "id": "45250290",
+    "name": "Mitchell Robinson",
+    "team": "BOS",
+    "game": "BOS@ATL",
+    "salary": 3800,
+    "proj": 7.65,
+    "ceiling": 19.82,
+    "own": 1.4,
+    "actual": 29.25,
+    "valueRank": 41,
+    "projRank": 40,
+    "missType": "projection miss"
+   }
+  ],
+  "composition": {
+   "salary": 49900,
+   "stars": 1,
+   "values": 1,
+   "maxFromOneGame": 6,
+   "maxGame": "BOS@ATL",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "ATL",
+    "BOS",
+    "MEM",
+    "SAS"
+   ],
+   "teamCount": 4,
+   "games": 2,
+   "ownSum": 254.1,
+   "proj": 222.1,
+   "actual": 311.5
+  }
+ },
+ "ours": {
+  "actual": 249.75,
+  "proj": 245.68,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45250224",
+    "name": "Derrick White",
+    "team": "BOS",
+    "game": "BOS@ATL",
+    "salary": 5700,
+    "proj": 27.82,
+    "ceiling": 41.53,
+    "own": 36.0,
+    "actual": 29.75,
+    "valueRank": 7,
+    "projRank": 9
+   },
+   {
+    "slot": "SG",
+    "id": "45250191",
+    "name": "Stephon Castle",
+    "team": "SAS",
+    "game": "SAS@MEM",
+    "salary": 8000,
+    "proj": 35.98,
+    "ceiling": 53.95,
+    "own": 57.6,
+    "actual": 36.0,
+    "valueRank": 12,
+    "projRank": 4
+   },
+   {
+    "slot": "SF",
+    "id": "45250205",
+    "name": "Dyson Daniels",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 7100,
+    "proj": 35.02,
+    "ceiling": 50.67,
+    "own": 46.7,
+    "actual": 33.0,
+    "valueRank": 5,
+    "projRank": 5
+   },
+   {
+    "slot": "PF",
+    "id": "45250185",
+    "name": "Jalen Johnson",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 8700,
+    "proj": 45.38,
+    "ceiling": 64.87,
+    "own": 75.0,
+    "actual": 26.75,
+    "valueRank": 1,
+    "projRank": 3
+   },
+   {
+    "slot": "C",
+    "id": "45250219",
+    "name": "Onyeka Okongwu",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 6300,
+    "proj": 30.92,
+    "ceiling": 46.55,
+    "own": 34.3,
+    "actual": 50.5,
+    "valueRank": 6,
+    "projRank": 7
+   },
+   {
+    "slot": "G",
+    "id": "45250239",
+    "name": "Payton Pritchard",
+    "team": "BOS",
+    "game": "BOS@ATL",
+    "salary": 5000,
+    "proj": 26.06,
+    "ceiling": 40.53,
+    "own": 37.2,
+    "actual": 32.0,
+    "valueRank": 2,
+    "projRank": 13
+   },
+   {
+    "slot": "F",
+    "id": "45250251",
+    "name": "Aaron Wiggins",
+    "team": "ATL",
+    "game": "BOS@ATL",
+    "salary": 4500,
+    "proj": 22.7,
+    "ceiling": 37.82,
+    "own": 22.3,
+    "actual": 23.0,
+    "valueRank": 4,
+    "projRank": 17
+   },
+   {
+    "slot": "UTIL",
+    "id": "45250245",
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "game": "SAS@MEM",
+    "salary": 4700,
+    "proj": 21.8,
+    "ceiling": 33.6,
+    "own": 24.2,
+    "actual": 18.75,
+    "valueRank": 10,
+    "projRank": 19
+   }
+  ],
+  "composition": {
+   "salary": 50000,
+   "stars": 0,
+   "values": 0,
+   "maxFromOneGame": 6,
+   "maxGame": "BOS@ATL",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "ATL",
+    "BOS",
+    "SAS"
+   ],
+   "teamCount": 3,
+   "games": 2,
+   "ownSum": 333.3,
+   "proj": 245.7,
+   "actual": 249.8
+  }
+ },
+ "standing": {
+  "ourActual": 249.75,
+  "optimalActual": 311.5,
+  "pctOfOptimal": 80.2,
+  "optimalOurProj": 222.11,
+  "ourProj": 245.68,
+  "projGap": 23.57,
+  "overlap": 3
+ },
+ "topN": {
+  "count": 50,
+  "minUnique": 1,
+  "scores": [
+   311.5,
+   307.75,
+   307.5,
+   306.5,
+   306.25,
+   306,
+   305.75,
+   305.75,
+   305.75,
+   305,
+   305,
+   304.75,
+   304.75,
+   304.5,
+   304,
+   304,
+   304,
+   303.75,
+   303.75,
+   303.5,
+   303.5,
+   303,
+   303,
+   302.75,
+   302.75,
+   302.75,
+   302.5,
+   302.5,
+   302.5,
+   302.5,
+   302.5,
+   302.25,
+   302.25,
+   302.25,
+   302.25,
+   302,
+   302,
+   302,
+   302,
+   302,
+   302,
+   301.75,
+   301.75,
+   301.75,
+   301.5,
+   301.5,
+   301.5,
+   301.25,
+   301.25,
+   301.25
+  ],
+  "composition": {
+   "lineups": 50,
+   "avgSalary": 49198.0,
+   "avgStars": 1.02,
+   "avgValues": 1.32,
+   "avgMaxFromOneGame": 4.96,
+   "avgTeamCount": 3.96,
+   "avgOwnSum": 232.31,
+   "avgActual": 303.5,
+   "maxFromOneGameCounts": {
+    "4": 15,
+    "5": 23,
+    "6": 11,
+    "7": 1
+   },
+   "starsCounts": {
+    "1": 49,
+    "2": 1
+   },
+   "pctMaxGameIsHighestTotal": 12.0,
+   "teamUsage": {
+    "ATL": 50,
+    "BOS": 50,
+    "SAS": 50,
+    "MEM": 48
+   }
+  },
+  "playerCounts": [
+   {
+    "id": "45250181",
+    "name": "Jayson Tatum",
+    "count": 50
+   },
+   {
+    "id": "45250228",
+    "name": "Devin Vassell",
+    "count": 50
+   },
+   {
+    "id": "45250219",
+    "name": "Onyeka Okongwu",
+    "count": 50
+   },
+   {
+    "id": "45250231",
+    "name": "Cam Spencer",
+    "count": 39
+   },
+   {
+    "id": "45250290",
+    "name": "Mitchell Robinson",
+    "count": 33
+   },
+   {
+    "id": "45250202",
+    "name": "Cedric Coward",
+    "count": 32
+   },
+   {
+    "id": "45250239",
+    "name": "Payton Pritchard",
+    "count": 31
+   },
+   {
+    "id": "45250215",
+    "name": "Nickeil Alexander-Walker",
+    "count": 24
+   },
+   {
+    "id": "45250308",
+    "name": "Corey Kispert",
+    "count": 17
+   },
+   {
+    "id": "45250205",
+    "name": "Dyson Daniels",
+    "count": 15
+   },
+   {
+    "id": "45250283",
+    "name": "Taylor Hendricks",
+    "count": 13
+   },
+   {
+    "id": "45250251",
+    "name": "Aaron Wiggins",
+    "count": 13
+   },
+   {
+    "id": "45250224",
+    "name": "Derrick White",
+    "count": 12
+   },
+   {
+    "id": "45250191",
+    "name": "Stephon Castle",
+    "count": 12
+   },
+   {
+    "id": "45250221",
+    "name": "De'Aaron Fox",
+    "count": 4
+   }
+  ]
+ },
+ "smash": [
+  {
+   "id": "45250219",
+   "name": "Onyeka Okongwu",
+   "team": "ATL",
+   "pos": "C",
+   "salary": 6300,
+   "actual": 50.5,
+   "multiple": 8.02,
+   "minutesBump": 1.0,
+   "teamImplied": 105.8,
+   "spread": 5.0,
+   "proj": 30.92,
+   "ceiling": 46.55,
+   "own": 34.3,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45250228",
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "pos": "PF",
+   "salary": 5500,
+   "actual": 39.25,
+   "multiple": 7.14,
+   "minutesBump": 0.0,
+   "teamImplied": 114.0,
+   "spread": -8.5,
+   "proj": 23.6,
+   "ceiling": 36.71,
+   "own": 21.8,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45250231",
+   "name": "Cam Spencer",
+   "team": "MEM",
+   "pos": "PG/SG",
+   "salary": 5600,
+   "actual": 35.5,
+   "multiple": 6.34,
+   "minutesBump": 0.0,
+   "teamImplied": 105.5,
+   "spread": 8.5,
+   "proj": 22.24,
+   "ceiling": 35.47,
+   "own": 9.2,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45250239",
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "pos": "PG/SG",
+   "salary": 5000,
+   "actual": 32.0,
+   "multiple": 6.4,
+   "minutesBump": 0.0,
+   "teamImplied": 110.8,
+   "spread": -5.0,
+   "proj": 26.06,
+   "ceiling": 40.53,
+   "own": 37.2,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45250290",
+   "name": "Mitchell Robinson",
+   "team": "BOS",
+   "pos": "C",
+   "salary": 3800,
+   "actual": 29.25,
+   "multiple": 7.7,
+   "minutesBump": 0.0,
+   "teamImplied": 110.8,
+   "spread": -5.0,
+   "proj": 7.65,
+   "ceiling": 19.82,
+   "own": 1.4,
+   "projectedToPlay": true
+  }
+ ],
+ "settings": {
+  "hindsight_top_n": 50,
+  "hindsight_min_unique": 1,
+  "smash_multiplier": 6,
+  "star_salary": 9000,
+  "value_salary": 4500,
+  "projection_miss_margin": 5,
+  "settings_miss_value_rank": 20
+ },
+ "solver": "highs"
+}
