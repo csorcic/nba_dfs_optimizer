@@ -17,35 +17,35 @@
   {
    "game": "DET@PHI",
    "lock_time": "2026-12-10T19:00:00-05:00",
-   "total": 215.5,
+   "total": 214.0,
    "home_spread": -5.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-11T00:10:00Z",
-   "home_implied": 110.5,
-   "away_implied": 105.0
+   "home_implied": 109.75,
+   "away_implied": 104.25
   },
   {
    "game": "IND@WAS",
    "lock_time": "2026-12-10T19:00:00-05:00",
    "total": 232.5,
-   "home_spread": 5.5,
+   "home_spread": 5.25,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-11T00:10:00Z",
-   "home_implied": 113.5,
-   "away_implied": 119.0
+   "home_implied": 113.62,
+   "away_implied": 118.88
   },
   {
    "game": "NYK@CHA",
    "lock_time": "2026-12-10T19:00:00-05:00",
-   "total": 207.5,
+   "total": 208.0,
    "home_spread": 4.5,
    "source": "odds_api",
    "books": 8,
    "commence_time": "2026-12-11T00:10:00Z",
-   "home_implied": 101.5,
-   "away_implied": 106.0
+   "home_implied": 101.75,
+   "away_implied": 106.25
   },
   {
    "game": "CLE@MIA",
@@ -83,13 +83,13 @@
   {
    "game": "TOR@MIL",
    "lock_time": "2026-12-10T20:00:00-05:00",
-   "total": 226.0,
+   "total": 226.5,
    "home_spread": 6.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-11T01:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 116.25
+   "home_implied": 110.0,
+   "away_implied": 116.5
   }
  ]
 }
