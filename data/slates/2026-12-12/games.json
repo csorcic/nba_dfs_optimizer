@@ -1,0 +1,73 @@
+{
+ "slate_date": "2026-12-12",
+ "draft_group_id": "158217",
+ "salary_file": "DKSalaries_NBA_2026-12-12_158217.csv",
+ "games": [
+  {
+   "game": "CHA@WAS",
+   "lock_time": "2026-12-12T19:00:00-05:00",
+   "total": 217.0,
+   "home_spread": 0.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T00:10:00Z",
+   "home_implied": 108.5,
+   "away_implied": 108.5
+  },
+  {
+   "game": "ORL@PHI",
+   "lock_time": "2026-12-12T19:30:00-05:00",
+   "total": 215.0,
+   "home_spread": -3.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T00:40:00Z",
+   "home_implied": 109.25,
+   "away_implied": 105.75
+  },
+  {
+   "game": "GSW@CLE",
+   "lock_time": "2026-12-12T20:00:00-05:00",
+   "total": 233.5,
+   "home_spread": -3.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T01:10:00Z",
+   "home_implied": 118.25,
+   "away_implied": 115.25
+  },
+  {
+   "game": "NYK@MIA",
+   "lock_time": "2026-12-12T20:30:00-05:00",
+   "total": 224.0,
+   "home_spread": -2.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T01:40:00Z",
+   "home_implied": 113.25,
+   "away_implied": 110.75
+  },
+  {
+   "game": "MIN@PHX",
+   "lock_time": "2026-12-12T21:00:00-05:00",
+   "total": 216.5,
+   "home_spread": 2.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T02:10:00Z",
+   "home_implied": 107.25,
+   "away_implied": 109.25
+  },
+  {
+   "game": "DEN@UTA",
+   "lock_time": "2026-12-12T21:30:00-05:00",
+   "total": 235.5,
+   "home_spread": 5.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-13T02:40:00Z",
+   "home_implied": 115.0,
+   "away_implied": 120.5
+  }
+ ]
+}
