@@ -28,35 +28,35 @@
   {
    "game": "GSW@CLE",
    "lock_time": "2026-12-12T20:00:00-05:00",
-   "total": 233.5,
+   "total": 233.0,
    "home_spread": -3.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-13T01:10:00Z",
-   "home_implied": 118.25,
-   "away_implied": 115.25
+   "home_implied": 118.0,
+   "away_implied": 115.0
   },
   {
    "game": "NYK@MIA",
    "lock_time": "2026-12-12T20:30:00-05:00",
-   "total": 224.0,
+   "total": 223.5,
    "home_spread": -2.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-13T01:40:00Z",
-   "home_implied": 113.25,
-   "away_implied": 110.75
+   "home_implied": 113.0,
+   "away_implied": 110.5
   },
   {
    "game": "MIN@PHX",
    "lock_time": "2026-12-12T21:00:00-05:00",
    "total": 216.5,
-   "home_spread": 2.5,
+   "home_spread": 2.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-13T02:10:00Z",
-   "home_implied": 107.0,
-   "away_implied": 109.5
+   "home_implied": 107.25,
+   "away_implied": 109.25
   },
   {
    "game": "DEN@UTA",
