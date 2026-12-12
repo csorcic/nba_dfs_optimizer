@@ -51,12 +51,12 @@
    "game": "MIN@PHX",
    "lock_time": "2026-12-12T21:00:00-05:00",
    "total": 216.5,
-   "home_spread": 2.0,
+   "home_spread": 2.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-13T02:10:00Z",
-   "home_implied": 107.25,
-   "away_implied": 109.25
+   "home_implied": 107.0,
+   "away_implied": 109.5
   },
   {
    "game": "DEN@UTA",

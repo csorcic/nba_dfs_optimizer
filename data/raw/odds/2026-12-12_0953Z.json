@@ -1,0 +1,56 @@
+{
+ "CHA@WAS": {
+  "total": 217.0,
+  "home_spread": 0.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T00:10:00Z",
+  "home_implied": 108.5,
+  "away_implied": 108.5
+ },
+ "DEN@UTA": {
+  "total": 235.5,
+  "home_spread": 5.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T02:40:00Z",
+  "home_implied": 115.0,
+  "away_implied": 120.5
+ },
+ "GSW@CLE": {
+  "total": 233.5,
+  "home_spread": -3.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T01:10:00Z",
+  "home_implied": 118.25,
+  "away_implied": 115.25
+ },
+ "MIN@PHX": {
+  "total": 216.5,
+  "home_spread": 2.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T02:10:00Z",
+  "home_implied": 107.0,
+  "away_implied": 109.5
+ },
+ "NYK@MIA": {
+  "total": 224.0,
+  "home_spread": -2.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T01:40:00Z",
+  "home_implied": 113.25,
+  "away_implied": 110.75
+ },
+ "ORL@PHI": {
+  "total": 215.0,
+  "home_spread": -3.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-13T00:40:00Z",
+  "home_implied": 109.25,
+  "away_implied": 105.75
+ }
+}
