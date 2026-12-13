@@ -28,13 +28,13 @@
   {
    "game": "LAC@SAS",
    "lock_time": "2026-12-13T19:00:00-05:00",
-   "total": 222.0,
+   "total": 221.5,
    "home_spread": -6.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-14T00:10:00Z",
-   "home_implied": 114.25,
-   "away_implied": 107.75
+   "home_implied": 114.0,
+   "away_implied": 107.5
   },
   {
    "game": "NOP@SAC",
