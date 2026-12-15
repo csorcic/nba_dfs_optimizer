@@ -17,13 +17,13 @@
   {
    "game": "DEN@POR",
    "lock_time": "2026-12-15T23:00:00-05:00",
-   "total": 233.0,
+   "total": 233.5,
    "home_spread": 1.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-16T04:10:00Z",
-   "home_implied": 115.75,
-   "away_implied": 117.25
+   "home_implied": 116.0,
+   "away_implied": 117.5
   }
  ]
 }
