@@ -1,0 +1,29 @@
+{
+ "slate_date": "2026-12-15",
+ "draft_group_id": "158260",
+ "salary_file": "DKSalaries_NBA_2026-12-15_158260.csv",
+ "games": [
+  {
+   "game": "SAS@CLE",
+   "lock_time": "2026-12-15T20:00:00-05:00",
+   "total": 225.5,
+   "home_spread": 4.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-16T01:11:00Z",
+   "home_implied": 110.5,
+   "away_implied": 115.0
+  },
+  {
+   "game": "DEN@POR",
+   "lock_time": "2026-12-15T23:00:00-05:00",
+   "total": 232.0,
+   "home_spread": 1.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-16T04:10:00Z",
+   "home_implied": 115.25,
+   "away_implied": 116.75
+  }
+ ]
+}
