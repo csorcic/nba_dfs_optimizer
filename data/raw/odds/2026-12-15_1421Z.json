@@ -1,0 +1,20 @@
+{
+ "DEN@POR": {
+  "total": 233.0,
+  "home_spread": 1.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-16T04:10:00Z",
+  "home_implied": 115.75,
+  "away_implied": 117.25
+ },
+ "SAS@CLE": {
+  "total": 224.5,
+  "home_spread": 4.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-16T01:11:00Z",
+  "home_implied": 110.0,
+  "away_implied": 114.5
+ }
+}
