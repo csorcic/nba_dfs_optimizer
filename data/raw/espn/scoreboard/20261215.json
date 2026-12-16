@@ -1,0 +1,26 @@
+[
+{
+"event_id": "401910115",
+"start": "2026-12-16T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CLE",
+"away": "SAS",
+"home_score": 113,
+"away_score": 117,
+"odds": null
+},
+{
+"event_id": "401910116",
+"start": "2026-12-16T04:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "POR",
+"away": "DEN",
+"home_score": 111,
+"away_score": 120,
+"odds": null
+}
+]

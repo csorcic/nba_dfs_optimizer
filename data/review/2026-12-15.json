@@ -1,0 +1,657 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-16T06:59:36+00:00",
+ "gameDate": "2026-12-15",
+ "fileDate": "2026-12-15",
+ "draftGroupId": "158260",
+ "salaryFile": "DKSalaries_NBA_2026-12-15_158260.csv",
+ "projections": {
+  "source": "prelock",
+  "snapshotAt": "2026-12-15T15:56:46+00:00",
+  "note": "Pre-lock projections from the last pipeline run before the first game locked."
+ },
+ "games": [
+  {
+   "game": "SAS@CLE",
+   "lock": "2026-12-15T20:00:00-05:00",
+   "total": 223.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "DEN@POR",
+   "lock": "2026-12-15T23:00:00-05:00",
+   "total": 234.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  }
+ ],
+ "accuracy": {
+  "players": 55,
+  "mae": 5.41,
+  "bias": -0.13,
+  "overCeilingPct": 5.5,
+  "insideRangePct": 89.1,
+  "lateScratches": 4,
+  "playedButProjectedOut": 0
+ },
+ "lateScratches": [
+  {
+   "id": "45336721",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "salary": 6300,
+   "proj": 32.05,
+   "status": "Q"
+  },
+  {
+   "id": "45336708",
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "salary": 6900,
+   "proj": 30.05,
+   "status": "Q"
+  },
+  {
+   "id": "45336846",
+   "name": "Thomas Bryant",
+   "team": "CLE",
+   "salary": 3000,
+   "proj": 11.02,
+   "status": ""
+  },
+  {
+   "id": "45336832",
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "salary": 3100,
+   "proj": 10.09,
+   "status": ""
+  }
+ ],
+ "noResult": [
+  {
+   "id": "45336903",
+   "name": "Jayden Quaintance",
+   "team": "SAS",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  }
+ ],
+ "optimal": {
+  "actual": 298.5,
+  "ourProj": 229.57,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45336717",
+    "name": "Ja Morant",
+    "team": "POR",
+    "game": "DEN@POR",
+    "salary": 6500,
+    "proj": 32.95,
+    "ceiling": 50.52,
+    "own": 37.1,
+    "actual": 39.75,
+    "valueRank": 8,
+    "projRank": 8,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "SG",
+    "id": "45336694",
+    "name": "Stephon Castle",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "salary": 8400,
+    "proj": 40.56,
+    "ceiling": 58.96,
+    "own": 42.9,
+    "actual": 56.0,
+    "valueRank": 16,
+    "projRank": 5,
+    "missType": "close call"
+   },
+   {
+    "slot": "SF",
+    "id": "45336793",
+    "name": "DeMar DeRozan",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "salary": 3900,
+    "proj": 17.01,
+    "ceiling": 36.07,
+    "own": 12.3,
+    "actual": 24.5,
+    "valueRank": 18,
+    "projRank": 24,
+    "missType": "close call"
+   },
+   {
+    "slot": "PF",
+    "id": "45336758",
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "salary": 4800,
+    "proj": 23.88,
+    "ceiling": 38.81,
+    "own": 23.2,
+    "actual": 25.0,
+    "valueRank": 11,
+    "projRank": 19,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "C",
+    "id": "45336732",
+    "name": "Jarrett Allen",
+    "team": "CLE",
+    "game": "SAS@CLE",
+    "salary": 5800,
+    "proj": 24.98,
+    "ceiling": 43.84,
+    "own": 9.3,
+    "actual": 35.5,
+    "valueRank": 22,
+    "projRank": 17,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "G",
+    "id": "45336697",
+    "name": "Donovan Mitchell",
+    "team": "CLE",
+    "game": "SAS@CLE",
+    "salary": 8300,
+    "proj": 34.9,
+    "ceiling": 50.14,
+    "own": 16.1,
+    "actual": 48.0,
+    "valueRank": 24,
+    "projRank": 7,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "F",
+    "id": "45336780",
+    "name": "Tobias Harris",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "salary": 4100,
+    "proj": 23.46,
+    "ceiling": 37.4,
+    "own": 26.9,
+    "actual": 25.5,
+    "valueRank": 1,
+    "projRank": 21,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "UTIL",
+    "id": "45336703",
+    "name": "James Harden",
+    "team": "CLE",
+    "game": "SAS@CLE",
+    "salary": 7300,
+    "proj": 31.83,
+    "ceiling": 48.66,
+    "own": 14.2,
+    "actual": 44.25,
+    "valueRank": 19,
+    "projRank": 10,
+    "missType": "close call"
+   }
+  ],
+  "composition": {
+   "salary": 49100,
+   "stars": 0,
+   "values": 2,
+   "maxFromOneGame": 5,
+   "maxGame": "SAS@CLE",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "CLE",
+    "DEN",
+    "POR",
+    "SAS"
+   ],
+   "teamCount": 4,
+   "games": 2,
+   "ownSum": 182.0,
+   "proj": 229.6,
+   "actual": 298.5
+  }
+ },
+ "ours": {
+  "actual": 236.5,
+  "proj": 265.02,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45336700",
+    "name": "Jamal Murray",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "salary": 8200,
+    "proj": 45.39,
+    "ceiling": 66.65,
+    "own": 75.0,
+    "actual": 27.5,
+    "valueRank": 3,
+    "projRank": 3
+   },
+   {
+    "slot": "SG",
+    "id": "45336717",
+    "name": "Ja Morant",
+    "team": "POR",
+    "game": "DEN@POR",
+    "salary": 6500,
+    "proj": 32.95,
+    "ceiling": 50.52,
+    "own": 37.1,
+    "actual": 39.75,
+    "valueRank": 8,
+    "projRank": 8
+   },
+   {
+    "slot": "SF",
+    "id": "45336762",
+    "name": "Cameron Johnson",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "salary": 4700,
+    "proj": 24.68,
+    "ceiling": 38.11,
+    "own": 28.1,
+    "actual": 20.25,
+    "valueRank": 5,
+    "projRank": 18
+   },
+   {
+    "slot": "PF",
+    "id": "45336758",
+    "name": "Aaron Gordon",
+    "team": "DEN",
+    "game": "DEN@POR",
+    "salary": 4800,
+    "proj": 23.88,
+    "ceiling": 38.81,
+    "own": 23.2,
+    "actual": 25.0,
+    "valueRank": 11,
+    "projRank": 19
+   },
+   {
+    "slot": "C",
+    "id": "45336686",
+    "name": "Victor Wembanyama",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "salary": 11700,
+    "proj": 65.73,
+    "ceiling": 92.8,
+    "own": 75.0,
+    "actual": 61.5,
+    "valueRank": 2,
+    "projRank": 1
+   },
+   {
+    "slot": "G",
+    "id": "45336745",
+    "name": "Scoot Henderson",
+    "team": "POR",
+    "game": "DEN@POR",
+    "salary": 5100,
+    "proj": 25.25,
+    "ceiling": 40.54,
+    "own": 22.4,
+    "actual": 22.5,
+    "valueRank": 12,
+    "projRank": 16
+   },
+   {
+    "slot": "F",
+    "id": "45336753",
+    "name": "Julian Champagnie",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "salary": 4900,
+    "proj": 23.68,
+    "ceiling": 36.25,
+    "own": 16.9,
+    "actual": 14.5,
+    "valueRank": 15,
+    "projRank": 20
+   },
+   {
+    "slot": "UTIL",
+    "id": "45336780",
+    "name": "Tobias Harris",
+    "team": "SAS",
+    "game": "SAS@CLE",
+    "salary": 4100,
+    "proj": 23.46,
+    "ceiling": 37.4,
+    "own": 26.9,
+    "actual": 25.5,
+    "valueRank": 1,
+    "projRank": 21
+   }
+  ],
+  "composition": {
+   "salary": 50000,
+   "stars": 1,
+   "values": 1,
+   "maxFromOneGame": 5,
+   "maxGame": "DEN@POR",
+   "maxGameIsHighestTotal": true,
+   "teams": [
+    "DEN",
+    "POR",
+    "SAS"
+   ],
+   "teamCount": 3,
+   "games": 2,
+   "ownSum": 304.6,
+   "proj": 265.0,
+   "actual": 236.5
+  }
+ },
+ "standing": {
+  "ourActual": 236.5,
+  "optimalActual": 298.5,
+  "pctOfOptimal": 79.2,
+  "optimalOurProj": 229.57,
+  "ourProj": 265.02,
+  "projGap": 35.45,
+  "overlap": 3
+ },
+ "topN": {
+  "count": 50,
+  "minUnique": 1,
+  "scores": [
+   298.5,
+   296.25,
+   295.75,
+   295.75,
+   295.25,
+   295,
+   295,
+   294.75,
+   294.25,
+   293.75,
+   293.75,
+   293.75,
+   293.5,
+   293.25,
+   293.25,
+   292.5,
+   292.5,
+   292.5,
+   292.25,
+   292,
+   292,
+   291.75,
+   291.5,
+   291.5,
+   291.5,
+   291.5,
+   291.5,
+   291.25,
+   291.25,
+   291,
+   291,
+   291,
+   291,
+   291,
+   291,
+   291,
+   290.75,
+   290.75,
+   290.5,
+   290.5,
+   290.5,
+   290.5,
+   290.5,
+   290.25,
+   290.25,
+   290,
+   290,
+   290,
+   290,
+   289.75
+  ],
+  "composition": {
+   "lineups": 50,
+   "avgSalary": 49516.0,
+   "avgStars": 0.62,
+   "avgValues": 2.74,
+   "avgMaxFromOneGame": 4.72,
+   "avgTeamCount": 3.92,
+   "avgOwnSum": 197.87,
+   "avgActual": 292.17,
+   "maxFromOneGameCounts": {
+    "4": 20,
+    "5": 24,
+    "6": 6
+   },
+   "starsCounts": {
+    "0": 19,
+    "1": 31
+   },
+   "pctMaxGameIsHighestTotal": 42.0,
+   "teamUsage": {
+    "CLE": 50,
+    "SAS": 50,
+    "DEN": 49,
+    "POR": 47
+   }
+  },
+  "playerCounts": [
+   {
+    "id": "45336694",
+    "name": "Stephon Castle",
+    "count": 50
+   },
+   {
+    "id": "45336703",
+    "name": "James Harden",
+    "count": 43
+   },
+   {
+    "id": "45336793",
+    "name": "DeMar DeRozan",
+    "count": 42
+   },
+   {
+    "id": "45336717",
+    "name": "Ja Morant",
+    "count": 41
+   },
+   {
+    "id": "45336780",
+    "name": "Tobias Harris",
+    "count": 40
+   },
+   {
+    "id": "45336732",
+    "name": "Jarrett Allen",
+    "count": 31
+   },
+   {
+    "id": "45336697",
+    "name": "Donovan Mitchell",
+    "count": 30
+   },
+   {
+    "id": "45336810",
+    "name": "Jayson Kent",
+    "count": 24
+   },
+   {
+    "id": "45336686",
+    "name": "Victor Wembanyama",
+    "count": 23
+   },
+   {
+    "id": "45336758",
+    "name": "Aaron Gordon",
+    "count": 20
+   },
+   {
+    "id": "45336822",
+    "name": "Julian Strawther",
+    "count": 9
+   },
+   {
+    "id": "45336690",
+    "name": "Deni Avdija",
+    "count": 8
+   },
+   {
+    "id": "45336836",
+    "name": "Marvin Bagley III",
+    "count": 7
+   },
+   {
+    "id": "45336762",
+    "name": "Cameron Johnson",
+    "count": 6
+   },
+   {
+    "id": "45336740",
+    "name": "Christian Braun",
+    "count": 4
+   }
+  ]
+ },
+ "smash": [
+  {
+   "id": "45336694",
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "pos": "SG",
+   "salary": 8400,
+   "actual": 56.0,
+   "multiple": 6.67,
+   "minutesBump": 0.5,
+   "teamImplied": 114.5,
+   "spread": -4.5,
+   "proj": 40.56,
+   "ceiling": 58.96,
+   "own": 42.9,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336703",
+   "name": "James Harden",
+   "team": "CLE",
+   "pos": "PG",
+   "salary": 7300,
+   "actual": 44.25,
+   "multiple": 6.06,
+   "minutesBump": 0.0,
+   "teamImplied": 110.0,
+   "spread": 4.5,
+   "proj": 31.83,
+   "ceiling": 48.66,
+   "own": 14.2,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336717",
+   "name": "Ja Morant",
+   "team": "POR",
+   "pos": "PG/SG",
+   "salary": 6500,
+   "actual": 39.75,
+   "multiple": 6.12,
+   "minutesBump": 0.0,
+   "teamImplied": 116.0,
+   "spread": 1.5,
+   "proj": 32.95,
+   "ceiling": 50.52,
+   "own": 37.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336732",
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "pos": "C",
+   "salary": 5800,
+   "actual": 35.5,
+   "multiple": 6.12,
+   "minutesBump": 0.0,
+   "teamImplied": 110.0,
+   "spread": 4.5,
+   "proj": 24.98,
+   "ceiling": 43.84,
+   "own": 9.3,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336780",
+   "name": "Tobias Harris",
+   "team": "SAS",
+   "pos": "PF",
+   "salary": 4100,
+   "actual": 25.5,
+   "multiple": 6.22,
+   "minutesBump": 0.3,
+   "teamImplied": 114.5,
+   "spread": -4.5,
+   "proj": 23.46,
+   "ceiling": 37.4,
+   "own": 26.9,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336793",
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "pos": "SG/SF",
+   "salary": 3900,
+   "actual": 24.5,
+   "multiple": 6.28,
+   "minutesBump": 0.0,
+   "teamImplied": 117.5,
+   "spread": -1.5,
+   "proj": 17.01,
+   "ceiling": 36.07,
+   "own": 12.3,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45336836",
+   "name": "Marvin Bagley III",
+   "team": "DEN",
+   "pos": "C",
+   "salary": 3100,
+   "actual": 19.25,
+   "multiple": 6.21,
+   "minutesBump": 0.0,
+   "teamImplied": 117.5,
+   "spread": -1.5,
+   "proj": 13.41,
+   "ceiling": 27.03,
+   "own": 10.1,
+   "projectedToPlay": true
+  }
+ ],
+ "settings": {
+  "hindsight_top_n": 50,
+  "hindsight_min_unique": 1,
+  "smash_multiplier": 6,
+  "star_salary": 9000,
+  "value_salary": 4500,
+  "projection_miss_margin": 5,
+  "settings_miss_value_rank": 20
+ },
+ "solver": "highs"
+}

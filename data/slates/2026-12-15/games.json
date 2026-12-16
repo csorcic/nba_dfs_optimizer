@@ -5,25 +5,11 @@
  "games": [
   {
    "game": "SAS@CLE",
-   "lock_time": "2026-12-15T20:00:00-05:00",
-   "total": 224.5,
-   "home_spread": 4.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-16T01:11:00Z",
-   "home_implied": 110.0,
-   "away_implied": 114.5
+   "lock_time": "2026-12-15T20:00:00-05:00"
   },
   {
    "game": "DEN@POR",
-   "lock_time": "2026-12-15T23:00:00-05:00",
-   "total": 233.5,
-   "home_spread": 1.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-16T04:10:00Z",
-   "home_implied": 116.0,
-   "away_implied": 117.5
+   "lock_time": "2026-12-15T23:00:00-05:00"
   }
  ]
 }
