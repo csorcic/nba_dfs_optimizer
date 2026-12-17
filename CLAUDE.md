@@ -11,7 +11,8 @@ Personal tool for Chris (csorcic). It builds DraftKings NBA **Classic** lineups 
 
 ## Repositories
 
-- **`csorcic/dk_salary`** (private, already working; don't rewrite it). A GitHub Action runs daily at 13:47 UTC (about 7:47 AM CT) and commits the DK main-slate salary CSV to `salaries/DKSalaries_NBA_<YYYY-MM-DD>_<draftGroupId>.csv`. Columns:
+- **Salary uploads (since Dec 17, 2026).** DraftKings returns HTTP 403 to automated lobby requests from GitHub's servers (the link still works in a normal browser), so dk_salary's schedule is paused. Don't work around the block (other DK endpoints, spoofed headers, proxies). Chris downloads `DKSalaries.csv` from DK and uploads it to `data/salary_upload/` (docs/SETUP.md section 8). That push triggers `pipeline.yml`; `pipeline/import_salaries.py` validates it and saves it as `data/raw/salaries/DKSalaries_NBA_<first game's ET date>_<smallest player ID>.csv` (an id of 1,000,000 or more marks a hand upload; a new upload replaces that day's earlier hand upload). Bad files go to `data/salary_upload/rejected/` with a note.
+- **`csorcic/dk_salary`** (private; don't rewrite it). Its GitHub Action used to run daily at 13:47 UTC and commit the DK main-slate salary CSV to `salaries/DKSalaries_NBA_<YYYY-MM-DD>_<draftGroupId>.csv`; the schedule is paused (manual run kept) and its files are still read for past slates. Columns (same in a hand upload):
   `Position, Name + ID, Name, ID, Roster Position, Salary, Game Info, TeamAbbrev, AvgPointsPerGame, Status, Starting`
   - `Roster Position` (e.g. `PG/G/UTIL`, `PF/C/F/UTIL`) is the source of truth for slot eligibility.
   - `Status` is `OUT`, `Q` or blank. `OUT` players are excluded by default.
