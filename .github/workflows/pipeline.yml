@@ -4,7 +4,11 @@ name: Pipeline
 # 14:15 UTC is about 8:15 AM Central (after the salary file lands at 13:47 UTC);
 # 18:30 UTC is about 12:30 PM Central (backup, since GitHub often starts scheduled runs late);
 # 22:00 UTC is about 4 PM Central (picks up line moves). Each run uses 1 Odds API request.
+# It also runs right after you upload a DK salary CSV to data/salary_upload/ on the GitHub website.
 on:
+  push:
+    branches: [main]
+    paths: ["data/salary_upload/*.csv", "data/salary_upload/*.CSV"]
   schedule:
     - cron: "15 14 * * *"
     - cron: "30 18 * * *"
@@ -58,7 +62,7 @@ jobs:
         run: |
           git config user.name "pipeline-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data docs/data
+          git add -A data docs/data
           if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
           git commit -q -m "Pipeline data $(date -u +%Y-%m-%dT%H:%MZ)"
           # If another run saved the same data files meanwhile, this run's newer files win.

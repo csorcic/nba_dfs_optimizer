@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from pipeline import fetch_espn, fetch_odds, fetch_salaries, publish
+from pipeline import fetch_espn, fetch_odds, fetch_salaries, import_salaries, publish
 from pipeline.project import pos_groups, project
 from pipeline.config import REPO_ROOT, load_name_overrides, load_settings
 from pipeline.names import Matcher
@@ -185,6 +185,12 @@ def main(argv=None) -> int:
     use_prior = settings["projections"]["use_prior_season"]
 
     print("1) Salaries")
+    imported, rejected = import_salaries.import_uploads(data["classic_min_salary"],
+                                                        REPO_ROOT / data["salary_upload_folder"])
+    for msg in imported:
+        print(f"  imported uploaded salary file {msg}")
+    for msg in rejected:
+        warn(f"Uploaded salary file {msg}")
     files = fetch_salaries.sync_salary_files(data["salary_repo"], data["salary_folder"])
     if not files:
         print("No salary files found. Nothing to do.")
@@ -201,7 +207,7 @@ def main(argv=None) -> int:
         # so only refresh box scores (the slate review needs them) and leave the app as it is.
         warn("Today's DraftKings salary file is empty or not a Classic slate, so there's no new slate to project. "
              "Box scores are still updated for the slate reviews; the app keeps showing the last slate. "
-             "Check the dk_salary repo's latest run.")
+             "Upload today's salary file from DraftKings (see docs/SETUP.md, section 8).")
     else:
         slate_date, group_id = fetch_salaries.slate_info(latest)
         games = sorted({p["game"] for p in players})

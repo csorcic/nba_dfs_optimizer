@@ -6,6 +6,7 @@
 data:  # Where data comes from
   salary_repo: csorcic/dk_salary  # The private repo that stores the daily DK salary CSV
   salary_folder: salaries  # Folder inside that repo that holds the CSV files
+  salary_upload_folder: data/salary_upload  # Folder in this repo where you upload the salary CSV you download from DraftKings by hand
   current_season: 2027  # ESPN season label for 2026-27 (ESPN names a season by the year it ends)
   prior_season: 2026  # ESPN season label for 2025-26, used as a starting point early in the season
   exclude_out_players: true  # Leave players marked OUT by DraftKings out of the player pool

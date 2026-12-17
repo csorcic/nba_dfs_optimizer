@@ -75,6 +75,33 @@ If a file can't be used (not a standings file, or no matching slate yet), it's m
 `data/contests/unmatched/` with a note saying why. Nothing else is affected. If you uploaded it
 before the slate's review existed, the next pipeline run picks it up automatically.
 
+## 8. Upload today's DK salaries
+
+Since Dec 16, 2026 DraftKings blocks the automatic salary download, so you grab the file
+yourself once per slate day. Do it any time before the first game. Uploading again later
+(for example after injury news) replaces that day's file.
+
+**Get the file from DraftKings** (phone or computer):
+1. On draftkings.com, open the NBA lobby and pick any **Classic** contest on the main slate
+   (not Showdown, Tiers, "(Early)" or "(Turbo)").
+2. Open its lineup page (**Draft Team** / **Enter**). Tap **Export to CSV** near the player list
+   (DK sometimes renames this; look for "export" or a download icon). On a phone, if you only see
+   the app prompt, choose Chrome **⋮ → Desktop site**.
+   DK gives you `DKSalaries.csv`. Don't open and re-save it in Excel or Sheets; upload it as is.
+
+**Upload it to GitHub:**
+1. Open <https://github.com/csorcic/nba_dfs_optimizer/upload/main/data/salary_upload>
+   (bookmark it; on a phone, use Chrome **⋮ → Desktop site** if the page looks cut off).
+2. Tap **choose your files** and pick `DKSalaries.csv` from Downloads.
+3. Leave **Commit directly to the main branch** selected and tap **Commit changes**.
+
+That's it. The **Pipeline** action starts on its own, checks the file, builds projections and
+updates the app, usually within 10 minutes. Open the app to see the new slate.
+
+If the file can't be used (for example a Showdown slate), it's moved to
+`data/salary_upload/rejected/` with a note saying why, and the app keeps the last good slate.
+The run's summary on the Actions page shows the same note.
+
 ## If something looks wrong
 
 - **"Today's slate hasn't been published yet"**: GitHub sometimes starts scheduled runs late. Open
