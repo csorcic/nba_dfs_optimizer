@@ -1,0 +1,38 @@
+[
+{
+"event_id": "401910130",
+"start": "2026-12-18T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "IND",
+"away": "POR",
+"home_score": 100,
+"away_score": 108,
+"odds": null
+},
+{
+"event_id": "401910131",
+"start": "2026-12-18T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "PHI",
+"away": "DAL",
+"home_score": 111,
+"away_score": 108,
+"odds": null
+},
+{
+"event_id": "401910132",
+"start": "2026-12-18T02:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DEN",
+"away": "ATL",
+"home_score": 115,
+"away_score": 122,
+"odds": null
+}
+]
