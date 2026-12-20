@@ -1,0 +1,50 @@
+[
+{
+"event_id": "401910145",
+"start": "2026-12-19T23:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CHA",
+"away": "POR",
+"home_score": 108,
+"away_score": 119,
+"odds": null
+},
+{
+"event_id": "401910146",
+"start": "2026-12-20T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "ATL",
+"away": "ORL",
+"home_score": 99,
+"away_score": 91,
+"odds": null
+},
+{
+"event_id": "401910147",
+"start": "2026-12-20T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DAL",
+"away": "CHI",
+"home_score": 128,
+"away_score": 107,
+"odds": null
+},
+{
+"event_id": "401910148",
+"start": "2026-12-20T02:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "DEN",
+"away": "LAL",
+"home_score": 106,
+"away_score": 114,
+"odds": null
+}
+]
