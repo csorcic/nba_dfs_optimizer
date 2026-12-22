@@ -1,0 +1,122 @@
+[
+{
+"event_id": "401910159",
+"start": "2026-12-22T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CHA",
+"away": "PHI",
+"home_score": 107,
+"away_score": 96,
+"odds": null
+},
+{
+"event_id": "401910160",
+"start": "2026-12-22T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "CLE",
+"away": "NYK",
+"home_score": 107,
+"away_score": 100,
+"odds": null
+},
+{
+"event_id": "401910161",
+"start": "2026-12-22T00:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "ORL",
+"away": "SAC",
+"home_score": 136,
+"away_score": 103,
+"odds": null
+},
+{
+"event_id": "401910162",
+"start": "2026-12-22T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "BKN",
+"away": "POR",
+"home_score": 112,
+"away_score": 95,
+"odds": null
+},
+{
+"event_id": "401910163",
+"start": "2026-12-22T00:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "MIA",
+"away": "CHI",
+"home_score": 128,
+"away_score": 122,
+"odds": null
+},
+{
+"event_id": "401910164",
+"start": "2026-12-22T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "MIN",
+"away": "PHX",
+"home_score": 113,
+"away_score": 119,
+"odds": null
+},
+{
+"event_id": "401910165",
+"start": "2026-12-22T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "NOP",
+"away": "MEM",
+"home_score": 90,
+"away_score": 102,
+"odds": null
+},
+{
+"event_id": "401910166",
+"start": "2026-12-22T01:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "SAS",
+"away": "MIL",
+"home_score": 118,
+"away_score": 103,
+"odds": null
+},
+{
+"event_id": "401910167",
+"start": "2026-12-22T03:00Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "LAL",
+"away": "IND",
+"home_score": 109,
+"away_score": 108,
+"odds": null
+},
+{
+"event_id": "401910168",
+"start": "2026-12-22T03:30Z",
+"season": 2027,
+"season_type": 2,
+"status": "STATUS_FINAL",
+"home": "LAC",
+"away": "DEN",
+"home_score": 88,
+"away_score": 126,
+"odds": null
+}
+]
