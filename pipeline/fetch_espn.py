@@ -93,10 +93,15 @@ def fetch_scoreboard(day: date, *, use_cache: bool = True) -> list[dict]:
 
 
 def season_days(season: int) -> list[date]:
-    """Every regular-season calendar day for an ESPN season label (2027 = 2026-27)."""
+    """Every day from the first to the last date on ESPN's calendar for a season label (2027 = 2026-27).
+
+    ESPN's calendar is saved once, but game days get added later (e.g. after the NBA Cup
+    group stage), so days missing from the saved list are checked too. A day without games
+    costs one small request, once.
+    """
     path = RAW / "calendar" / f"{season}.json"
     if path.exists():
-        return [date.fromisoformat(d) for d in json.loads(path.read_text())]
+        return _every_day(json.loads(path.read_text()))
     probe = date(season, 1, 15)  # mid-January is always inside the regular season
     r = http.get(f"{BASE}/scoreboard", params={"dates": f"{probe:%Y%m%d}"}, pause=PAUSE)
     r.raise_for_status()
@@ -104,7 +109,14 @@ def season_days(season: int) -> list[date]:
     days = sorted({c[:10] for c in league.get("calendar", []) if isinstance(c, str)})
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(days))
-    return [date.fromisoformat(d) for d in days]
+    return _every_day(days)
+
+
+def _every_day(days: list[str]) -> list[date]:
+    if not days:
+        return []
+    first, last = date.fromisoformat(min(days)), date.fromisoformat(max(days))
+    return [first + timedelta(days=i) for i in range((last - first).days + 1)]
 
 
 # ---------- box scores ----------

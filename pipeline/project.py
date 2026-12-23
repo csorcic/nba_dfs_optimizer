@@ -8,7 +8,8 @@ backtest (which replays past days using only data from before each day).
   logs     game logs (data/gamelogs/*.csv), ONLY games before the slate date
   players  one row per player to project, columns:
              key, espn_id (may be ''), team, opp, pos_group (G/F/C, '/'-joined),
-             out (bool), fallback (DK AvgPointsPerGame or NaN)
+             out (bool), fallback (DK AvgPointsPerGame or NaN),
+             salary (optional; used to spot cheap players who haven't played this season)
   lines    {team: {"implied": float, "spread": float}}  (team's own spread)
 """
 from __future__ import annotations
@@ -123,6 +124,22 @@ def team_avg_points(logs: pd.DataFrame, current: int, prior: int, cfg: dict) -> 
     return out, league
 
 
+def trim_to_team_minutes(minutes: pd.Series, limit: float, protect: float) -> pd.Series:
+    """Cut a team's minutes down to `limit`, taking most from the middle of the rotation.
+
+    Each player's cut is in proportion to minutes x (protect - minutes), so stars near
+    `protect` minutes and deep-bench players barely change.
+    """
+    m = minutes.astype(float).copy()
+    for _ in range(20):
+        excess = m.sum() - limit
+        if excess <= 1e-9:
+            return m
+        w = m * (protect - m).clip(lower=1.0)
+        m = (m - excess * w / w.sum()).clip(lower=0.0)
+    return m * min(1.0, limit / m.sum())
+
+
 # ---------------------------------------------------------------- main entry point
 
 def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: dict,
@@ -145,6 +162,9 @@ def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: di
     played = played_only(logs)
     df["play_rate"] = 1.0
     df["minutes_bump"] = 0.0
+    df["no_games"] = False
+    cheap = pd.to_numeric(df["salary"], errors="coerce") <= cfg["no_games_max_salary"] \
+        if "salary" in df else pd.Series(False, index=df.index)
     for team, tdf in df.groupby("team"):
         team_games = (played[(played["team"] == team) & (played["season"] == current)]
                       .drop_duplicates("event_id").sort_values("date", ascending=False)
@@ -156,6 +176,11 @@ def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: di
         share = tdf["espn_id"].map(apps).fillna(0.0)
         fringe = tdf["minutes_base"] < cfg["rotation_minutes"]
         df.loc[tdf.index, "play_rate"] = np.where(fringe, share, 1.0)
+        # Cheap players with last-season minutes but no games this season: don't expect them to play.
+        if len(team_games) >= cfg["no_games_min_team_games"]:
+            idle = tdf.index[(tdf["n_cur"] == 0) & cheap[tdf.index]]
+            df.loc[idle, "no_games"] = True
+            df.loc[idle, "play_rate"] = 0.0
     df["minutes_exp"] = df["minutes_base"] * df["play_rate"]
 
     # Minutes bump: players who are OUT but were playing recently leave a hole.
@@ -166,7 +191,7 @@ def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: di
         team_games = (played[(played["team"] == team) & (played["season"] == current)]
                       .drop_duplicates("event_id").sort_values("date", ascending=False)
                       ["event_id"].head(cfg["minutes_lookback_games"]))
-        active = tdf[~tdf["out"] & tdf["minutes_exp"].notna()]
+        active = tdf[~tdf["out"] & ~tdf["no_games"] & tdf["minutes_exp"].notna()]
         if active.empty or team_games.empty:
             continue
         recent_team = played[played["event_id"].isin(team_games) & (played["team"] == team)]
@@ -185,10 +210,10 @@ def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: di
         if bump.sum() > room:
             bump *= room / bump.sum()
         df.loc[active.index, "minutes_bump"] = bump
-        total = (active["minutes_exp"] + bump).sum()
-        if total > TEAM_MINUTES:  # more listed minutes than a game has: shrink everyone evenly
-            df.loc[active.index, "minutes_exp"] *= TEAM_MINUTES / total
-            df.loc[active.index, "minutes_bump"] *= TEAM_MINUTES / total
+        # More listed minutes than a game has (there is no room for a bump then): trim the bench first.
+        if active["minutes_exp"].sum() > TEAM_MINUTES:
+            df.loc[active.index, "minutes_exp"] = trim_to_team_minutes(
+                active["minutes_exp"], TEAM_MINUTES, cfg["trim_protect_minutes"])
     df["minutes"] = np.minimum(df["minutes_exp"] + df["minutes_bump"], cfg["max_minutes"])
     df["minutes_bump"] = (df["minutes"] - df["minutes_exp"]).clip(lower=0)
 
@@ -214,7 +239,7 @@ def project(players: pd.DataFrame, logs: pd.DataFrame, lines: dict, settings: di
     has_model = model.notna() & df["fppm"].notna()
     df["proj"] = np.where(has_model, model, df.get("fallback", np.nan))
     df["proj_source"] = np.where(has_model, "model", np.where(df["proj"].notna(), "dk_avg", "none"))
-    df.loc[df["out"], ["proj", "minutes", "minutes_bump"]] = 0.0
+    df.loc[df["out"] | df["no_games"], ["proj", "minutes", "minutes_bump"]] = 0.0
 
     # --- spread: player's own SD shrunk toward the position-group prior
     grp = df["pos_group"].map(lambda g: g.split("/")[0] if g else "")

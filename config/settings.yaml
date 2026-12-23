@@ -23,6 +23,9 @@ projections:  # How each player's fantasy-point projection is built
   minutes_lookback_games: 10  # Number of recent games used to estimate a player's minutes
   rotation_minutes: 18  # Players averaging fewer minutes than this sometimes sit; their minutes are scaled by how often they've played lately
   max_minutes: 40  # Nobody is projected for more minutes than this, even with a minutes bump
+  no_games_max_salary: 3500  # A player at or below this salary who hasn't played at all this season is projected for 0 (you can still type in a projection in the app)
+  no_games_min_team_games: 5  # That rule only starts once his team has played this many games
+  trim_protect_minutes: 36  # When a team's minutes add up to more than 240, players near this many minutes are trimmed least and the middle of the rotation most
   bump_minutes_power: 0.0  # How a missing player's minutes are shared: 1 = in proportion to each teammate's minutes, 0 = evenly, 0.5 = in between
   bump_same_position_weight: 1.0  # When a player is OUT, teammates at his position get this much extra share of his minutes (1.0 = double share)
   starter_minutes_threshold: 28  # Players projected for at least this many minutes count as starters for blowout risk
