@@ -1,0 +1,786 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-23T02:47:53+00:00",
+ "gameDate": "2026-12-06",
+ "fileDate": "2026-12-06",
+ "draftGroupId": "157893",
+ "salaryFile": "DKSalaries_NBA_2026-12-06_157893.csv",
+ "projections": {
+  "source": "prelock",
+  "snapshotAt": "2026-12-06T21:51:21+00:00",
+  "note": "Pre-lock projections from the last pipeline run before the first game locked."
+ },
+ "games": [
+  {
+   "game": "ORL@CLE",
+   "lock": "2026-12-06T18:00:00-05:00",
+   "total": 220.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "WAS@NYK",
+   "lock": "2026-12-06T18:00:00-05:00",
+   "total": 216.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "LAC@MIN",
+   "lock": "2026-12-06T19:00:00-05:00",
+   "total": 219.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "LAL@OKC",
+   "lock": "2026-12-06T19:00:00-05:00",
+   "total": 222.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  }
+ ],
+ "accuracy": {
+  "players": 107,
+  "mae": 5.55,
+  "bias": -0.46,
+  "overCeilingPct": 6.5,
+  "insideRangePct": 93.5,
+  "lateScratches": 4,
+  "playedButProjectedOut": 1
+ },
+ "lateScratches": [
+  {
+   "id": "45232489",
+   "name": "Jaden McDaniels",
+   "team": "MIN",
+   "salary": 8300,
+   "proj": 34.51,
+   "status": "Q"
+  },
+  {
+   "id": "45232537",
+   "name": "OG Anunoby",
+   "team": "NYK",
+   "salary": 6400,
+   "proj": 29.31,
+   "status": "Q"
+  },
+  {
+   "id": "45232631",
+   "name": "Meleek Thomas",
+   "team": "CLE",
+   "salary": 4400,
+   "proj": 18.82,
+   "status": "Q"
+  },
+  {
+   "id": "45232716",
+   "name": "Nique Clifford",
+   "team": "OKC",
+   "salary": 3400,
+   "proj": 10.15,
+   "status": ""
+  }
+ ],
+ "noResult": [
+  {
+   "id": "45232910",
+   "name": "Thomas Sorber",
+   "team": "OKC",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45232918",
+   "name": "Izaiyah Nelson",
+   "team": "ORL",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  }
+ ],
+ "optimal": {
+  "actual": 348.0,
+  "ourProj": 216.15,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45232476",
+    "name": "Jalen Brunson",
+    "team": "NYK",
+    "game": "WAS@NYK",
+    "salary": 8800,
+    "proj": 37.49,
+    "ceiling": 51.65,
+    "own": 23.0,
+    "actual": 53.25,
+    "valueRank": 33,
+    "projRank": 7,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "SG",
+    "id": "45232545",
+    "name": "Brandon Ingram",
+    "team": "LAC",
+    "game": "LAC@MIN",
+    "salary": 6300,
+    "proj": 30.4,
+    "ceiling": 46.88,
+    "own": 11.0,
+    "actual": 49.0,
+    "valueRank": 5,
+    "projRank": 16,
+    "missType": "close call"
+   },
+   {
+    "slot": "SF",
+    "id": "45232466",
+    "name": "Franz Wagner",
+    "team": "ORL",
+    "game": "ORL@CLE",
+    "salary": 9300,
+    "proj": 38.18,
+    "ceiling": 59.32,
+    "own": 19.1,
+    "actual": 59.25,
+    "valueRank": 44,
+    "projRank": 6,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "PF",
+    "id": "45232657",
+    "name": "Trey Lyles",
+    "team": "MIN",
+    "game": "LAC@MIN",
+    "salary": 4000,
+    "proj": 17.43,
+    "ceiling": 29.23,
+    "own": 6.4,
+    "actual": 32.0,
+    "valueRank": 28,
+    "projRank": 49,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "C",
+    "id": "45232479",
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "game": "WAS@NYK",
+    "salary": 8700,
+    "proj": 44.24,
+    "ceiling": 65.36,
+    "own": 29.5,
+    "actual": 68.5,
+    "valueRank": 2,
+    "projRank": 4,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "G",
+    "id": "45232582",
+    "name": "Jared McCain",
+    "team": "OKC",
+    "game": "LAL@OKC",
+    "salary": 5500,
+    "proj": 20.67,
+    "ceiling": 35.33,
+    "own": 5.0,
+    "actual": 35.25,
+    "valueRank": 59,
+    "projRank": 40,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "F",
+    "id": "45232693",
+    "name": "Ziaire Williams",
+    "team": "LAL",
+    "game": "LAL@OKC",
+    "salary": 3700,
+    "proj": 13.88,
+    "ceiling": 25.88,
+    "own": 2.9,
+    "actual": 28.25,
+    "valueRank": 61,
+    "projRank": 62,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "UTIL",
+    "id": "45232714",
+    "name": "Isaiah Jackson",
+    "team": "LAC",
+    "game": "LAC@MIN",
+    "salary": 3400,
+    "proj": 13.86,
+    "ceiling": 26.64,
+    "own": 2.3,
+    "actual": 22.5,
+    "valueRank": 47,
+    "projRank": 63,
+    "missType": "settings miss"
+   }
+  ],
+  "composition": {
+   "salary": 49700,
+   "stars": 1,
+   "values": 3,
+   "maxFromOneGame": 3,
+   "maxGame": "LAC@MIN",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "LAC",
+    "LAL",
+    "MIN",
+    "NYK",
+    "OKC",
+    "ORL",
+    "WAS"
+   ],
+   "teamCount": 7,
+   "games": 4,
+   "ownSum": 99.2,
+   "proj": 216.2,
+   "actual": 348.0
+  }
+ },
+ "ours": {
+  "actual": 224.25,
+  "proj": 254.77,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45232501",
+    "name": "James Harden",
+    "team": "CLE",
+    "game": "ORL@CLE",
+    "salary": 7700,
+    "proj": 35.41,
+    "ceiling": 52.77,
+    "own": 22.4,
+    "actual": 27.25,
+    "valueRank": 14,
+    "projRank": 8
+   },
+   {
+    "slot": "SG",
+    "id": "45232525",
+    "name": "Kyshawn George",
+    "team": "WAS",
+    "game": "WAS@NYK",
+    "salary": 6600,
+    "proj": 31.6,
+    "ceiling": 49.01,
+    "own": 10.7,
+    "actual": 35.25,
+    "valueRank": 6,
+    "projRank": 14
+   },
+   {
+    "slot": "SF",
+    "id": "45232513",
+    "name": "AJ Dybantsa",
+    "team": "WAS",
+    "game": "WAS@NYK",
+    "salary": 7000,
+    "proj": 33.4,
+    "ceiling": 49.23,
+    "own": 12.3,
+    "actual": 40.0,
+    "valueRank": 7,
+    "projRank": 11
+   },
+   {
+    "slot": "PF",
+    "id": "45232479",
+    "name": "Anthony Davis",
+    "team": "WAS",
+    "game": "WAS@NYK",
+    "salary": 8700,
+    "proj": 44.24,
+    "ceiling": 65.36,
+    "own": 29.5,
+    "actual": 68.5,
+    "valueRank": 2,
+    "projRank": 4
+   },
+   {
+    "slot": "C",
+    "id": "45232600",
+    "name": "Alexandre Sarr",
+    "team": "WAS",
+    "game": "WAS@NYK",
+    "salary": 5100,
+    "proj": 25.39,
+    "ceiling": 43.98,
+    "own": 7.5,
+    "actual": 10.75,
+    "valueRank": 4,
+    "projRank": 29
+   },
+   {
+    "slot": "G",
+    "id": "45232758",
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "game": "ORL@CLE",
+    "salary": 3100,
+    "proj": 28.17,
+    "ceiling": 47.35,
+    "own": 75.0,
+    "actual": 12.5,
+    "valueRank": 1,
+    "projRank": 23
+   },
+   {
+    "slot": "F",
+    "id": "45232537",
+    "name": "OG Anunoby",
+    "team": "NYK",
+    "game": "WAS@NYK",
+    "salary": 6400,
+    "proj": 29.31,
+    "ceiling": 46.85,
+    "own": 14.9,
+    "actual": 0.0,
+    "valueRank": 15,
+    "projRank": 20
+   },
+   {
+    "slot": "UTIL",
+    "id": "45232589",
+    "name": "Anthony Black",
+    "team": "ORL",
+    "game": "ORL@CLE",
+    "salary": 5400,
+    "proj": 27.25,
+    "ceiling": 45.39,
+    "own": 14.0,
+    "actual": 30.0,
+    "valueRank": 3,
+    "projRank": 26
+   }
+  ],
+  "composition": {
+   "salary": 50000,
+   "stars": 0,
+   "values": 1,
+   "maxFromOneGame": 5,
+   "maxGame": "WAS@NYK",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "CLE",
+    "NYK",
+    "ORL",
+    "WAS"
+   ],
+   "teamCount": 4,
+   "games": 2,
+   "ownSum": 186.3,
+   "proj": 254.8,
+   "actual": 224.2
+  }
+ },
+ "standing": {
+  "ourActual": 224.25,
+  "optimalActual": 348.0,
+  "pctOfOptimal": 64.4,
+  "optimalOurProj": 216.15,
+  "ourProj": 254.77,
+  "projGap": 38.62,
+  "overlap": 1
+ },
+ "topN": {
+  "count": 50,
+  "minUnique": 1,
+  "scores": [
+   348,
+   347.5,
+   347.5,
+   347,
+   347,
+   347,
+   347,
+   346.5,
+   345.5,
+   345.25,
+   345,
+   345,
+   345,
+   344.5,
+   344.5,
+   344.25,
+   344,
+   344,
+   344,
+   344,
+   343.75,
+   343.5,
+   343.25,
+   343.25,
+   343,
+   342.75,
+   342.75,
+   342.75,
+   342.75,
+   342.5,
+   342.5,
+   342.5,
+   342.25,
+   342.25,
+   342.25,
+   342.25,
+   342.25,
+   342.25,
+   342.25,
+   342,
+   342,
+   341.75,
+   341.75,
+   341.75,
+   341.75,
+   341.75,
+   341.75,
+   341.75,
+   341.5,
+   341.5
+  ],
+  "composition": {
+   "lineups": 50,
+   "avgSalary": 49686.0,
+   "avgStars": 1.02,
+   "avgValues": 2.46,
+   "avgMaxFromOneGame": 3.08,
+   "avgTeamCount": 6.04,
+   "avgOwnSum": 101.46,
+   "avgActual": 343.66,
+   "maxFromOneGameCounts": {
+    "2": 4,
+    "3": 38,
+    "4": 8
+   },
+   "starsCounts": {
+    "0": 3,
+    "1": 43,
+    "2": 4
+   },
+   "pctMaxGameIsHighestTotal": 20.0,
+   "teamUsage": {
+    "LAC": 50,
+    "WAS": 50,
+    "MIN": 48,
+    "ORL": 47,
+    "LAL": 46,
+    "OKC": 31,
+    "NYK": 19,
+    "CLE": 11
+   }
+  },
+  "playerCounts": [
+   {
+    "id": "45232545",
+    "name": "Brandon Ingram",
+    "count": 50
+   },
+   {
+    "id": "45232479",
+    "name": "Anthony Davis",
+    "count": 50
+   },
+   {
+    "id": "45232466",
+    "name": "Franz Wagner",
+    "count": 46
+   },
+   {
+    "id": "45232657",
+    "name": "Trey Lyles",
+    "count": 45
+   },
+   {
+    "id": "45232693",
+    "name": "Ziaire Williams",
+    "count": 42
+   },
+   {
+    "id": "45232593",
+    "name": "Bones Hyland",
+    "count": 29
+   },
+   {
+    "id": "45232582",
+    "name": "Jared McCain",
+    "count": 26
+   },
+   {
+    "id": "45232476",
+    "name": "Jalen Brunson",
+    "count": 16
+   },
+   {
+    "id": "45232504",
+    "name": "Austin Reaves",
+    "count": 15
+   },
+   {
+    "id": "45232714",
+    "name": "Isaiah Jackson",
+    "count": 13
+   },
+   {
+    "id": "45232652",
+    "name": "Goga Bitadze",
+    "count": 13
+   },
+   {
+    "id": "45232721",
+    "name": "Will Riley",
+    "count": 10
+   },
+   {
+    "id": "45232553",
+    "name": "Ajay Mitchell",
+    "count": 6
+   },
+   {
+    "id": "45232562",
+    "name": "Aday Mara",
+    "count": 6
+   },
+   {
+    "id": "45232528",
+    "name": "Jarrett Allen",
+    "count": 5
+   }
+  ]
+ },
+ "smash": [
+  {
+   "id": "45232479",
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "pos": "PF/C",
+   "salary": 8700,
+   "actual": 68.5,
+   "multiple": 7.87,
+   "minutesBump": 0.0,
+   "teamImplied": 103.8,
+   "spread": 9.0,
+   "proj": 44.24,
+   "ceiling": 65.36,
+   "own": 29.5,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232466",
+   "name": "Franz Wagner",
+   "team": "ORL",
+   "pos": "SF/PF",
+   "salary": 9300,
+   "actual": 59.25,
+   "multiple": 6.37,
+   "minutesBump": 0.0,
+   "teamImplied": 110.2,
+   "spread": 1.0,
+   "proj": 38.18,
+   "ceiling": 59.32,
+   "own": 19.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232476",
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "pos": "PG",
+   "salary": 8800,
+   "actual": 53.25,
+   "multiple": 6.05,
+   "minutesBump": 0.0,
+   "teamImplied": 112.8,
+   "spread": -9.0,
+   "proj": 37.49,
+   "ceiling": 51.65,
+   "own": 23.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232545",
+   "name": "Brandon Ingram",
+   "team": "LAC",
+   "pos": "SG",
+   "salary": 6300,
+   "actual": 49.0,
+   "multiple": 7.78,
+   "minutesBump": 0.0,
+   "teamImplied": 105.0,
+   "spread": 7.5,
+   "proj": 30.4,
+   "ceiling": 46.88,
+   "own": 11.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232504",
+   "name": "Austin Reaves",
+   "team": "LAL",
+   "pos": "PG/SG",
+   "salary": 7500,
+   "actual": 45.75,
+   "multiple": 6.1,
+   "minutesBump": 0.0,
+   "teamImplied": 110.8,
+   "spread": 1.5,
+   "proj": 32.74,
+   "ceiling": 47.77,
+   "own": 14.8,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232562",
+   "name": "Aday Mara",
+   "team": "OKC",
+   "pos": "PF/C",
+   "salary": 5900,
+   "actual": 35.5,
+   "multiple": 6.02,
+   "minutesBump": 0.0,
+   "teamImplied": 112.2,
+   "spread": -1.5,
+   "proj": 26.59,
+   "ceiling": 43.31,
+   "own": 11.3,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232582",
+   "name": "Jared McCain",
+   "team": "OKC",
+   "pos": "PG/SG",
+   "salary": 5500,
+   "actual": 35.25,
+   "multiple": 6.41,
+   "minutesBump": 0.0,
+   "teamImplied": 112.2,
+   "spread": -1.5,
+   "proj": 20.67,
+   "ceiling": 35.33,
+   "own": 5.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232593",
+   "name": "Bones Hyland",
+   "team": "MIN",
+   "pos": "PG/SG",
+   "salary": 5300,
+   "actual": 34.75,
+   "multiple": 6.56,
+   "minutesBump": 1.8,
+   "teamImplied": 112.5,
+   "spread": -7.5,
+   "proj": 24.76,
+   "ceiling": 41.39,
+   "own": 12.7,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232657",
+   "name": "Trey Lyles",
+   "team": "MIN",
+   "pos": "PF/C",
+   "salary": 4000,
+   "actual": 32.0,
+   "multiple": 8.0,
+   "minutesBump": 0.9,
+   "teamImplied": 112.5,
+   "spread": -7.5,
+   "proj": 17.43,
+   "ceiling": 29.23,
+   "own": 6.4,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232693",
+   "name": "Ziaire Williams",
+   "team": "LAL",
+   "pos": "SF/PF",
+   "salary": 3700,
+   "actual": 28.25,
+   "multiple": 7.64,
+   "minutesBump": 0.0,
+   "teamImplied": 110.8,
+   "spread": 1.5,
+   "proj": 13.88,
+   "ceiling": 25.88,
+   "own": 2.9,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232652",
+   "name": "Goga Bitadze",
+   "team": "ORL",
+   "pos": "C",
+   "salary": 4100,
+   "actual": 26.25,
+   "multiple": 6.4,
+   "minutesBump": 0.0,
+   "teamImplied": 110.2,
+   "spread": 1.0,
+   "proj": 15.54,
+   "ceiling": 27.82,
+   "own": 3.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232714",
+   "name": "Isaiah Jackson",
+   "team": "LAC",
+   "pos": "C",
+   "salary": 3400,
+   "actual": 22.5,
+   "multiple": 6.62,
+   "minutesBump": 0.0,
+   "teamImplied": 105.0,
+   "spread": 7.5,
+   "proj": 13.86,
+   "ceiling": 26.64,
+   "own": 2.3,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45232721",
+   "name": "Will Riley",
+   "team": "WAS",
+   "pos": "PF",
+   "salary": 3400,
+   "actual": 22.0,
+   "multiple": 6.47,
+   "minutesBump": 0.0,
+   "teamImplied": 103.8,
+   "spread": 9.0,
+   "proj": 7.48,
+   "ceiling": 26.43,
+   "own": 0.5,
+   "projectedToPlay": true
+  }
+ ],
+ "settings": {
+  "hindsight_top_n": 50,
+  "hindsight_min_unique": 1,
+  "smash_multiplier": 6,
+  "star_salary": 9000,
+  "value_salary": 4500,
+  "projection_miss_margin": 5,
+  "settings_miss_value_rank": 20
+ },
+ "solver": "highs"
+}
