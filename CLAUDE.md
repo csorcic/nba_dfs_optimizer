@@ -69,6 +69,8 @@ Build in Python, with every weight in `config/settings.yaml`.
 2. **Minutes:** recent average minutes, then:
    - Redistribute minutes from teammates who are `OUT` (by position and depth), and show this as "minutes bump" in the app.
    - Trim starters' minutes when the spread is large (blowout risk).
+   - When a team's minutes exceed 240, trim the middle of the rotation most and stars least (`trim_protect_minutes`).
+   - A cheap player (`no_games_max_salary`) with no games this season is projected for 0.
    - Chris can override minutes in the app.
 3. **Vegas adjustment:**
    - Implied team total = total / 2 − spread / 2, using the team's own spread (negative for the favorite).

@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 
 from pipeline.config import load_settings
-from pipeline.project import _blend, pos_groups, project
+from pipeline.project import _blend, pos_groups, project, trim_to_team_minutes
 
 CUR, PRI = 2027, 2026
 
@@ -129,3 +129,49 @@ def test_prior_season_blend_early_in_season(settings):
     settings["projections"]["use_prior_season"] = False
     df = project(players_df(["a"]), logs, {}, settings, CUR, PRI).set_index("key")
     assert df.loc["a", "fppm"] == pytest.approx(2.0)
+
+
+def test_cheap_player_with_no_games_this_season_is_projected_zero(settings):
+    logs = pd.concat([make_logs(ROSTER), make_logs({"z": (30, 30, "G")}, season=PRI)])
+    p = players_df(list(ROSTER) + ["z"])
+    p["salary"] = [6000] * len(ROSTER) + [3000]
+    df = project(p, logs, {}, settings, CUR, PRI).set_index("key")
+    assert df.loc["z", "proj"] == 0 and df.loc["z", "minutes"] == 0
+    assert df.loc["a", "minutes"] == pytest.approx(36)  # he takes no minutes from teammates
+
+
+def test_pricier_player_back_from_injury_keeps_his_projection(settings):
+    logs = pd.concat([make_logs(ROSTER), make_logs({"z": (30, 30, "G")}, season=PRI)])
+    p = players_df(list(ROSTER) + ["z"])
+    p["salary"] = 6000
+    df = project(p, logs, {}, settings, CUR, PRI).set_index("key")
+    assert df.loc["z", "proj"] > 0
+
+
+def test_no_games_rule_waits_until_the_team_has_played_enough(settings):
+    n = settings["projections"]["no_games_min_team_games"] - 1
+    logs = pd.concat([make_logs(ROSTER, n_games=n), make_logs({"z": (30, 30, "G")}, season=PRI)])
+    p = players_df(list(ROSTER) + ["z"])
+    p["salary"] = 3000
+    df = project(p, logs, {}, settings, CUR, PRI).set_index("key")
+    assert df.loc["z", "proj"] > 0
+
+
+def test_extra_minutes_come_off_the_bench_before_stars():
+    m = trim_to_team_minutes(pd.Series([36.0] * 5 + [20.0] * 5), 240, 36)
+    assert m.sum() == pytest.approx(240)
+    assert 36 - m.iloc[0] < 1.5 < 20 - m.iloc[5]
+    # still fits, and never goes negative, when far over the limit
+    big = trim_to_team_minutes(pd.Series([38.0] * 12), 240, 36)
+    assert big.sum() == pytest.approx(240) and (big >= 0).all()
+
+
+def test_bump_survives_when_it_fills_the_team_to_exactly_240(settings):
+    # Uneven minutes make the sum land a hair above 240; the bump must not be lost to rounding.
+    roster = {f"p{i}": (m, m, pos) for i, (m, pos) in enumerate(
+        [(35.1, "G"), (33.3, "G"), (31.7, "F"), (29.9, "F"), (28.3, "C"), (23.7, "G"), (21.1, "F"), (19.3, "C"), (17.6, "G")])}
+    logs = make_logs(roster)
+    for out in roster:
+        df = project(players_df(roster, out={out}, pos={k: v[2] for k, v in roster.items()}), logs, {},
+                     settings, CUR, PRI).set_index("key")
+        assert (df.drop(out)["minutes_bump"] > 0).any()
