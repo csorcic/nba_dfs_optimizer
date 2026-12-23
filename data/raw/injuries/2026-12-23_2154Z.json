@@ -1,0 +1,1109 @@
+[
+{
+"espn_id": "4397183",
+"name": "Aaron Wiggins",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-12-19T21:43Z",
+"injury": "Achilles",
+"return_date": "2027-01-10"
+},
+{
+"espn_id": "4712863",
+"name": "Mouhamed Gueye",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-12-16T15:46Z",
+"injury": "Foot",
+"return_date": "2027-01-07"
+},
+{
+"espn_id": "2490149",
+"name": "CJ McCollum",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-12-15T18:49Z",
+"injury": "Calf",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4701230",
+"name": "Jalen Johnson",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-12-14T23:24Z",
+"injury": "Ankle",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4873201",
+"name": "Asa Newell",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-11-17T21:16Z",
+"injury": "Toe",
+"return_date": "2027-03-17"
+},
+{
+"espn_id": "5105571",
+"name": "Henri Veesaar",
+"team": "ATL",
+"status": "Out",
+"updated": "2026-09-21T19:50Z",
+"injury": "Knee",
+"return_date": "2027-07-01"
+},
+{
+"espn_id": "4702745",
+"name": "Amari Williams",
+"team": "BOS",
+"status": "Out",
+"updated": "2026-12-23T16:32Z",
+"injury": "Teeth",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "4397424",
+"name": "Neemias Queta",
+"team": "BOS",
+"status": "Day-To-Day",
+"updated": "2026-12-22T21:02Z",
+"injury": "Knee",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5279130",
+"name": "Nolan Traore",
+"team": "BKN",
+"status": "Out",
+"updated": "2026-11-23T15:22Z",
+"injury": "Hamstring",
+"return_date": "2027-01-27"
+},
+{
+"espn_id": "4433249",
+"name": "Moussa Diabate",
+"team": "CHA",
+"status": "Out",
+"updated": "2026-12-22T22:05Z",
+"injury": "Concussion",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "5061575",
+"name": "Kon Knueppel",
+"team": "CHA",
+"status": "Out",
+"updated": "2026-12-20T22:08Z",
+"injury": "Hamstring",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4431687",
+"name": "Patrick Williams",
+"team": "CHI",
+"status": "Day-To-Day",
+"updated": "2026-12-23T16:27Z",
+"injury": "Hamstring",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5095151",
+"name": "Caleb Wilson",
+"team": "CHI",
+"status": "Out",
+"updated": "2026-12-23T16:27Z",
+"injury": "Hand",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "5242496",
+"name": "Noa Essengue",
+"team": "CHI",
+"status": "Day-To-Day",
+"updated": "2026-12-23T16:24Z",
+"injury": "Hip",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4397189",
+"name": "Jalen Smith",
+"team": "CHI",
+"status": "Out",
+"updated": "2026-12-22T19:51Z",
+"injury": "Calf",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4683747",
+"name": "Jaylon Tyson",
+"team": "CLE",
+"status": "Out",
+"updated": "2026-12-23T17:26Z",
+"injury": "Ankle",
+"return_date": "2026-12-31"
+},
+{
+"espn_id": "4576087",
+"name": "Peyton Watson",
+"team": "CLE",
+"status": "Day-To-Day",
+"updated": "2026-12-22T22:07Z",
+"injury": "Back",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5106268",
+"name": "Nae'Qwan Tomlin",
+"team": "CLE",
+"status": "Out",
+"updated": "2026-12-14T22:05Z",
+"injury": "Back",
+"return_date": "2027-01-06"
+},
+{
+"espn_id": "5148538",
+"name": "Tarik Biberovic",
+"team": "DAL",
+"status": "Out",
+"updated": "2026-12-23T21:08Z",
+"injury": "Heel",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5105806",
+"name": "Jett Howard",
+"team": "DAL",
+"status": "Out",
+"updated": "2026-12-23T21:07Z",
+"injury": "Knee",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4278594",
+"name": "Naji Marshall",
+"team": "DAL",
+"status": "Day-To-Day",
+"updated": "2026-12-23T20:56Z",
+"injury": "Shoulder",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "6442",
+"name": "Kyrie Irving",
+"team": "DAL",
+"status": "Out",
+"updated": "2026-12-21T17:13Z",
+"injury": "Knee",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4683688",
+"name": "Dereck Lively II",
+"team": "DAL",
+"status": "Out",
+"updated": "2026-12-21T15:08Z",
+"injury": "Foot",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4278078",
+"name": "P.J. Washington",
+"team": "DAL",
+"status": "Out",
+"updated": "2026-12-16T23:07Z",
+"injury": "Finger",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4698719",
+"name": "Trevon Brazile",
+"team": "DEN",
+"status": "Out",
+"updated": "2026-12-23T01:03Z",
+"injury": "Thumb",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "4433621",
+"name": "Jalen Duren",
+"team": "DET",
+"status": "Out",
+"updated": "2026-12-23T18:36Z",
+"injury": "Hamstring",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4432166",
+"name": "Cade Cunningham",
+"team": "DET",
+"status": "Out",
+"updated": "2026-12-10T20:24Z",
+"injury": "Knee",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "2990962",
+"name": "Taurean Prince",
+"team": "DET",
+"status": "Out",
+"updated": "2026-11-24T18:33Z",
+"injury": "Knee",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "4397886",
+"name": "Charles Bassey",
+"team": "GSW",
+"status": "Day-To-Day",
+"updated": "2026-12-23T21:03Z",
+"injury": "Illness",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4066436",
+"name": "De'Anthony Melton",
+"team": "GSW",
+"status": "Out",
+"updated": "2026-12-23T20:54Z",
+"injury": "Knee",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "6589",
+"name": "Draymond Green",
+"team": "GSW",
+"status": "Out",
+"updated": "2026-12-23T20:52Z",
+"injury": "Abdomen",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "3975",
+"name": "Stephen Curry",
+"team": "GSW",
+"status": "Day-To-Day",
+"updated": "2026-12-23T20:50Z",
+"injury": "Elbow",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4432171",
+"name": "Moses Moody",
+"team": "GSW",
+"status": "Out",
+"updated": "2026-12-11T01:09Z",
+"injury": "Knee",
+"return_date": "2027-01-15"
+},
+{
+"espn_id": "6430",
+"name": "Jimmy Butler III",
+"team": "GSW",
+"status": "Out",
+"updated": "2026-12-11T01:02Z",
+"injury": "Knee",
+"return_date": "2027-01-15"
+},
+{
+"espn_id": "3102531",
+"name": "Kristaps Porzingis",
+"team": "GSW",
+"status": "Out",
+"updated": "2026-11-06T21:26Z",
+"injury": "Illness",
+"return_date": "2027-01-02"
+},
+{
+"espn_id": "2990992",
+"name": "Marcus Smart",
+"team": "HOU",
+"status": "Day-To-Day",
+"updated": "2026-12-22T20:51Z",
+"injury": "Back",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4433192",
+"name": "Tari Eason",
+"team": "HOU",
+"status": "Day-To-Day",
+"updated": "2026-12-22T20:41Z",
+"injury": "Toe",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4432639",
+"name": "Jabari Smith Jr.",
+"team": "HOU",
+"status": "Out",
+"updated": "2026-12-22T17:27Z",
+"injury": "Ankle",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "3133603",
+"name": "Kelly Oubre Jr.",
+"team": "IND",
+"status": "Day-To-Day",
+"updated": "2026-12-23T19:18Z",
+"injury": "Illness",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "2530530",
+"name": "T.J. McConnell",
+"team": "IND",
+"status": "Day-To-Day",
+"updated": "2026-12-23T00:13Z",
+"injury": "Hamstring",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5157066",
+"name": "Johnny Furphy",
+"team": "IND",
+"status": "Day-To-Day",
+"updated": "2026-12-23T00:10Z",
+"injury": "Knee",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5105854",
+"name": "Braden Smith",
+"team": "IND",
+"status": "Day-To-Day",
+"updated": "2026-12-23T00:05Z",
+"injury": "Illness",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4017837",
+"name": "Ivica Zubac",
+"team": "IND",
+"status": "Day-To-Day",
+"updated": "2026-12-23T00:03Z",
+"injury": "Ankle",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4396993",
+"name": "Tyrese Haliburton",
+"team": "IND",
+"status": "Out",
+"updated": "2026-12-19T00:26Z",
+"injury": "Hamstring",
+"return_date": "2027-01-09"
+},
+{
+"espn_id": "4592829",
+"name": "Quenton Jackson",
+"team": "IND",
+"status": "Out",
+"updated": "2026-12-04T18:42Z",
+"injury": "Foot",
+"return_date": "2027-03-02"
+},
+{
+"espn_id": "4433076",
+"name": "Ben Sheppard",
+"team": "IND",
+"status": "Out",
+"updated": "2026-10-28T21:41Z",
+"injury": "Knee",
+"return_date": "2027-01-02"
+},
+{
+"espn_id": "4432170",
+"name": "Isaiah Jackson",
+"team": "LAC",
+"status": "Out",
+"updated": "2026-12-23T01:07Z",
+"injury": "Illness",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "5254165",
+"name": "Keaton Wagler",
+"team": "LAC",
+"status": "Out",
+"updated": "2026-12-23T01:04Z",
+"injury": "Groin",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "6580",
+"name": "Bradley Beal",
+"team": "LAC",
+"status": "Out",
+"updated": "2026-10-15T01:03Z",
+"injury": "Knee",
+"return_date": "2026-12-31"
+},
+{
+"espn_id": "4396818",
+"name": "Jordan Miller",
+"team": "LAC",
+"status": "Out",
+"updated": "2026-08-26T20:04Z",
+"injury": "Shoulder",
+"return_date": "2027-03-02"
+},
+{
+"espn_id": "5060631",
+"name": "Adou Thiero",
+"team": "LAL",
+"status": "Day-To-Day",
+"updated": "2026-12-23T01:06Z",
+"injury": "Face",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5112087",
+"name": "Jaylen Wells",
+"team": "MEM",
+"status": "Day-To-Day",
+"updated": "2026-12-23T19:04Z",
+"injury": "Neck",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4593016",
+"name": "Quinten Post",
+"team": "MEM",
+"status": "Out",
+"updated": "2026-12-22T23:08Z",
+"injury": "Ankle",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4903027",
+"name": "Cedric Coward",
+"team": "MEM",
+"status": "Day-To-Day",
+"updated": "2026-12-22T23:08Z",
+"injury": "Neck",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5231919",
+"name": "Karim Lopez",
+"team": "MEM",
+"status": "Out",
+"updated": "2026-12-21T19:11Z",
+"injury": "Hamstring",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4596528",
+"name": "Lawson Lovering",
+"team": "MEM",
+"status": "Day-To-Day",
+"updated": "2026-12-15T15:22Z",
+"injury": "Toe",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "4065733",
+"name": "Ty Jerome",
+"team": "MEM",
+"status": "Out",
+"updated": "2026-12-10T19:22Z",
+"injury": "Hamstring",
+"return_date": "2027-01-03"
+},
+{
+"espn_id": "5105550",
+"name": "GG Jackson",
+"team": "MEM",
+"status": "Out",
+"updated": "2026-11-17T23:18Z",
+"injury": "Foot",
+"return_date": "2027-01-18"
+},
+{
+"espn_id": "5105462",
+"name": "Richie Saunders",
+"team": "MEM",
+"status": "Out",
+"updated": "2026-11-07T17:24Z",
+"injury": "Knee",
+"return_date": "2027-01-18"
+},
+{
+"espn_id": "4395725",
+"name": "Tyler Herro",
+"team": "MIL",
+"status": "Out",
+"updated": "2026-12-23T19:07Z",
+"injury": "Back",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "2991043",
+"name": "Caris LeVert",
+"team": "MIL",
+"status": "Out",
+"updated": "2026-12-22T22:51Z",
+"injury": "Knee",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "4432848",
+"name": "Jaime Jaquez Jr.",
+"team": "MIL",
+"status": "Out",
+"updated": "2026-12-22T22:51Z",
+"injury": "Ankle",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "5164559",
+"name": "Nate Ament",
+"team": "MIL",
+"status": "Day-To-Day",
+"updated": "2026-12-22T22:48Z",
+"injury": "Back",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "3133628",
+"name": "Myles Turner",
+"team": "MIL",
+"status": "Out",
+"updated": "2026-11-30T19:18Z",
+"injury": "Knee",
+"return_date": "2027-01-12"
+},
+{
+"espn_id": "4432847",
+"name": "Terrence Shannon Jr.",
+"team": "MIN",
+"status": "Out",
+"updated": "2026-12-23T17:14Z",
+"injury": "Wrist",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "4592492",
+"name": "Bones Hyland",
+"team": "MIN",
+"status": "Day-To-Day",
+"updated": "2026-12-22T22:59Z",
+"injury": "Ankle",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4594268",
+"name": "Anthony Edwards",
+"team": "MIN",
+"status": "Out",
+"updated": "2026-12-20T22:56Z",
+"injury": "Knee",
+"return_date": "2026-12-28"
+},
+{
+"espn_id": "3934673",
+"name": "Donte DiVincenzo",
+"team": "MIN",
+"status": "Out",
+"updated": "2026-12-20T18:24Z",
+"injury": "Achilles",
+"return_date": "2027-01-03"
+},
+{
+"espn_id": "5279133",
+"name": "Joan Beringer",
+"team": "MIN",
+"status": "Out",
+"updated": "2026-12-16T17:45Z",
+"injury": "Knee",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "4395628",
+"name": "Zion Williamson",
+"team": "NOP",
+"status": "Out",
+"updated": "2026-12-23T17:51Z",
+"injury": "Personal",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4997538",
+"name": "Karlo Matkovic",
+"team": "NOP",
+"status": "Out",
+"updated": "2026-12-23T17:46Z",
+"injury": "Achilles",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4683634",
+"name": "Bennedict Mathurin",
+"team": "NOP",
+"status": "Out",
+"updated": "2026-12-19T22:31Z",
+"injury": "Foot",
+"return_date": "2026-12-28"
+},
+{
+"espn_id": "4431823",
+"name": "Miles McBride",
+"team": "NYK",
+"status": "Out",
+"updated": "2026-12-22T22:23Z",
+"injury": "Groin",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "3914044",
+"name": "Landry Shamet",
+"team": "NYK",
+"status": "Out",
+"updated": "2026-12-22T22:18Z",
+"injury": "Calf",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "3934672",
+"name": "Jalen Brunson",
+"team": "NYK",
+"status": "Day-To-Day",
+"updated": "2026-12-22T22:11Z",
+"injury": "Wrist",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "5289900",
+"name": "Mohamed Diawara",
+"team": "NYK",
+"status": "Out",
+"updated": "2026-12-18T22:56Z",
+"injury": "Calf",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "2528426",
+"name": "Jordan Clarkson",
+"team": "NYK",
+"status": "Out",
+"updated": "2026-12-16T23:48Z",
+"injury": "Foot",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "4432823",
+"name": "Jaylin Williams",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-12-23T19:35Z",
+"injury": "Illness",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "2991350",
+"name": "Alex Caruso",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-12-23T19:33Z",
+"injury": "Ankle",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "4900671",
+"name": "Ajay Mitchell",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-12-19T19:23Z",
+"injury": "Knee",
+"return_date": "2027-10-01"
+},
+{
+"espn_id": "4593803",
+"name": "Jalen Williams",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-11-23T18:43Z",
+"injury": "Leg",
+"return_date": "2027-03-02"
+},
+{
+"espn_id": "5061603",
+"name": "Thomas Sorber",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-11-18T00:01Z",
+"injury": "Knee",
+"return_date": "2027-01-31"
+},
+{
+"espn_id": "4683692",
+"name": "Cason Wallace",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-10-31T01:16Z",
+"injury": "Shoulder",
+"return_date": "2027-03-02"
+},
+{
+"espn_id": "4433255",
+"name": "Chet Holmgren",
+"team": "OKC",
+"status": "Out",
+"updated": "2026-10-31T01:02Z",
+"injury": "Knee",
+"return_date": "2027-01-02"
+},
+{
+"espn_id": "5239561",
+"name": "Jase Richardson",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-23T17:24Z",
+"injury": "Concussion",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4566434",
+"name": "Franz Wagner",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-23T16:18Z",
+"injury": "Ankle",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4432573",
+"name": "Paolo Banchero",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-21T16:20Z",
+"injury": "Ankle",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4348700",
+"name": "Goga Bitadze",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-20T20:01Z",
+"injury": "Pectoral",
+"return_date": "2027-10-01"
+},
+{
+"espn_id": "5214637",
+"name": "Noah Penda",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-15T22:37Z",
+"injury": "Hamstring",
+"return_date": "2027-01-06"
+},
+{
+"espn_id": "4065654",
+"name": "Jonathan Isaac",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-15T22:34Z",
+"injury": "Knee",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "5107251",
+"name": "Izaiyah Nelson",
+"team": "ORL",
+"status": "Out",
+"updated": "2026-12-11T04:48Z",
+"injury": "Ankle",
+"return_date": "2027-01-01"
+},
+{
+"espn_id": "5099752",
+"name": "Rayan Rupert",
+"team": "PHI",
+"status": "Day-To-Day",
+"updated": "2026-12-23T17:06Z",
+"injury": "Personal",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "1966",
+"name": "LeBron James",
+"team": "PHI",
+"status": "Out",
+"updated": "2026-12-22T22:14Z",
+"injury": "Back",
+"return_date": "2026-12-25"
+},
+{
+"espn_id": "3059318",
+"name": "Joel Embiid",
+"team": "PHI",
+"status": "Out",
+"updated": "2026-12-20T22:08Z",
+"injury": "Ankle",
+"return_date": "2026-12-29"
+},
+{
+"espn_id": "4871141",
+"name": "Ariel Hukporti",
+"team": "PHI",
+"status": "Out",
+"updated": "2026-10-06T19:17Z",
+"injury": "Achilles",
+"return_date": "2027-10-01"
+},
+{
+"espn_id": "4066383",
+"name": "Miles Bridges",
+"team": "PHX",
+"status": "Day-To-Day",
+"updated": "2026-12-23T17:16Z",
+"injury": "Foot",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "3155526",
+"name": "Dillon Brooks",
+"team": "PHX",
+"status": "Out",
+"updated": "2026-12-23T00:20Z",
+"injury": "Knee",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "5041953",
+"name": "Koa Peat",
+"team": "PHX",
+"status": "Out",
+"updated": "2026-12-23T00:20Z",
+"injury": "Ankle",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4278585",
+"name": "Collin Gillespie",
+"team": "PHX",
+"status": "Out",
+"updated": "2026-12-23T00:19Z",
+"injury": "Ankle",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4701232",
+"name": "Mark Williams",
+"team": "PHX",
+"status": "Out",
+"updated": "2026-09-11T16:03Z",
+"injury": "Shoulder",
+"return_date": "2027-02-03"
+},
+{
+"espn_id": "4279888",
+"name": "Ja Morant",
+"team": "POR",
+"status": "Out",
+"updated": "2026-12-23T18:19Z",
+"injury": "Nose",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4066211",
+"name": "Robert Williams III",
+"team": "POR",
+"status": "Day-To-Day",
+"updated": "2026-12-22T22:10Z",
+"injury": "Knee",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "6606",
+"name": "Damian Lillard",
+"team": "POR",
+"status": "Out",
+"updated": "2026-12-15T20:08Z",
+"injury": "Calf",
+"return_date": "2027-01-02"
+},
+{
+"espn_id": "4578893",
+"name": "Vit Krejci",
+"team": "POR",
+"status": "Out",
+"updated": "2026-11-11T19:56Z",
+"injury": "Ankle",
+"return_date": "2027-01-12"
+},
+{
+"espn_id": "4914336",
+"name": "Shaedon Sharpe",
+"team": "POR",
+"status": "Out",
+"updated": "2026-08-24T20:23Z",
+"injury": "Knee",
+"return_date": "2027-03-02"
+},
+{
+"espn_id": "4395650",
+"name": "Leaky Black",
+"team": "SAC",
+"status": "Out",
+"updated": "2026-12-23T21:22Z",
+"injury": "Ankle",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "4594327",
+"name": "Keegan Murray",
+"team": "SAC",
+"status": "Out",
+"updated": "2026-12-23T01:21Z",
+"injury": "Ankle",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "3907387",
+"name": "Ben Simmons",
+"team": "SAC",
+"status": "Out",
+"updated": "2026-10-21T04:22Z",
+"injury": "Achilles",
+"return_date": "2027-10-01"
+},
+{
+"espn_id": "5105337",
+"name": "Maliq Brown",
+"team": "SAS",
+"status": "Day-To-Day",
+"updated": "2026-12-22T16:11Z",
+"injury": "Lower Leg",
+"return_date": "2026-12-27"
+},
+{
+"espn_id": "5101845",
+"name": "Jayden Quaintance",
+"team": "SAS",
+"status": "Out",
+"updated": "2026-12-14T22:27Z",
+"injury": "Knee",
+"return_date": "2027-01-01"
+},
+{
+"espn_id": "4066259",
+"name": "De'Aaron Fox",
+"team": "SAS",
+"status": "Out",
+"updated": "2026-12-14T17:28Z",
+"injury": "Hamstring",
+"return_date": "2027-01-06"
+},
+{
+"espn_id": "4395723",
+"name": "Keldon Johnson",
+"team": "SAS",
+"status": "Out",
+"updated": "2026-12-10T16:22Z",
+"injury": "Hamstring",
+"return_date": "2027-01-01"
+},
+{
+"espn_id": "4431893",
+"name": "Jamison Battle",
+"team": "TOR",
+"status": "Day-To-Day",
+"updated": "2026-12-23T18:57Z",
+"injury": "Ankle",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "3134908",
+"name": "Jakob Poeltl",
+"team": "TOR",
+"status": "Day-To-Day",
+"updated": "2026-12-23T18:54Z",
+"injury": "Oblique",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4431684",
+"name": "Trayce Jackson-Davis",
+"team": "TOR",
+"status": "Out",
+"updated": "2026-12-21T21:33Z",
+"injury": "Ankle",
+"return_date": "2026-12-28"
+},
+{
+"espn_id": "4433134",
+"name": "Scottie Barnes",
+"team": "TOR",
+"status": "Out",
+"updated": "2026-12-20T19:05Z",
+"injury": "Knee",
+"return_date": "2026-12-28"
+},
+{
+"espn_id": "6450",
+"name": "Kawhi Leonard",
+"team": "TOR",
+"status": "Out",
+"updated": "2026-12-17T19:26Z",
+"injury": "Knee",
+"return_date": "2027-02-26"
+},
+{
+"espn_id": "4432811",
+"name": "Josh Green",
+"team": "UTA",
+"status": "Out",
+"updated": "2026-12-22T18:34Z",
+"injury": "Ankle",
+"return_date": "2026-12-30"
+},
+{
+"espn_id": "5041955",
+"name": "Darryn Peterson",
+"team": "UTA",
+"status": "Out",
+"updated": "2026-12-15T17:32Z",
+"injury": "Groin",
+"return_date": "2026-12-30"
+},
+{
+"espn_id": "6583",
+"name": "Anthony Davis",
+"team": "WAS",
+"status": "Day-To-Day",
+"updated": "2026-12-23T17:34Z",
+"injury": "Back",
+"return_date": "2026-12-23"
+},
+{
+"espn_id": "4997537",
+"name": "Tristan Vukcevic",
+"team": "WAS",
+"status": "Out",
+"updated": "2026-12-02T20:48Z",
+"injury": "Hip",
+"return_date": "2026-12-26"
+},
+{
+"espn_id": "4432907",
+"name": "Justin Champagnie",
+"team": "WAS",
+"status": "Out",
+"updated": "2026-10-28T18:38Z",
+"injury": "Foot",
+"return_date": "2027-02-25"
+},
+{
+"espn_id": "4606840",
+"name": "Jamir Watkins",
+"team": "WAS",
+"status": "Out",
+"updated": "2026-07-30T20:11Z",
+"injury": "Knee",
+"return_date": "2027-04-02"
+}
+]

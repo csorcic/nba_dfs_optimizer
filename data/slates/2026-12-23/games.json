@@ -6,46 +6,46 @@
   {
    "game": "CHA@ORL",
    "lock_time": "2026-12-23T19:00:00-05:00",
-   "total": 208.0,
+   "total": 209.0,
    "home_spread": -3.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T00:10:00Z",
-   "home_implied": 105.75,
-   "away_implied": 102.25
+   "home_implied": 106.25,
+   "away_implied": 102.75
   },
   {
    "game": "CLE@WAS",
    "lock_time": "2026-12-23T19:00:00-05:00",
-   "total": 224.5,
-   "home_spread": 8.5,
+   "total": 226.0,
+   "home_spread": 9.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T00:10:00Z",
-   "home_implied": 108.0,
-   "away_implied": 116.5
+   "home_implied": 108.5,
+   "away_implied": 117.5
   },
   {
    "game": "DET@ATL",
    "lock_time": "2026-12-23T19:00:00-05:00",
-   "total": 219.0,
+   "total": 219.5,
    "home_spread": -2.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T00:10:00Z",
-   "home_implied": 110.75,
-   "away_implied": 108.25
+   "home_implied": 111.0,
+   "away_implied": 108.5
   },
   {
    "game": "CHI@MIA",
    "lock_time": "2026-12-23T19:30:00-05:00",
-   "total": 236.5,
+   "total": 236.0,
    "home_spread": -8.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T00:40:00Z",
-   "home_implied": 122.5,
-   "away_implied": 114.0
+   "home_implied": 122.25,
+   "away_implied": 113.75
   },
   {
    "game": "HOU@PHI",
@@ -94,35 +94,35 @@
   {
    "game": "MIN@MIL",
    "lock_time": "2026-12-23T20:00:00-05:00",
-   "total": 227.5,
-   "home_spread": 11.0,
+   "total": 227.0,
+   "home_spread": 11.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T01:10:00Z",
-   "home_implied": 108.25,
+   "home_implied": 107.75,
    "away_implied": 119.25
   },
   {
    "game": "OKC@NOP",
    "lock_time": "2026-12-23T20:00:00-05:00",
    "total": 226.5,
-   "home_spread": 2.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-24T01:10:00Z",
-   "home_implied": 112.25,
-   "away_implied": 114.25
-  },
-  {
-   "game": "TOR@MEM",
-   "lock_time": "2026-12-23T20:00:00-05:00",
-   "total": 217.5,
-   "home_spread": -6.5,
+   "home_spread": 2.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-24T01:10:00Z",
    "home_implied": 112.0,
-   "away_implied": 105.5
+   "away_implied": 114.5
+  },
+  {
+   "game": "TOR@MEM",
+   "lock_time": "2026-12-23T20:00:00-05:00",
+   "total": 218.5,
+   "home_spread": -6.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T01:10:00Z",
+   "home_implied": 112.5,
+   "away_implied": 106.0
   }
  ]
 }

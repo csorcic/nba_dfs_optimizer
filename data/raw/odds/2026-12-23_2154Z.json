@@ -1,0 +1,101 @@
+{
+ "CHA@ORL": {
+  "total": 209.0,
+  "home_spread": -3.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:10:00Z",
+  "home_implied": 106.25,
+  "away_implied": 102.75
+ },
+ "CHI@MIA": {
+  "total": 236.0,
+  "home_spread": -8.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:40:00Z",
+  "home_implied": 122.25,
+  "away_implied": 113.75
+ },
+ "CLE@WAS": {
+  "total": 226.0,
+  "home_spread": 9.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:10:00Z",
+  "home_implied": 108.5,
+  "away_implied": 117.5
+ },
+ "DET@ATL": {
+  "total": 219.5,
+  "home_spread": -2.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:10:00Z",
+  "home_implied": 111.0,
+  "away_implied": 108.5
+ },
+ "HOU@PHI": {
+  "total": 225.5,
+  "home_spread": 5.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:40:00Z",
+  "home_implied": 110.0,
+  "away_implied": 115.5
+ },
+ "MIN@MIL": {
+  "total": 227.0,
+  "home_spread": 11.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T01:10:00Z",
+  "home_implied": 107.75,
+  "away_implied": 119.25
+ },
+ "OKC@NOP": {
+  "total": 226.5,
+  "home_spread": 2.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T01:10:00Z",
+  "home_implied": 112.0,
+  "away_implied": 114.5
+ },
+ "POR@BOS": {
+  "total": 216.5,
+  "home_spread": -10.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:40:00Z",
+  "home_implied": 113.25,
+  "away_implied": 103.25
+ },
+ "SAS@BKN": {
+  "total": 215.5,
+  "home_spread": 11.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:40:00Z",
+  "home_implied": 102.25,
+  "away_implied": 113.25
+ },
+ "TOR@MEM": {
+  "total": 218.5,
+  "home_spread": -6.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T01:10:00Z",
+  "home_implied": 112.5,
+  "away_implied": 106.0
+ },
+ "UTA@NYK": {
+  "total": 224.0,
+  "home_spread": -6.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-24T00:40:00Z",
+  "home_implied": 115.0,
+  "away_implied": 109.0
+ }
+}
