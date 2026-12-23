@@ -107,6 +107,8 @@ The run's summary on the Actions page shows the same note.
 - **"Today's slate hasn't been published yet"**: GitHub sometimes starts scheduled runs late. Open
   <https://github.com/csorcic/nba_dfs_optimizer/actions/workflows/pipeline.yml> → **Run workflow**.
   The app picks up the new slate a minute or two after the run turns green.
+- **Late injury news**: each update checks ESPN's injury list. For the freshest list, use the same
+  **Run workflow** button 20 to 40 minutes before the first game, then rebuild your lineups.
 - **"No betting line yet"**: sportsbooks hadn't posted that game when the pipeline ran. The later runs fill it in.
 - **A player shows NO DATA**: we couldn't find him on ESPN (usually a rookie). If he's a real rotation
   player, tell Claude his name so it can add a fix to `config/name_overrides.yaml`.

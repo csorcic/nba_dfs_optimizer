@@ -24,6 +24,10 @@ def _num(v, digits=2):
     return round(float(v), digits)
 
 
+def _text(v) -> str:
+    return v if isinstance(v, str) else ""
+
+
 def build_payload(proj: pd.DataFrame, games: list[dict], meta: dict, settings: dict) -> dict:
     players = []
     for _, r in proj.iterrows():
@@ -39,6 +43,8 @@ def build_payload(proj: pd.DataFrame, games: list[dict], meta: dict, settings: d
             "slots": str(r["roster_positions"]).split("/"),
             "salary": int(r["salary"]),
             "status": status,
+            "injury": _text(r.get("injury_note")),
+            "injuryAt": _text(r.get("injury_updated")),
             "proj": _num(r["proj"]) or 0.0,
             "floor": _num(r["floor"]),
             "ceiling": _num(r["ceiling"]),
@@ -62,6 +68,7 @@ def build_payload(proj: pd.DataFrame, games: list[dict], meta: dict, settings: d
         "fileDate": meta["slate_date"],
         "draftGroupId": meta["draft_group_id"],
         "salaryFile": meta["salary_file"],
+        "injuriesAt": meta.get("injuries_at"),  # when ESPN's injury feed was read (null = it wasn't)
         "games": [{
             "game": g["game"],
             "away": g["game"].split("@")[0],

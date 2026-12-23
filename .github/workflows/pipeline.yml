@@ -1,9 +1,10 @@
 name: Pipeline
 
 # Pulls salaries, ESPN box scores and betting lines, then builds the player table.
-# 14:15 UTC is about 8:15 AM Central (after the salary file lands at 13:47 UTC);
-# 18:30 UTC is about 12:30 PM Central (backup, since GitHub often starts scheduled runs late);
-# 22:00 UTC is about 4 PM Central (picks up line moves). Each run uses 1 Odds API request.
+# GitHub usually starts scheduled runs 3 to 5 hours late (sometimes more), so there is one an hour
+# from 17:10 to 23:10 UTC (11:10 AM to 5:10 PM Central): with luck one lands shortly before the first
+# game with fresh injury news and lines. Each run on a live slate uses 1 Odds API request
+# (8 a day = about 240 of the 500 free requests a month); with no live slate it uses none.
 # It also runs right after you upload a DK salary CSV to data/salary_upload/ on the GitHub website.
 on:
   push:
@@ -11,8 +12,7 @@ on:
     paths: ["data/salary_upload/*.csv", "data/salary_upload/*.CSV"]
   schedule:
     - cron: "15 14 * * *"
-    - cron: "30 18 * * *"
-    - cron: "0 22 * * *"
+    - cron: "10 17-23 * * *"
   workflow_dispatch:
 
 permissions:
