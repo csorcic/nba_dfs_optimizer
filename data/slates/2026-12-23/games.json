@@ -1,0 +1,128 @@
+{
+ "slate_date": "2026-12-23",
+ "draft_group_id": "158664",
+ "salary_file": "DKSalaries_NBA_2026-12-23_158664.csv",
+ "games": [
+  {
+   "game": "CHA@ORL",
+   "lock_time": "2026-12-23T19:00:00-05:00",
+   "total": 206.5,
+   "home_spread": -3.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:10:00Z",
+   "home_implied": 104.75,
+   "away_implied": 101.75
+  },
+  {
+   "game": "CLE@WAS",
+   "lock_time": "2026-12-23T19:00:00-05:00",
+   "total": 227.5,
+   "home_spread": 7.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:10:00Z",
+   "home_implied": 110.0,
+   "away_implied": 117.5
+  },
+  {
+   "game": "DET@ATL",
+   "lock_time": "2026-12-23T19:00:00-05:00",
+   "total": 219.0,
+   "home_spread": -2.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:10:00Z",
+   "home_implied": 110.5,
+   "away_implied": 108.5
+  },
+  {
+   "game": "CHI@MIA",
+   "lock_time": "2026-12-23T19:30:00-05:00",
+   "total": 237.5,
+   "home_spread": -9.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:40:00Z",
+   "home_implied": 123.25,
+   "away_implied": 114.25
+  },
+  {
+   "game": "HOU@PHI",
+   "lock_time": "2026-12-23T19:30:00-05:00",
+   "total": 224.5,
+   "home_spread": 6.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:40:00Z",
+   "home_implied": 109.25,
+   "away_implied": 115.25
+  },
+  {
+   "game": "POR@BOS",
+   "lock_time": "2026-12-23T19:30:00-05:00",
+   "total": 216.5,
+   "home_spread": -10.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:40:00Z",
+   "home_implied": 113.25,
+   "away_implied": 103.25
+  },
+  {
+   "game": "SAS@BKN",
+   "lock_time": "2026-12-23T19:30:00-05:00",
+   "total": 215.5,
+   "home_spread": 11.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:40:00Z",
+   "home_implied": 102.0,
+   "away_implied": 113.5
+  },
+  {
+   "game": "UTA@NYK",
+   "lock_time": "2026-12-23T19:30:00-05:00",
+   "total": 224.0,
+   "home_spread": -7.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T00:40:00Z",
+   "home_implied": 115.5,
+   "away_implied": 108.5
+  },
+  {
+   "game": "MIN@MIL",
+   "lock_time": "2026-12-23T20:00:00-05:00",
+   "total": 228.5,
+   "home_spread": 10.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T01:10:00Z",
+   "home_implied": 109.0,
+   "away_implied": 119.5
+  },
+  {
+   "game": "OKC@NOP",
+   "lock_time": "2026-12-23T20:00:00-05:00",
+   "total": 227.5,
+   "home_spread": -1.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T01:10:00Z",
+   "home_implied": 114.25,
+   "away_implied": 113.25
+  },
+  {
+   "game": "TOR@MEM",
+   "lock_time": "2026-12-23T20:00:00-05:00",
+   "total": 217.0,
+   "home_spread": -6.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-24T01:10:00Z",
+   "home_implied": 111.75,
+   "away_implied": 105.25
+  }
+ ]
+}
