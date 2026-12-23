@@ -102,7 +102,7 @@ function renderSlate() {
     ${stale ? `<div class="card notice">This is the ${esc(dayLabel(sl.slateDate))} slate. Today's hasn't been published yet; it usually appears after about 9:15 AM Central. If it's late, run the Pipeline on GitHub (Actions → Pipeline → Run workflow).</div>` : ""}
     ${!stale && nStarted === sl.games.length ? `<div class="card notice">All games on this slate have started. The next slate appears tomorrow morning.</div>` : ""}
     ${!stale && nStarted > 0 && nStarted < sl.games.length ? `<div class="card notice">${nStarted} of ${sl.games.length} games have started. Their players are left out of new builds automatically.</div>` : ""}
-    ${!stale && hoursOld > 10 ? `<div class="card notice">Projections are ${Math.round(hoursOld)} hours old, so late injury news and line moves may be missing.</div>` : ""}
+    ${!stale && !lateNews && hoursOld > 10 ? `<div class="card notice">Projections are ${Math.round(hoursOld)} hours old, so late injury news and line moves may be missing.</div>` : ""}
     ${lateNews ? `<div class="card notice">Games start soon and the last update was ${esc(ago(sl.generatedAt))}. For the latest injury news, <a href="https://github.com/csorcic/nba_dfs_optimizer/actions/workflows/pipeline.yml" target="_blank" rel="noopener">open Pipeline on GitHub</a> and tap Run workflow. It takes about 3 minutes.</div>` : ""}
     ${noLine ? `<div class="card notice">${noLine} game${noLine > 1 ? "s have" : " has"} no betting line yet, so those players aren't adjusted for Vegas. Sportsbooks usually post them by the afternoon update.</div>` : ""}
     <h2>${esc(dayLabel(sl.slateDate))} · ${sl.games.length} games</h2>
