@@ -51,7 +51,17 @@ def sync_salary_files(repo: str, folder: str, raw_dir: Path = RAW_DIR) -> list[P
                 f.raise_for_status()
                 (raw_dir / name).write_bytes(f.content)
                 print(f"  downloaded {name}")
-    return sorted(raw_dir.glob("DKSalaries_NBA_*.csv"), key=lambda p: FILE_RE.search(p.name).group(1))
+    return sorted(raw_dir.glob("DKSalaries_NBA_*.csv"), key=_file_order)
+
+
+def _file_order(path: Path) -> tuple[str, int]:
+    """Oldest day first; within a day, Chris's own upload last, because the last usable file is used.
+
+    Hand uploads are named with a player ID (tens of millions) and dk_salary files with a
+    draft group ID (hundreds of thousands), so the bigger number is the hand upload.
+    """
+    day, file_id = slate_info(path)
+    return day, int(file_id)
 
 
 def slate_info(path: Path) -> tuple[str, str]:

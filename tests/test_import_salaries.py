@@ -84,3 +84,20 @@ def test_bad_uploads_are_rejected_with_a_note_and_never_raise(tmp_path):
 
 def test_no_upload_folder_is_fine(tmp_path):
     assert import_uploads(3000, tmp_path / "nope", tmp_path / "raw") == ([], [])
+
+
+def test_hand_upload_beats_dk_salary_file_for_the_same_day(tmp_path, monkeypatch):
+    from pipeline import fetch_salaries
+
+    monkeypatch.setenv("DK_SALARY_DIR", str(tmp_path / "none"))
+    raw = tmp_path / "raw"
+    raw.mkdir()
+    names = ["DKSalaries_NBA_2026-12-23_45464141.csv", "DKSalaries_NBA_2026-12-23_158664.csv",
+             "DKSalaries_NBA_2026-12-24_158700.csv", "DKSalaries_NBA_2026-12-22_99999999.csv"]
+    for order in (names, names[::-1]):  # whatever order the files were saved in
+        for f in raw.iterdir():
+            f.unlink()
+        for n in order:
+            (raw / n).write_text("x")
+        got = [p.name for p in fetch_salaries.sync_salary_files("r", "f", raw_dir=raw)]
+        assert got == [names[3], names[1], names[0], names[2]]  # a newer day still beats an older upload
