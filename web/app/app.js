@@ -94,15 +94,20 @@ function renderSlate() {
   const stale = sl.slateDate < todayYmd();
   const nStarted = sl.games.filter((g) => started(g.lock)).length;
   const hoursOld = (Date.now() - Date.parse(sl.generatedAt)) / 3.6e6;
+  // Within 2 hours of the next tip-off with an update more than 45 minutes old: suggest a fresh run.
+  const nextLock = Math.min(...sl.games.filter((g) => !started(g.lock)).map((g) => Date.parse(g.lock)));
+  const lateNews = !stale && nextLock - Date.now() < 2 * 3.6e6 && hoursOld > 0.75;
   return `
     ${offlineNotice()}
     ${stale ? `<div class="card notice">This is the ${esc(dayLabel(sl.slateDate))} slate. Today's hasn't been published yet; it usually appears after about 9:15 AM Central. If it's late, run the Pipeline on GitHub (Actions → Pipeline → Run workflow).</div>` : ""}
     ${!stale && nStarted === sl.games.length ? `<div class="card notice">All games on this slate have started. The next slate appears tomorrow morning.</div>` : ""}
     ${!stale && nStarted > 0 && nStarted < sl.games.length ? `<div class="card notice">${nStarted} of ${sl.games.length} games have started. Their players are left out of new builds automatically.</div>` : ""}
     ${!stale && hoursOld > 10 ? `<div class="card notice">Projections are ${Math.round(hoursOld)} hours old, so late injury news and line moves may be missing.</div>` : ""}
+    ${lateNews ? `<div class="card notice">Games start soon and the last update was ${esc(ago(sl.generatedAt))}. For the latest injury news, <a href="https://github.com/csorcic/nba_dfs_optimizer/actions/workflows/pipeline.yml" target="_blank" rel="noopener">open Pipeline on GitHub</a> and tap Run workflow. It takes about 3 minutes.</div>` : ""}
     ${noLine ? `<div class="card notice">${noLine} game${noLine > 1 ? "s have" : " has"} no betting line yet, so those players aren't adjusted for Vegas. Sportsbooks usually post them by the afternoon update.</div>` : ""}
     <h2>${esc(dayLabel(sl.slateDate))} · ${sl.games.length} games</h2>
     <p class="muted small">Projections updated ${esc(time(sl.generatedAt))} (${esc(ago(sl.generatedAt))}) · DK contest group ${esc(sl.draftGroupId)}</p>
+    <p class="muted small">${sl.injuriesAt ? `Injury news checked ${esc(time(sl.injuriesAt))} (${esc(ago(sl.injuriesAt))})` : "Injury news not checked: OUT and Q come from your DraftKings file only"}</p>
     <div class="stats">
       <div class="stat"><b>${ps.length}</b><span>players</span></div>
       <div class="stat" data-flag="OUT" role="button"><b>${out}</b><span>OUT ›</span></div>
@@ -198,6 +203,7 @@ function openPlayer(id) {
     <h3>${esc(p.name)}${badges(p)}</h3>
     <p class="muted">${esc(p.team)} vs ${esc(p.opp)} · ${esc(p.slots.filter((s) => s !== "UTIL").join("/"))} · ${money(p.salary)} · locks ${esc(time(p.lock))}</p>
     ${!p.matched ? `<div class="card notice small">No ESPN stats found for this player, so the projection is DraftKings' season average.</div>` : ""}
+    ${p.injury ? `<div class="card notice small">ESPN injury list: ${esc(p.injury)}${p.injuryAt ? `, updated ${esc(ago(p.injuryAt))}` : ""}.</div>` : ""}
     ${p.started ? `<div class="card notice small">This game has started, so DraftKings won't accept him in new lineups.</div>` : ""}
     <p class="muted small">${p.teamTotal ? `Vegas: ${esc(p.team)} expected to score ${p.teamTotal}.` : "No Vegas line yet for this game."}${p.games ? ` ${p.games} games played this season.` : ""}</p>
     <div class="stats">

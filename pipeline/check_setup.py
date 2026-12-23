@@ -7,15 +7,20 @@ Checks:
   1. DK_SALARY_TOKEN can read the private salary repo and find CSV files.
   2. ODDS_API_KEY works (uses the free /sports endpoint, which costs no quota).
   3. ESPN's public scoreboard answers.
+  4. ESPN's injury feed answers and its players can be read.
 """
 from __future__ import annotations
 
 import os
 import sys
+from collections import Counter
 
 import requests
 
+from pipeline import http
 from pipeline.config import load_settings
+from pipeline.fetch_espn import BASE
+from pipeline.fetch_injuries import parse_injuries
 
 TIMEOUT = 20
 OK, WARN, FAIL = "OK  ", "WARN", "FAIL"
@@ -72,6 +77,22 @@ def check_espn() -> tuple[str, str]:
     return OK, f"ESPN scoreboard answers ({games} games listed today)."
 
 
+def check_injuries() -> tuple[str, str]:
+    try:
+        r = http.get(f"{BASE}/injuries")
+        r.raise_for_status()
+        rows = parse_injuries(r.json())
+    except Exception as e:
+        return WARN, f"ESPN's injury feed failed ({e}). OUT and Q will come from the salary file only."
+    if not rows:
+        return WARN, "ESPN's injury feed came back empty. OUT and Q will come from the salary file only."
+    counts = ", ".join(f"{n} {s}" for s, n in Counter(x["status"] for x in rows).most_common())
+    no_id = sum(not x["espn_id"] for x in rows)
+    teams = len({x["team"] for x in rows})
+    return OK, (f"{len(rows)} players on {teams} teams ({counts}); {no_id} without an ESPN ID; "
+                f"newest update {max(x['updated'] for x in rows)}.")
+
+
 def main() -> int:
     settings = load_settings()
     data = settings["data"]
@@ -80,6 +101,7 @@ def main() -> int:
          check_salary_repo(os.environ.get("DK_SALARY_TOKEN"), data["salary_repo"], data["salary_folder"])),
         ("Betting lines (ODDS_API_KEY)", check_odds_api(os.environ.get("ODDS_API_KEY"))),
         ("ESPN box scores", check_espn()),
+        ("ESPN injury news", check_injuries()),
     ]
     print("Setup check\n")
     for name, (status, msg) in results:

@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from pipeline import fetch_espn, fetch_odds, fetch_salaries, import_salaries, publish
+from pipeline import fetch_espn, fetch_injuries, fetch_odds, fetch_salaries, import_salaries, publish
 from pipeline.project import pos_groups, project
 from pipeline.config import REPO_ROOT, load_name_overrides, load_settings
 from pipeline.names import Matcher
@@ -30,6 +30,7 @@ PLAYER_COLUMNS = [
     "salary", "avg_ppg", "status", "starting",
     "espn_id", "espn_name", "match_method", "matched", "games_current", "games_prior", "last_game",
     "game_total", "team_spread", "team_implied", "opp_implied", "odds_source",
+    "dk_status", "injury_note", "injury_updated",
 ]
 
 
@@ -212,6 +213,11 @@ def main(argv=None) -> int:
         slate_date, group_id = fetch_salaries.slate_info(latest)
         games = sorted({p["game"] for p in players})
         print(f"  slate {slate_date} (draft group {group_id}): {len(players)} players, {len(games)} games")
+        last_day = max(p["lock_time"][:10] for p in players)
+        if last_day < fetch_espn.today_et().isoformat():
+            no_new_slate = True
+            warn(f"The newest salary file is for {last_day}, which is over. Box scores and reviews are still updated. "
+                 "Upload today's salary file from DraftKings to get a new slate (see docs/SETUP.md, section 8).")
 
     print("2) ESPN box scores")
     seasons = [current] + ([prior] if use_prior else [])
@@ -247,6 +253,21 @@ def main(argv=None) -> int:
         for r in unmatched:
             print(f"    {r['name']} ({r['team']}, ${r['salary']}, {r['status'] or 'active'})")
 
+    injuries_at = None
+    if data["use_injury_feed"]:
+        injuries, note = fetch_injuries.fetch_injuries()
+        if injuries is None:
+            warn(f"{note}. Using only the statuses in the salary file.")
+        else:
+            injuries_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+            print(f"   Injury news: {note}")
+            last = {}
+            for season in sorted(logs):
+                last.update(fetch_injuries.last_played_dates(logs[season]))
+            for r in fetch_injuries.apply_injuries(table, injuries, last, fetch_espn.today_et()):
+                print(f"    {r['name']} ({r['team']}, ${r['salary']}): "
+                      f"{r['dk_status'] or 'active'} -> {r['status']}  ESPN: {r['injury_note']}")
+
     out_dir = SLATES / slate_date
     out_dir.mkdir(parents=True, exist_ok=True)
     with open(out_dir / "players.csv", "w", newline="", encoding="utf-8") as f:
@@ -281,7 +302,7 @@ def main(argv=None) -> int:
 
     print("7) Publish for the phone app")
     payload = publish.build_payload(proj, game_rows, {"slate_date": slate_date, "draft_group_id": group_id,
-                                                      "salary_file": latest.name}, settings)
+                                                      "salary_file": latest.name, "injuries_at": injuries_at}, settings)
     for path in publish.publish(payload):
         print(f"  wrote {path.relative_to(REPO_ROOT)}")
 

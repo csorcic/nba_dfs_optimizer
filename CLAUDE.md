@@ -39,14 +39,15 @@ PWA on the phone (static HTML/JS on GitHub Pages)
 ### Data source rules (verified Nov 2026)
 
 - **Do not use `nba_api` / stats.nba.com from GitHub Actions.** It blocks cloud IPs and requests time out. Use ESPN's public site API (scoreboard and game summary/box score JSON) instead. Cache raw responses in `data/raw/` so each game is fetched only once.
-- **Betting lines:** The Odds API free plan (500 requests/month, no card). Use the `basketball_nba` sport, markets `spreads,totals`, region `us`, and API key secret `ODDS_API_KEY`. Two pulls a day uses well under the quota. Log the remaining-requests header every run, and fall back to ESPN scoreboard odds if the key is missing or out of quota.
+- **Betting lines:** The Odds API free plan (500 requests/month, no card). Use the `basketball_nba` sport, markets `spreads,totals`, region `us`, and API key secret `ODDS_API_KEY`. About 8 pulls a day on live slates stays under the quota. Log the remaining-requests header every run, and fall back to ESPN scoreboard odds if the key is missing or out of quota.
+- **Injury news:** ESPN's public injuries JSON (`.../basketball/nba/injuries`, free, no key), read on every run by `pipeline/fetch_injuries.py`. Out becomes `OUT`, Day-To-Day becomes `Q`; the more cautious of DK and ESPN wins, and it's only applied to games today or later. `dk_status` keeps DK's own value. If the feed fails, the run continues on DK's statuses. Switch: `data.use_injury_feed`.
 - **No player props.** They are paid-only. Don't add a props dependency.
 - **No paid ownership data.** Ownership is estimated (see below).
 - **Name matching:** DK names won't always match ESPN names (accents, Jr./III, nicknames). Normalize names, then match on team + name. Keep a hand-editable override file at `config/name_overrides.yaml`. Every run must print unmatched players, and unmatched players must still appear in the app with a flag and a fallback projection (DK `AvgPointsPerGame`).
 
 ### Schedule
 
-- Pipeline at 14:15 UTC (after salaries land) and again at 22:00 UTC (about 4 PM CT, for line moves). Both runs are also manually triggerable.
+- Pipeline at 14:15 UTC and hourly 17:10-23:10 UTC. GitHub starts scheduled runs 3-5+ hours late, so several are spread out to land one near lock; Chris can also tap Run workflow. When the newest salary file's games are over, a run only updates box scores and reviews (no Odds API request).
 - Optionally later: add a second afternoon run to `dk_salary` so `Status` picks up late injury news. Ask Chris first, since that changes his other repo.
 
 ## DraftKings NBA Classic rules (enforce in code and in tests)
