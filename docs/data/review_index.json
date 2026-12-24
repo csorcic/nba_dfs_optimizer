@@ -1,7 +1,14 @@
 {
- "generatedAt": "2026-12-24T02:27:00+00:00",
+ "generatedAt": "2026-12-24T18:33:49+00:00",
  "lessons": true,
  "dates": [
+  {
+   "date": "2026-12-23",
+   "optimal": 413.5,
+   "ours": 244.0,
+   "pctOfOptimal": 59.0,
+   "projections": "prelock"
+  },
   {
    "date": "2026-12-15",
    "optimal": 298.5,
