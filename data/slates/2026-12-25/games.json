@@ -13,36 +13,22 @@
   },
   {
    "game": "PHI@LAL",
-   "lock_time": "2026-12-25T17:00:00-05:00",
-   "total": 218.5,
-   "home_spread": -2.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-25T22:00:00Z",
-   "home_implied": 110.25,
-   "away_implied": 108.25
+   "lock_time": "2026-12-25T17:00:00-05:00"
   },
   {
    "game": "OKC@MIN",
-   "lock_time": "2026-12-25T20:00:00-05:00",
-   "total": 223.5,
-   "home_spread": -4.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-26T01:00:00Z",
-   "home_implied": 114.0,
-   "away_implied": 109.5
+   "lock_time": "2026-12-25T20:00:00-05:00"
   },
   {
    "game": "DEN@GSW",
    "lock_time": "2026-12-25T22:30:00-05:00",
-   "total": 236.0,
-   "home_spread": 4.5,
+   "total": 236.5,
+   "home_spread": 3.5,
    "source": "odds_api",
    "books": 9,
-   "commence_time": "2026-12-26T03:30:00Z",
-   "home_implied": 115.75,
-   "away_implied": 120.25
+   "commence_time": "2026-12-26T03:40:00Z",
+   "home_implied": 116.5,
+   "away_implied": 120.0
   }
  ]
 }
