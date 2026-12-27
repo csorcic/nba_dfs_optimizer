@@ -1,0 +1,767 @@
+{
+ "schema": 1,
+ "generatedAt": "2026-12-27T18:53:50+00:00",
+ "gameDate": "2026-12-26",
+ "fileDate": "2026-12-26",
+ "draftGroupId": "158835",
+ "salaryFile": "DKSalaries_NBA_2026-12-26_158835.csv",
+ "projections": {
+  "source": "prelock",
+  "snapshotAt": "2026-12-26T22:40:52+00:00",
+  "note": "Pre-lock projections from the last pipeline run before the first game locked."
+ },
+ "games": [
+  {
+   "game": "NOP@BKN",
+   "lock": "2026-12-26T18:00:00-05:00",
+   "total": 221.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "TOR@ORL",
+   "lock": "2026-12-26T19:00:00-05:00",
+   "total": 215.5,
+   "totalSource": "closing",
+   "homeSpread": null,
+   "final": true
+  },
+  {
+   "game": "DET@CHI",
+   "lock": "2026-12-26T20:00:00-05:00",
+   "total": 225.5,
+   "totalSource": "pre-lock",
+   "homeSpread": 4.5,
+   "final": true
+  },
+  {
+   "game": "PHX@DAL",
+   "lock": "2026-12-26T20:00:00-05:00",
+   "total": 220.5,
+   "totalSource": "pre-lock",
+   "homeSpread": -2.5,
+   "final": true
+  }
+ ],
+ "accuracy": {
+  "players": 106,
+  "mae": 6.51,
+  "bias": 0.61,
+  "overCeilingPct": 5.7,
+  "insideRangePct": 89.6,
+  "lateScratches": 2,
+  "playedButProjectedOut": 1
+ },
+ "lateScratches": [
+  {
+   "id": "45497225",
+   "name": "Jamison Battle",
+   "team": "TOR",
+   "salary": 4400,
+   "proj": 14.37,
+   "status": "Q"
+  },
+  {
+   "id": "45497278",
+   "name": "Jamaree Bouyea",
+   "team": "PHX",
+   "salary": 3800,
+   "proj": 10.97,
+   "status": ""
+  }
+ ],
+ "noResult": [
+  {
+   "id": "45497484",
+   "name": "Izaiyah Nelson",
+   "team": "ORL",
+   "salary": 3000,
+   "status": "OUT",
+   "reason": "unmatched"
+  },
+  {
+   "id": "45497492",
+   "name": "Ugonna Onyenso",
+   "team": "DET",
+   "salary": 3000,
+   "status": "",
+   "reason": "unmatched"
+  }
+ ],
+ "optimal": {
+  "actual": 351.0,
+  "ourProj": 250.23,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45497016",
+    "name": "Cooper Flagg",
+    "team": "DAL",
+    "game": "PHX@DAL",
+    "salary": 11500,
+    "proj": 56.8,
+    "ceiling": 82.43,
+    "own": 75.0,
+    "actual": 74.75,
+    "valueRank": 19,
+    "projRank": 1,
+    "missType": "close call"
+   },
+   {
+    "slot": "SG",
+    "id": "45497096",
+    "name": "Trey Murphy III",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 6300,
+    "proj": 33.87,
+    "ceiling": 49.84,
+    "own": 29.6,
+    "actual": 44.25,
+    "valueRank": 4,
+    "projRank": 10,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "SF",
+    "id": "45497107",
+    "name": "Anthony Black",
+    "team": "ORL",
+    "game": "TOR@ORL",
+    "salary": 6000,
+    "proj": 31.28,
+    "ceiling": 48.73,
+    "own": 20.0,
+    "actual": 42.75,
+    "valueRank": 5,
+    "projRank": 13,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "PF",
+    "id": "45497046",
+    "name": "Julius Randle",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 7800,
+    "proj": 40.4,
+    "ceiling": 54.74,
+    "own": 45.7,
+    "actual": 51.25,
+    "valueRank": 7,
+    "projRank": 3,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "C",
+    "id": "45497187",
+    "name": "Nic Claxton",
+    "team": "CHI",
+    "game": "DET@CHI",
+    "salary": 4900,
+    "proj": 22.06,
+    "ceiling": 35.22,
+    "own": 6.5,
+    "actual": 39.25,
+    "valueRank": 36,
+    "projRank": 40,
+    "missType": "settings miss"
+   },
+   {
+    "slot": "G",
+    "id": "45497130",
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 5600,
+    "proj": 30.51,
+    "ceiling": 45.71,
+    "own": 23.9,
+    "actual": 39.0,
+    "valueRank": 2,
+    "projRank": 16,
+    "missType": "in our lineup"
+   },
+   {
+    "slot": "F",
+    "id": "45497256",
+    "name": "Jordan Goodwin",
+    "team": "PHX",
+    "game": "PHX@DAL",
+    "salary": 4100,
+    "proj": 20.51,
+    "ceiling": 32.02,
+    "own": 6.2,
+    "actual": 26.25,
+    "valueRank": 14,
+    "projRank": 47,
+    "missType": "close call"
+   },
+   {
+    "slot": "UTIL",
+    "id": "45497307",
+    "name": "Ronald Holland II",
+    "team": "DET",
+    "game": "DET@CHI",
+    "salary": 3500,
+    "proj": 14.8,
+    "ceiling": 25.38,
+    "own": 5.1,
+    "actual": 33.5,
+    "valueRank": 44,
+    "projRank": 56,
+    "missType": "projection miss"
+   }
+  ],
+  "composition": {
+   "salary": 49700,
+   "stars": 1,
+   "values": 2,
+   "maxFromOneGame": 3,
+   "maxGame": "NOP@BKN",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "BKN",
+    "CHI",
+    "DAL",
+    "DET",
+    "ORL",
+    "PHX"
+   ],
+   "teamCount": 6,
+   "games": 4,
+   "ownSum": 212.0,
+   "proj": 250.2,
+   "actual": 351.0
+  }
+ },
+ "ours": {
+  "actual": 304.25,
+  "proj": 265.74,
+  "players": [
+   {
+    "slot": "PG",
+    "id": "45497130",
+    "name": "Mikel Brown Jr.",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 5600,
+    "proj": 30.51,
+    "ceiling": 45.71,
+    "own": 23.9,
+    "actual": 39.0,
+    "valueRank": 2,
+    "projRank": 16
+   },
+   {
+    "slot": "SG",
+    "id": "45497096",
+    "name": "Trey Murphy III",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 6300,
+    "proj": 33.87,
+    "ceiling": 49.84,
+    "own": 29.6,
+    "actual": 44.25,
+    "valueRank": 4,
+    "projRank": 10
+   },
+   {
+    "slot": "SF",
+    "id": "45497064",
+    "name": "Desmond Bane",
+    "team": "ORL",
+    "game": "TOR@ORL",
+    "salary": 7200,
+    "proj": 35.97,
+    "ceiling": 51.01,
+    "own": 26.4,
+    "actual": 43.0,
+    "valueRank": 15,
+    "projRank": 6
+   },
+   {
+    "slot": "PF",
+    "id": "45497046",
+    "name": "Julius Randle",
+    "team": "BKN",
+    "game": "NOP@BKN",
+    "salary": 7800,
+    "proj": 40.4,
+    "ceiling": 54.74,
+    "own": 45.7,
+    "actual": 51.25,
+    "valueRank": 7,
+    "projRank": 3
+   },
+   {
+    "slot": "C",
+    "id": "45497149",
+    "name": "Wendell Carter Jr.",
+    "team": "ORL",
+    "game": "TOR@ORL",
+    "salary": 5400,
+    "proj": 29.29,
+    "ceiling": 42.59,
+    "own": 19.3,
+    "actual": 31.5,
+    "valueRank": 3,
+    "projRank": 20
+   },
+   {
+    "slot": "G",
+    "id": "45497107",
+    "name": "Anthony Black",
+    "team": "ORL",
+    "game": "TOR@ORL",
+    "salary": 6000,
+    "proj": 31.28,
+    "ceiling": 48.73,
+    "own": 20.0,
+    "actual": 42.75,
+    "valueRank": 5,
+    "projRank": 13
+   },
+   {
+    "slot": "F",
+    "id": "45497058",
+    "name": "Zion Williamson",
+    "team": "NOP",
+    "game": "NOP@BKN",
+    "salary": 7400,
+    "proj": 37.74,
+    "ceiling": 52.24,
+    "own": 30.8,
+    "actual": 46.0,
+    "valueRank": 8,
+    "projRank": 4
+   },
+   {
+    "slot": "UTIL",
+    "id": "45497235",
+    "name": "Kevin Porter Jr.",
+    "team": "ORL",
+    "game": "TOR@ORL",
+    "salary": 4300,
+    "proj": 26.68,
+    "ceiling": 47.32,
+    "own": 23.7,
+    "actual": 6.5,
+    "valueRank": 1,
+    "projRank": 25
+   }
+  ],
+  "composition": {
+   "salary": 50000,
+   "stars": 0,
+   "values": 1,
+   "maxFromOneGame": 4,
+   "maxGame": "NOP@BKN",
+   "maxGameIsHighestTotal": false,
+   "teams": [
+    "BKN",
+    "NOP",
+    "ORL"
+   ],
+   "teamCount": 3,
+   "games": 2,
+   "ownSum": 219.4,
+   "proj": 265.7,
+   "actual": 304.2
+  }
+ },
+ "standing": {
+  "ourActual": 304.25,
+  "optimalActual": 351.0,
+  "pctOfOptimal": 86.7,
+  "optimalOurProj": 250.23,
+  "ourProj": 265.74,
+  "projGap": 15.51,
+  "overlap": 4
+ },
+ "topN": {
+  "count": 50,
+  "minUnique": 1,
+  "scores": [
+   351,
+   349.5,
+   349.5,
+   348.75,
+   348,
+   347.75,
+   347,
+   347,
+   346.25,
+   346.25,
+   346.25,
+   346,
+   346,
+   346,
+   346,
+   345.75,
+   345.75,
+   345.75,
+   345.75,
+   345.5,
+   345.5,
+   345.5,
+   345.25,
+   345.25,
+   345.25,
+   345,
+   345,
+   344.75,
+   344.75,
+   344.5,
+   344.5,
+   344.5,
+   344.5,
+   344.5,
+   344.5,
+   344.5,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344.25,
+   344,
+   343.75
+  ],
+  "composition": {
+   "lineups": 50,
+   "avgSalary": 49724.0,
+   "avgStars": 0.98,
+   "avgValues": 1.46,
+   "avgMaxFromOneGame": 3.14,
+   "avgTeamCount": 5.9,
+   "avgOwnSum": 195.82,
+   "avgActual": 345.52,
+   "maxFromOneGameCounts": {
+    "2": 1,
+    "3": 41,
+    "4": 8
+   },
+   "starsCounts": {
+    "0": 1,
+    "1": 49
+   },
+   "pctMaxGameIsHighestTotal": 42.0,
+   "teamUsage": {
+    "BKN": 50,
+    "CHI": 50,
+    "DET": 50,
+    "DAL": 49,
+    "ORL": 42,
+    "NOP": 30,
+    "PHX": 18,
+    "TOR": 6
+   }
+  },
+  "playerCounts": [
+   {
+    "id": "45497187",
+    "name": "Nic Claxton",
+    "count": 50
+   },
+   {
+    "id": "45497307",
+    "name": "Ronald Holland II",
+    "count": 50
+   },
+   {
+    "id": "45497016",
+    "name": "Cooper Flagg",
+    "count": 49
+   },
+   {
+    "id": "45497096",
+    "name": "Trey Murphy III",
+    "count": 38
+   },
+   {
+    "id": "45497107",
+    "name": "Anthony Black",
+    "count": 38
+   },
+   {
+    "id": "45497130",
+    "name": "Mikel Brown Jr.",
+    "count": 35
+   },
+   {
+    "id": "45497046",
+    "name": "Julius Randle",
+    "count": 29
+   },
+   {
+    "id": "45497139",
+    "name": "Isaiah Joe",
+    "count": 29
+   },
+   {
+    "id": "45497058",
+    "name": "Zion Williamson",
+    "count": 16
+   },
+   {
+    "id": "45497144",
+    "name": "Saddiq Bey",
+    "count": 15
+   },
+   {
+    "id": "45497256",
+    "name": "Jordan Goodwin",
+    "count": 9
+   },
+   {
+    "id": "45497174",
+    "name": "Collin Gillespie",
+    "count": 6
+   },
+   {
+    "id": "45497244",
+    "name": "Santi Aldama",
+    "count": 5
+   },
+   {
+    "id": "45497064",
+    "name": "Desmond Bane",
+    "count": 3
+   },
+   {
+    "id": "45497157",
+    "name": "Nikola Vucevic",
+    "count": 3
+   }
+  ]
+ },
+ "smash": [
+  {
+   "id": "45497016",
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "pos": "PG/SF",
+   "salary": 11500,
+   "actual": 74.75,
+   "multiple": 6.5,
+   "minutesBump": 1.8,
+   "teamImplied": 111.5,
+   "spread": -2.5,
+   "proj": 56.8,
+   "ceiling": 82.43,
+   "own": 75.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497046",
+   "name": "Julius Randle",
+   "team": "BKN",
+   "pos": "PF",
+   "salary": 7800,
+   "actual": 51.25,
+   "multiple": 6.57,
+   "minutesBump": 0.0,
+   "teamImplied": 112.8,
+   "spread": -2.5,
+   "proj": 40.4,
+   "ceiling": 54.74,
+   "own": 45.7,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497058",
+   "name": "Zion Williamson",
+   "team": "NOP",
+   "pos": "PF",
+   "salary": 7400,
+   "actual": 46.0,
+   "multiple": 6.22,
+   "minutesBump": 0.0,
+   "teamImplied": 110.2,
+   "spread": 2.5,
+   "proj": 37.74,
+   "ceiling": 52.24,
+   "own": 30.8,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497096",
+   "name": "Trey Murphy III",
+   "team": "BKN",
+   "pos": "SG/SF",
+   "salary": 6300,
+   "actual": 44.25,
+   "multiple": 7.02,
+   "minutesBump": 0.0,
+   "teamImplied": 112.8,
+   "spread": -2.5,
+   "proj": 33.87,
+   "ceiling": 49.84,
+   "own": 29.6,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497107",
+   "name": "Anthony Black",
+   "team": "ORL",
+   "pos": "SG/SF",
+   "salary": 6000,
+   "actual": 42.75,
+   "multiple": 7.12,
+   "minutesBump": 2.5,
+   "teamImplied": 109.8,
+   "spread": -3.5,
+   "proj": 31.28,
+   "ceiling": 48.73,
+   "own": 20.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497187",
+   "name": "Nic Claxton",
+   "team": "CHI",
+   "pos": "C",
+   "salary": 4900,
+   "actual": 39.25,
+   "multiple": 8.01,
+   "minutesBump": 1.7,
+   "teamImplied": 110.5,
+   "spread": 4.5,
+   "proj": 22.06,
+   "ceiling": 35.22,
+   "own": 6.5,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497130",
+   "name": "Mikel Brown Jr.",
+   "team": "BKN",
+   "pos": "PG",
+   "salary": 5600,
+   "actual": 39.0,
+   "multiple": 6.96,
+   "minutesBump": 0.0,
+   "teamImplied": 112.8,
+   "spread": -2.5,
+   "proj": 30.51,
+   "ceiling": 45.71,
+   "own": 23.9,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497139",
+   "name": "Isaiah Joe",
+   "team": "DET",
+   "pos": "SG/SF",
+   "salary": 5500,
+   "actual": 37.5,
+   "multiple": 6.82,
+   "minutesBump": 0.0,
+   "teamImplied": 115.0,
+   "spread": -4.5,
+   "proj": 26.75,
+   "ceiling": 43.03,
+   "own": 16.0,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497144",
+   "name": "Saddiq Bey",
+   "team": "NOP",
+   "pos": "SG/SF",
+   "salary": 5400,
+   "actual": 35.0,
+   "multiple": 6.48,
+   "minutesBump": 0.0,
+   "teamImplied": 110.2,
+   "spread": 2.5,
+   "proj": 21.72,
+   "ceiling": 35.67,
+   "own": 4.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497307",
+   "name": "Ronald Holland II",
+   "team": "DET",
+   "pos": "SF/PF",
+   "salary": 3500,
+   "actual": 33.5,
+   "multiple": 9.57,
+   "minutesBump": 0.0,
+   "teamImplied": 115.0,
+   "spread": -4.5,
+   "proj": 14.8,
+   "ceiling": 25.38,
+   "own": 5.1,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497174",
+   "name": "Collin Gillespie",
+   "team": "PHX",
+   "pos": "PG/SG",
+   "salary": 5100,
+   "actual": 30.75,
+   "multiple": 6.03,
+   "minutesBump": 0.0,
+   "teamImplied": 109.0,
+   "spread": 2.5,
+   "proj": 25.68,
+   "ceiling": 41.78,
+   "own": 9.5,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497256",
+   "name": "Jordan Goodwin",
+   "team": "PHX",
+   "pos": "SG/SF",
+   "salary": 4100,
+   "actual": 26.25,
+   "multiple": 6.4,
+   "minutesBump": 0.1,
+   "teamImplied": 109.0,
+   "spread": 2.5,
+   "proj": 20.51,
+   "ceiling": 32.02,
+   "own": 6.2,
+   "projectedToPlay": true
+  },
+  {
+   "id": "45497369",
+   "name": "Tolu Smith",
+   "team": "DET",
+   "pos": "C",
+   "salary": 3100,
+   "actual": 18.75,
+   "multiple": 6.05,
+   "minutesBump": 0.0,
+   "teamImplied": 115.0,
+   "spread": -4.5,
+   "proj": 9.02,
+   "ceiling": 21.56,
+   "own": 1.6,
+   "projectedToPlay": true
+  }
+ ],
+ "settings": {
+  "hindsight_top_n": 50,
+  "hindsight_min_unique": 1,
+  "smash_multiplier": 6,
+  "star_salary": 9000,
+  "value_salary": 4500,
+  "projection_miss_margin": 5,
+  "settings_miss_value_rank": 20
+ },
+ "solver": "highs"
+}
