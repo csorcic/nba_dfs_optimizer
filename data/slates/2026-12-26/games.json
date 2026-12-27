@@ -5,25 +5,11 @@
  "games": [
   {
    "game": "NOP@BKN",
-   "lock_time": "2026-12-26T18:00:00-05:00",
-   "total": 223.0,
-   "home_spread": -2.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-26T23:10:00Z",
-   "home_implied": 112.75,
-   "away_implied": 110.25
+   "lock_time": "2026-12-26T18:00:00-05:00"
   },
   {
    "game": "TOR@ORL",
-   "lock_time": "2026-12-26T19:00:00-05:00",
-   "total": 216.0,
-   "home_spread": -3.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-27T00:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 106.25
+   "lock_time": "2026-12-26T19:00:00-05:00"
   },
   {
    "game": "DET@CHI",
