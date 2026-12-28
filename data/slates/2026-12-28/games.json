@@ -6,13 +6,13 @@
   {
    "game": "NOP@TOR",
    "lock_time": "2026-12-28T19:30:00-05:00",
-   "total": 222.5,
+   "total": 223.0,
    "home_spread": -4.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-29T00:40:00Z",
-   "home_implied": 113.5,
-   "away_implied": 109.0
+   "home_implied": 113.75,
+   "away_implied": 109.25
   },
   {
    "game": "CLE@BOS",
@@ -28,24 +28,24 @@
   {
    "game": "GSW@PHX",
    "lock_time": "2026-12-28T21:00:00-05:00",
-   "total": 219.5,
+   "total": 220.0,
    "home_spread": -9.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-29T02:10:00Z",
-   "home_implied": 114.5,
-   "away_implied": 105.0
+   "home_implied": 114.75,
+   "away_implied": 105.25
   },
   {
    "game": "MIN@DEN",
    "lock_time": "2026-12-28T22:30:00-05:00",
    "total": 229.5,
-   "home_spread": -6.0,
+   "home_spread": -6.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-29T03:40:00Z",
-   "home_implied": 117.75,
-   "away_implied": 111.75
+   "home_implied": 118.0,
+   "away_implied": 111.5
   }
  ]
 }
