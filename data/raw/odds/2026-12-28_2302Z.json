@@ -1,0 +1,38 @@
+{
+ "CLE@BOS": {
+  "total": 222.5,
+  "home_spread": -10.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-29T01:10:00Z",
+  "home_implied": 116.25,
+  "away_implied": 106.25
+ },
+ "GSW@PHX": {
+  "total": 219.5,
+  "home_spread": -9.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-29T02:10:00Z",
+  "home_implied": 114.5,
+  "away_implied": 105.0
+ },
+ "MIN@DEN": {
+  "total": 229.5,
+  "home_spread": -6.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-29T03:40:00Z",
+  "home_implied": 117.75,
+  "away_implied": 111.75
+ },
+ "NOP@TOR": {
+  "total": 222.5,
+  "home_spread": -4.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-29T00:40:00Z",
+  "home_implied": 113.5,
+  "away_implied": 109.0
+ }
+}

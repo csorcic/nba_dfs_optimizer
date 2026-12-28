@@ -1,0 +1,51 @@
+{
+ "slate_date": "2026-12-28",
+ "draft_group_id": "158924",
+ "salary_file": "DKSalaries_NBA_2026-12-28_158924.csv",
+ "games": [
+  {
+   "game": "NOP@TOR",
+   "lock_time": "2026-12-28T19:30:00-05:00",
+   "total": 222.5,
+   "home_spread": -4.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-29T00:40:00Z",
+   "home_implied": 113.5,
+   "away_implied": 109.0
+  },
+  {
+   "game": "CLE@BOS",
+   "lock_time": "2026-12-28T20:00:00-05:00",
+   "total": 222.5,
+   "home_spread": -10.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-29T01:10:00Z",
+   "home_implied": 116.25,
+   "away_implied": 106.25
+  },
+  {
+   "game": "GSW@PHX",
+   "lock_time": "2026-12-28T21:00:00-05:00",
+   "total": 219.5,
+   "home_spread": -9.5,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-29T02:10:00Z",
+   "home_implied": 114.5,
+   "away_implied": 105.0
+  },
+  {
+   "game": "MIN@DEN",
+   "lock_time": "2026-12-28T22:30:00-05:00",
+   "total": 229.5,
+   "home_spread": -6.0,
+   "source": "odds_api",
+   "books": 9,
+   "commence_time": "2026-12-29T03:40:00Z",
+   "home_implied": 117.75,
+   "away_implied": 111.75
+  }
+ ]
+}
