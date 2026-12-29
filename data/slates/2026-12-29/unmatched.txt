@@ -1,0 +1,6 @@
+Ben Simmons	SAC	3000	OUT
+Richie Saunders	MEM	3000	OUT
+Thomas Sorber	OKC	3000	OUT
+Henri Veesaar	ATL	3000	OUT
+Izaiyah Nelson	ORL	3000	OUT
+Jayden Quaintance	SAS	3000	OUT
