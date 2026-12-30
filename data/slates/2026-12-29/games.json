@@ -5,102 +5,46 @@
  "games": [
   {
    "game": "CHI@ATL",
-   "lock_time": "2026-12-29T19:00:00-05:00",
-   "total": 234.0,
-   "home_spread": -5.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T00:10:00Z",
-   "home_implied": 119.75,
-   "away_implied": 114.25
+   "lock_time": "2026-12-29T19:00:00-05:00"
   },
   {
    "game": "LAC@IND",
-   "lock_time": "2026-12-29T19:00:00-05:00",
-   "total": 221.5,
-   "home_spread": -9.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T00:10:00Z",
-   "home_implied": 115.5,
-   "away_implied": 106.0
+   "lock_time": "2026-12-29T19:00:00-05:00"
   },
   {
    "game": "ORL@CHA",
-   "lock_time": "2026-12-29T19:00:00-05:00",
-   "total": 204.0,
-   "home_spread": -1.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T00:10:00Z",
-   "home_implied": 102.5,
-   "away_implied": 101.5
+   "lock_time": "2026-12-29T19:00:00-05:00"
   },
   {
    "game": "MIA@DAL",
-   "lock_time": "2026-12-29T20:00:00-05:00",
-   "total": 230.5,
-   "home_spread": 2.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T01:10:00Z",
-   "home_implied": 114.25,
-   "away_implied": 116.25
+   "lock_time": "2026-12-29T20:00:00-05:00"
   },
   {
    "game": "MIL@OKC",
-   "lock_time": "2026-12-29T20:00:00-05:00",
-   "total": 226.5,
-   "home_spread": -12.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T01:10:00Z",
-   "home_implied": 119.5,
-   "away_implied": 107.0
+   "lock_time": "2026-12-29T20:00:00-05:00"
   },
   {
    "game": "SAS@MEM",
-   "lock_time": "2026-12-29T20:00:00-05:00",
-   "total": 218.5,
-   "home_spread": 3.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T01:10:00Z",
-   "home_implied": 107.5,
-   "away_implied": 111.0
+   "lock_time": "2026-12-29T20:00:00-05:00"
   },
   {
    "game": "BKN@POR",
-   "lock_time": "2026-12-29T22:00:00-05:00",
-   "total": 223.5,
-   "home_spread": -9.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T03:10:00Z",
-   "home_implied": 116.5,
-   "away_implied": 107.0
+   "lock_time": "2026-12-29T22:00:00-05:00"
   },
   {
    "game": "PHI@SAC",
-   "lock_time": "2026-12-29T22:00:00-05:00",
-   "total": 227.0,
-   "home_spread": 8.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-30T03:10:00Z",
-   "home_implied": 109.25,
-   "away_implied": 117.75
+   "lock_time": "2026-12-29T22:00:00-05:00"
   },
   {
    "game": "HOU@LAL",
    "lock_time": "2026-12-29T22:30:00-05:00",
-   "total": 224.5,
+   "total": 225.5,
    "home_spread": 1.5,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-30T03:40:00Z",
-   "home_implied": 111.5,
-   "away_implied": 113.0
+   "home_implied": 112.0,
+   "away_implied": 113.5
   }
  ]
 }

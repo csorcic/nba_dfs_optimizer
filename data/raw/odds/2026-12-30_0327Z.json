@@ -1,0 +1,11 @@
+{
+ "HOU@LAL": {
+  "total": 225.5,
+  "home_spread": 1.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-30T03:40:00Z",
+  "home_implied": 112.0,
+  "away_implied": 113.5
+ }
+}
