@@ -1,0 +1,47 @@
+{
+ "BOS@CHI": {
+  "total": 226.5,
+  "home_spread": 13.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-31T01:10:00Z",
+  "home_implied": 106.75,
+  "away_implied": 119.75
+ },
+ "NOP@DET": {
+  "total": 218.0,
+  "home_spread": -9.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-31T00:10:00Z",
+  "home_implied": 113.75,
+  "away_implied": 104.25
+ },
+ "NYK@UTA": {
+  "total": 225.0,
+  "home_spread": 5.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-31T02:10:00Z",
+  "home_implied": 110.0,
+  "away_implied": 115.0
+ },
+ "PHI@PHX": {
+  "total": 221.0,
+  "home_spread": -4.0,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-31T02:10:00Z",
+  "home_implied": 112.5,
+  "away_implied": 108.5
+ },
+ "WAS@TOR": {
+  "total": 218.0,
+  "home_spread": -8.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2026-12-31T00:40:00Z",
+  "home_implied": 113.25,
+  "away_implied": 104.75
+ }
+}
