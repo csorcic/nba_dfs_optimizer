@@ -5,58 +5,23 @@
  "games": [
   {
    "game": "NOP@DET",
-   "lock_time": "2026-12-30T19:00:00-05:00",
-   "total": 217.5,
-   "home_spread": -10.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T00:10:00Z",
-   "home_implied": 113.75,
-   "away_implied": 103.75
+   "lock_time": "2026-12-30T19:00:00-05:00"
   },
   {
    "game": "WAS@TOR",
-   "lock_time": "2026-12-30T19:30:00-05:00",
-   "total": 218.5,
-   "home_spread": -7.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T00:40:00Z",
-   "home_implied": 113.0,
-   "away_implied": 105.5
+   "lock_time": "2026-12-30T19:30:00-05:00"
   },
   {
    "game": "BOS@CHI",
-   "lock_time": "2026-12-30T20:00:00-05:00",
-   "total": 226.5,
-   "home_spread": 12.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T01:10:00Z",
-   "home_implied": 107.0,
-   "away_implied": 119.5
+   "lock_time": "2026-12-30T20:00:00-05:00"
   },
   {
    "game": "NYK@UTA",
-   "lock_time": "2026-12-30T21:00:00-05:00",
-   "total": 224.5,
-   "home_spread": 5.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T02:10:00Z",
-   "home_implied": 109.75,
-   "away_implied": 114.75
+   "lock_time": "2026-12-30T21:00:00-05:00"
   },
   {
    "game": "PHI@PHX",
-   "lock_time": "2026-12-30T21:00:00-05:00",
-   "total": 221.5,
-   "home_spread": -4.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T02:10:00Z",
-   "home_implied": 112.75,
-   "away_implied": 108.75
+   "lock_time": "2026-12-30T21:00:00-05:00"
   }
  ]
 }
