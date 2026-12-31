@@ -5,47 +5,26 @@
  "games": [
   {
    "game": "LAC@CLE",
-   "lock_time": "2026-12-31T15:00:00-05:00",
-   "total": 229.5,
-   "home_spread": -11.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T20:10:00Z",
-   "home_implied": 120.5,
-   "away_implied": 109.0
+   "lock_time": "2026-12-31T15:00:00-05:00"
   },
   {
    "game": "MIL@ATL",
-   "lock_time": "2026-12-31T15:00:00-05:00",
-   "total": 229.0,
-   "home_spread": -10.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T20:10:00Z",
-   "home_implied": 119.75,
-   "away_implied": 109.25
+   "lock_time": "2026-12-31T15:00:00-05:00"
   },
   {
    "game": "ORL@IND",
-   "lock_time": "2026-12-31T15:00:00-05:00",
-   "total": 217.0,
-   "home_spread": -2.0,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2026-12-31T20:10:00Z",
-   "home_implied": 109.5,
-   "away_implied": 107.5
+   "lock_time": "2026-12-31T15:00:00-05:00"
   },
   {
    "game": "DEN@MIN",
    "lock_time": "2026-12-31T16:00:00-05:00",
-   "total": 230.5,
+   "total": 229.5,
    "home_spread": 2.0,
    "source": "odds_api",
    "books": 9,
    "commence_time": "2026-12-31T21:10:00Z",
-   "home_implied": 114.25,
-   "away_implied": 116.25
+   "home_implied": 113.75,
+   "away_implied": 115.75
   }
  ]
 }
