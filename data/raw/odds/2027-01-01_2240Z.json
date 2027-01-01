@@ -1,0 +1,47 @@
+{
+ "BOS@UTA": {
+  "total": 224.5,
+  "home_spread": 8.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2027-01-02T02:40:00Z",
+  "home_implied": 108.0,
+  "away_implied": 116.5
+ },
+ "DAL@HOU": {
+  "total": 219.5,
+  "home_spread": -13.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2027-01-02T01:40:00Z",
+  "home_implied": 116.5,
+  "away_implied": 103.0
+ },
+ "LAC@TOR": {
+  "total": 218.0,
+  "home_spread": -9.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2027-01-02T00:40:00Z",
+  "home_implied": 113.75,
+  "away_implied": 104.25
+ },
+ "ORL@DET": {
+  "total": 212.5,
+  "home_spread": -6.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2027-01-02T00:40:00Z",
+  "home_implied": 109.5,
+  "away_implied": 103.0
+ },
+ "PHI@MIL": {
+  "total": 229.5,
+  "home_spread": 11.5,
+  "source": "odds_api",
+  "books": 9,
+  "commence_time": "2027-01-02T01:10:00Z",
+  "home_implied": 109.0,
+  "away_implied": 120.5
+ }
+}
