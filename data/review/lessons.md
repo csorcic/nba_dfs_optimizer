@@ -1,8 +1,8 @@
-# Lessons across 35 slate(s)
+# Lessons across 36 slate(s)
 
 - 3 slate(s) skipped because their projections were rebuilt after the fact (2026-11-07, 2026-11-09, 2026-11-10); lessons use pre-lock projections only.
-- Ceilings: 11.3% of players beat their ceiling (target 10%); 85.2% landed inside floor–ceiling (target 80%).
-- Smash rate is 13.7% overall; highest for salary $4-6K (19.6%, 1436 players).
+- Ceilings: 11.3% of players beat their ceiling (target 10%); 85.1% landed inside floor–ceiling (target 80%).
+- Smash rate is 13.8% overall; highest for salary $4-6K (19.7%, 1465 players).
 - Ownership estimate misses real %Drafted by 3.97 points on average (bias +0.0) over 3 slate(s).
 
 ## Recommended changes
@@ -19,10 +19,10 @@
 
 | Salary | Players | Over ceiling | Inside range |
 |---|---|---|---|
-| under $4K | 1475 | 15.6% | 81.6% |
-| $4-6K | 1369 | 9.1% | 86.5% |
-| $6-8K | 745 | 7.8% | 88.5% |
-| $8K+ | 314 | 8.6% | 88.9% |
+| under $4K | 1512 | 15.7% | 81.3% |
+| $4-6K | 1397 | 9.0% | 86.6% |
+| $6-8K | 762 | 8.0% | 88.3% |
+| $8K+ | 320 | 8.8% | 88.8% |
 
 Targets: about 10% over ceiling, 80% inside floor–ceiling.
 
@@ -30,51 +30,51 @@ Targets: about 10% over ceiling, 80% inside floor–ceiling.
 
 |  | Players | Smash | vs avg |
 |---|---|---|---|
-| under 1 min | 4199 | 13.4% | 0.98x |
-| 1-4 min | 772 | 15.2% | 1.1x |
-| 4 min+ | 64 | 18.8% | 1.36x |
+| under 1 min | 4266 | 13.5% | 0.97x |
+| 1-4 min | 812 | 15.5% | 1.12x |
+| 4 min+ | 64 | 18.8% | 1.35x |
 
-Average smash rate 13.7%. * = small sample.
+Average smash rate 13.8%. * = small sample.
 
 ## Smash rate by team implied total
 
 |  | Players | Smash | vs avg |
 |---|---|---|---|
-| under 110 | 1818 | 12.3% | 0.89x |
-| 110-116 | 2003 | 14.3% | 1.04x |
-| 116-122 | 1115 | 15.2% | 1.11x |
+| under 110 | 1873 | 12.4% | 0.89x |
+| 110-116 | 2014 | 14.3% | 1.04x |
+| 116-122 | 1156 | 15.5% | 1.12x |
 | 122+ | 99 | 12.1% | 0.88x |
 
-Average smash rate 13.7%. * = small sample.
+Average smash rate 13.8%. * = small sample.
 
 ## Smash rate by salary
 
 |  | Players | Smash | vs avg |
 |---|---|---|---|
-| under $4K | 2494 | 7.9% | 0.58x |
-| $4-6K | 1436 | 19.6% | 1.43x |
-| $6-8K | 772 | 19.6% | 1.42x |
-| $8K+ | 333 | 18.3% | 1.33x |
+| under $4K | 2549 | 8.1% | 0.59x |
+| $4-6K | 1465 | 19.7% | 1.42x |
+| $6-8K | 789 | 19.6% | 1.42x |
+| $8K+ | 339 | 18.3% | 1.32x |
 
-Average smash rate 13.7%. * = small sample.
+Average smash rate 13.8%. * = small sample.
 
 ## Smash rate by position
 
 |  | Players | Smash | vs avg |
 |---|---|---|---|
-| C | 969 | 12.3% | 0.89x |
-| PF | 822 | 15.0% | 1.09x |
-| PG | 1381 | 14.3% | 1.04x |
-| SF | 959 | 11.4% | 0.83x |
-| SG | 904 | 15.8% | 1.15x |
+| C | 992 | 12.3% | 0.89x |
+| PF | 836 | 15.0% | 1.08x |
+| PG | 1412 | 14.3% | 1.03x |
+| SF | 978 | 11.6% | 0.83x |
+| SG | 924 | 16.2% | 1.17x |
 
-Average smash rate 13.7%. * = small sample.
+Average smash rate 13.8%. * = small sample.
 
 ## Lineup make-up
 
 |  | Lineups | Stars | Values | 3+ one game | From top total |
 |---|---|---|---|---|---|
-| Best possible | 35 | 0.89 | 1.89 | 74.3% | 20.6% |
+| Best possible | 36 | 0.86 | 1.89 | 75.0% | 20.0% |
 | Contest winners | 3 | 1.0 | 1.33 | 100.0% | 0.0% |
 
 Your GPP stack default: off.
