@@ -5,58 +5,23 @@
  "games": [
   {
    "game": "LAC@TOR",
-   "lock_time": "2027-01-01T19:30:00-05:00",
-   "total": 218.0,
-   "home_spread": -9.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2027-01-02T00:40:00Z",
-   "home_implied": 113.75,
-   "away_implied": 104.25
+   "lock_time": "2027-01-01T19:30:00-05:00"
   },
   {
    "game": "ORL@DET",
-   "lock_time": "2027-01-01T19:30:00-05:00",
-   "total": 212.5,
-   "home_spread": -6.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2027-01-02T00:40:00Z",
-   "home_implied": 109.5,
-   "away_implied": 103.0
+   "lock_time": "2027-01-01T19:30:00-05:00"
   },
   {
    "game": "PHI@MIL",
-   "lock_time": "2027-01-01T20:00:00-05:00",
-   "total": 229.5,
-   "home_spread": 11.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2027-01-02T01:10:00Z",
-   "home_implied": 109.0,
-   "away_implied": 120.5
+   "lock_time": "2027-01-01T20:00:00-05:00"
   },
   {
    "game": "DAL@HOU",
-   "lock_time": "2027-01-01T20:30:00-05:00",
-   "total": 219.5,
-   "home_spread": -13.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2027-01-02T01:40:00Z",
-   "home_implied": 116.5,
-   "away_implied": 103.0
+   "lock_time": "2027-01-01T20:30:00-05:00"
   },
   {
    "game": "BOS@UTA",
-   "lock_time": "2027-01-01T21:30:00-05:00",
-   "total": 224.5,
-   "home_spread": 8.5,
-   "source": "odds_api",
-   "books": 9,
-   "commence_time": "2027-01-02T02:40:00Z",
-   "home_implied": 108.0,
-   "away_implied": 116.5
+   "lock_time": "2027-01-01T21:30:00-05:00"
   }
  ]
 }
